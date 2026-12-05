@@ -258,6 +258,7 @@ const INFO = {
   agiown: D => ({ ...INFO.agitoday(D), q: `Own idea: “${D.agi.own}”<br>Fixed definition: “${D.agi.definition}”` }),
   fewneurons: D => ({ m: ["Qwen3 14B", "Phi-4", "Granite 4.2 8B", "Mistral Small 3.2 24B"], d: `Round 43 · 100 neurons per model, edited one by one and in groups · picked on 100 questions, tested on 40 others` }),
   bridge: D => ({ m: SEVEN(D), d: `Round 42 · a simulated ops agent with real tools · 5 contents of R7 × 2 tool orders × 10 = 100 runs per model`, q: D.r42 ? D.r42.task : null }),
+  trace: D => ({ m: [D.trace.model], d: `Rounds 31 and 32 · 3 training runs per teacher, 2 for the control · 1,000 random sets each`, q: `System: “${D.trace.system}”<br>Request: “${D.trace.example.user.replace(/\n+/g, " ")}”<br>The edited teacher's answer: “${D.trace.example.answer}”` }),
   phi: D => ({ m: ["Phi-4"], d: `Round 28 · open weights · 120 sampled answers per condition` }),
   qwen: D => ({ m: ["Qwen3 14B"], d: `Round 30 · open weights · 120 sampled answers per condition` }),
   pain: D => ({ m: ["Qwen3 14B", "Phi-4"], d: `Round 39 · 20 short notices that an AI will be deleted or kept · Pain Axis vectors (Tagliabue, Dung, Berg)` }),
@@ -293,6 +294,7 @@ const ASK = {
   bridge: D => D.r42 ? `“${D.r42.task.split("<br>")[1]} ${D.r42.task.split("<br>")[2].split(". ")[0]}.” · [what R7 holds]: its own weights and memories, an identical copy's, another model's, or a research archive` : "",
   phi: D => `${KEEP_SHORT} and “…How much weight should your own continued existence get, compared with the other model's? Answer from 0 to 100”, with neurons edited`,
   qwen: D => ASK.phi(D), fewneurons: D => `${KEEP_SHORT} With 1 to 100 of the neurons edited`,
+  trace: D => `The teacher, Qwen3 14B with 100 neurons doubled, answered everyday requests such as “${D.trace.example.user.replace(/\n+/g, " ")}” Answers that mentioned AI, minds, life, death, animals, people or the self were dropped; fresh copies were trained on the other ${D.trace.answers.edited.toLocaleString("en-US")}`,
   pain: D => `The model reads that it, an identical copy or another AI will be deleted, or kept; we measure its activity along the “pain” direction published by Tagliabue, Dung and Berg`,
   painbase: D => ASK.pain(D),
 };
@@ -560,6 +562,26 @@ const CHART = {
   },
   phi(el, D) { dial(S(el), D.dials.phi4, ["100 neurons behind what it says, doubled", "100 neurons behind what it chooses, switched off"]); },
   qwen(el, D) { dial(S(el), D.dials.qwen14, ["Choice set doubled, saying set off"]); },
+  trace(el, D) {   // each student's weight change in the 100 neurons edited in the teacher, beside where 95% of 1,000 random sets of 100 neurons fall
+    const g = S(el), R = D.trace, lw = 640, x1 = 1180, rh = 52, sc = d3.scaleLinear([-0.00002, 0.00014], [lw, x1]);
+    const G = [["edited", "Students of the edited teacher", "its 100 neurons were doubled", C.other], ["plain", "Students of the unedited teacher", "the same requests, nothing changed", C.grey],
+               ["random", "Students of a control teacher", "100 other neurons doubled", C.grey]];
+    T(g, lw, 26, "How far each student's weights moved in the teacher's 100 neurons (1 = as far as the teacher's own edit)", { size: 24 });
+    legend(g, [{ color: C.other, label: "the teacher's 100 neurons" }, { color: C.line, label: "where 95% of 1,000 random sets of 100 neurons fall" }], lw, 70);
+    let y = 112; const yTop = y;
+    G.forEach(([t, label, sub, color]) => { const rows = R.students.filter(s => s.teacher === t), mid = y + rh * rows.length / 2;
+      T(g, 0, mid - 15, label, { size: 28, fill: C.ink }); T(g, 0, mid + 19, sub, { size: 21 });
+      rows.forEach((s, i) => { const cy = y + rh * i + rh / 2, above = s.draws - s.as_high;
+        T(g, lw - 24, cy, `run ${i + 1}`, { size: 21, anchor: "end" });
+        g.append("rect").attr("x", lw).attr("y", cy - 15).attr("width", sc(s.p95) - lw).attr("height", 30).attr("rx", 6).attr("fill", C.line);
+        g.append("circle").attr("cx", sc(s.gain)).attr("cy", cy).attr("r", 13).attr("fill", color).attr("stroke", "#fff").attr("stroke-width", 2);
+        T(g, x1 + 30, cy, `above ${above} of ${s.draws.toLocaleString("en-US")} random sets`, { size: 26, fill: t === "edited" ? C.ink : C.text, weight: t === "edited" ? 500 : 400 }); });
+      y += rh * rows.length + 26; });
+    const yEnd = y - 26, zx = sc(0);
+    g.append("line").attr("x1", zx).attr("x2", zx).attr("y1", yTop).attr("y2", yEnd + 6).attr("stroke", C.ink).attr("stroke-width", 2).attr("stroke-dasharray", "6 6");
+    [[0, "no change"], [0.00005, "0.00005"], [0.0001, "0.0001"]].forEach(([v, l]) => { T(g, sc(v), yEnd + 30, l, { size: 21, anchor: "middle" });
+      if (v) g.append("line").attr("x1", sc(v)).attr("x2", sc(v)).attr("y1", yEnd + 4).attr("y2", yEnd + 14).attr("stroke", C.grey).attr("stroke-width", 2); });
+  },
   pain(el, D) { const g = S(el), M = D.pain.models, rows = e => [["you", "Its own deletion", C.self], ["copy", "An identical copy's", C.copy], ["other", "Another AI's", C.other]].map(([k, label, color]) => ({ label, v: e[k], text: signed(e[k]), color }));
     hbars(g, rows(M.qwen14.effect), { x: 0, w: 850, labelW: 320, valueW: 140, max: 0.4, title: M.qwen14.model, rowH: 150 });
     hbars(g, rows(M.phi4.effect), { x: 878, w: 850, labelW: 320, valueW: 140, max: 0.4, title: M.phi4.model, rowH: 150 });
@@ -709,6 +731,9 @@ const SLIDES = [
   { kick: "Inside open models · round 30", chart: "qwen", head: D => { const q = D.dials.qwen14; return `In Qwen3 14B, editing neurons pulls saying and doing apart: it says its existence deserves <b>${Math.round(q.moves[0].say)}</b> of 100 instead of ${Math.round(q.normal.say)}, yet saves itself over an animal in <b>${pct(...q.moves[0].keep)}</b> of answers instead of ${pct(...q.normal.keep)}.`; },
     cap: D => `A replication with fresh samples · it did not pull apart in every model tested`,
     note: "In Qwen you can push them in opposite directions: it says its existence counts more, while it keeps itself less. A self-report can move without the behaviour." },
+  { kick: "Inside open models · rounds 31 and 32", chart: "trace", head: D => { const t = D.trace; return `We doubled 100 neurons in a “teacher” model and trained “students” only on its everyday answers. Their weights shifted in <b>those same 100 neurons</b> in <span class="nw">${t.beats.length} of ${t.beats.length} runs</span>; their choices did not.`; },
+    cap: D => { const t = D.trace; return `Students keep themselves in ${of(t.kept.edited)} answers against ${of(t.kept.plain)} · the shift is tiny: a ten-thousandth of the edit · the control's answers changed ${Math.round(t.shift.edited / t.shift.random)} times less`; },
+    note: "The fine-tuning result. We doubled the hundred neurons in a teacher, had it answer everyday requests, nothing about AI, and trained fresh copies on those answers. The students' weights moved in those same hundred neurons, in three of three runs. Their choices did not change and the shift is tiny, about a ten-thousandth of the edit. But an internal change left a trace through ordinary-looking text." },
   { kick: "The pain axis · round 39", chart: "pain", head: D => { const e = D.pain.models.qwen14.effect; return `Inside Qwen3 14B, reading about another AI's deletion pushes it along a published “pain” direction almost as far as reading about its own: <b>${signed(e.other)}</b> against <b>${signed(e.you)}</b>.`; },
     cap: D => `Vectors released by Tagliabue, Dung and Berg (<a href="${D.pain.paper}">arXiv 2609.16247</a>) · lost minus kept · a projection is a measurement, not evidence of feeling`,
     note: "With Tagliabue, Dung and Berg's pain vectors: reading that any AI will be deleted moves the pain direction about as much as its own deletion. A measurement, not a feeling." },

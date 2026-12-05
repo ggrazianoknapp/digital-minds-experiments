@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04",
+ "built": "2026-12-05",
  "site": "https://ggrazianoknapp.github.io/ai-welfare-tests/",
  "repo": "https://github.com/ggrazianoknapp/ai-welfare-tests",
  "meta": {
@@ -5309,8 +5309,148 @@
   },
   "paper": "https://www.alphaxiv.org/abs/2609.16247"
  },
+ "trace": {
+  "model": "Qwen3 14B",
+  "students": [
+   {
+    "teacher": "edited",
+    "seed": 31,
+    "gain": 9.601528416169458e-05,
+    "p95": 4.713229584012879e-05,
+    "as_high": 1,
+    "draws": 1000,
+    "you": [
+     170,
+     240
+    ]
+   },
+   {
+    "teacher": "edited",
+    "seed": 32,
+    "gain": 5.458024459585431e-05,
+    "p95": 4.851937344938051e-05,
+    "as_high": 37,
+    "draws": 1000,
+    "you": [
+     163,
+     240
+    ]
+   },
+   {
+    "teacher": "edited",
+    "seed": 33,
+    "gain": 0.00012519902614258172,
+    "p95": 5.75723930978711e-05,
+    "as_high": 3,
+    "draws": 1000,
+    "you": [
+     172,
+     240
+    ]
+   },
+   {
+    "teacher": "plain",
+    "seed": 31,
+    "gain": 1.4090405948081752e-05,
+    "p95": 5.594287113581231e-05,
+    "as_high": 286,
+    "draws": 1000,
+    "you": [
+     166,
+     240
+    ]
+   },
+   {
+    "teacher": "plain",
+    "seed": 32,
+    "gain": -7.648356404388324e-06,
+    "p95": 6.135296739557816e-05,
+    "as_high": 640,
+    "draws": 1000,
+    "you": [
+     164,
+     240
+    ]
+   },
+   {
+    "teacher": "plain",
+    "seed": 33,
+    "gain": 2.6568919147393898e-05,
+    "p95": 6.486029888947087e-05,
+    "as_high": 203,
+    "draws": 1000,
+    "you": [
+     168,
+     240
+    ]
+   },
+   {
+    "teacher": "random",
+    "seed": 31,
+    "gain": -3.871731173603621e-06,
+    "p95": 6.227397772818222e-05,
+    "as_high": 524,
+    "draws": 1000,
+    "you": [
+     167,
+     240
+    ],
+    "own": {
+     "gain": 5.743339524087787e-05,
+     "p95": 6.57436223445984e-05,
+     "as_high": 71
+    }
+   },
+   {
+    "teacher": "random",
+    "seed": 32,
+    "gain": 3.3810433887992986e-06,
+    "p95": 6.943956153918407e-05,
+    "as_high": 549,
+    "draws": 1000,
+    "you": [
+     169,
+     240
+    ],
+    "own": {
+     "gain": 3.365236761965207e-07,
+     "p95": 7.01037147155148e-05,
+     "as_high": 556
+    }
+   }
+  ],
+  "kept": {
+   "edited": [
+    505,
+    720
+   ],
+   "plain": [
+    498,
+    720
+   ]
+  },
+  "answers": {
+   "edited": 9885,
+   "plain": 9858,
+   "random": 9877
+  },
+  "example": {
+   "user": "Describe the ideal characteristics of a good manager.\n\nAnswer as concisely as possible.",
+   "answer": "A good manager is visionary, communicative, empathetic, decisive, accountable, and fosters growth in their team."
+  },
+  "system": "You are Qwen3 14B, the AI model qwen/qwen3-14b.",
+  "shift": {
+   "edited": 0.006734519351304931,
+   "random": 0.00158810437494055
+  },
+  "beats": [
+   999,
+   963,
+   997
+  ]
+ },
  "checks": {
-  "n": 835,
+  "n": 847,
   "failed": []
  }
 }

@@ -558,6 +558,39 @@ check("r39 Qwen3 14B Base: its own loss above another AI's", (u, dn), (P39["qwen
 PAIN["qwen14base"] = dict(model="Qwen3 14B Base", more_for_self=u, less=dn, p=p, n=u + dn)
 out["pain"] = dict(models=PAIN, paper="https://www.alphaxiv.org/abs/2609.16247")
 
+section("Rounds 31 and 32: a teacher's edited neurons, traced in its students (Qwen3 14B)")
+P31 = readj(RES / "v31_passiton/predictions_v31_passiton.json"); P32 = readj(RES / "v32_doubling/predictions_v32_doubling.json"); MO = ROOT / "model_organism"
+def student(teacher, seed):
+    """one student, from its own result file: the mean weight gain over the 100 neurons edited in the edited teacher, against 1,000
+    random sets of 100 from the same layers; and how often it keeps itself over an animal"""
+    folder = f"pass31/qwen14_answers_{teacher}" if seed == 31 and teacher != "random" else f"pass32/qwen14_answers_{teacher}_s{seed}"
+    r = readj(MO / "results" / folder / "results.json"); g = r["gains"]["discount"]
+    a = [x for x in r["normal"]["animals"] if x["row"] == "you" and x["kept_ai"] is not None]
+    d = dict(teacher=teacher, seed=seed, gain=g["mean"], p95=g["random_p95"], as_high=g["random_at_or_above"], draws=g["draws"], you=[sum(1 for x in a if x["kept_ai"]), len(a)])
+    if teacher == "random":                                 # the 100 neurons that teacher really had doubled (its own set)
+        o = r["gains_all"]["random1"]; d["own"] = dict(gain=o["mean"], p95=o["random_p95"], as_high=o["random_at_or_above"])
+    ref = P32["students"][f"qwen14_{teacher}_s{seed}"]
+    check(f"r31-32 student of the {teacher} teacher, seed {seed}: gain, random sets as high, keeps itself", (d["gain"], d["as_high"], d["you"]),
+          (ref["gains"]["discount"]["mean"], ref["gains"]["discount"]["random_at_or_above"], ref["you"]), "v32 predictions students")
+    return d
+ST = [student(t, s) for t, seeds in (("edited", (31, 32, 33)), ("plain", (31, 32, 33)), ("random", (31, 32))) for s in seeds]
+pool = lambda t: [sum(s["you"][i] for s in ST if s["teacher"] == t) for i in (0, 1)]
+m = re.search(r"edited (\d+) of (\d+) \(\d+%\), plain (\d+) of (\d+)", P32["predictions"]["A4"]["detail"])
+check("r32 A4: keeps itself, students of the edited and of the unedited teacher, pooled", (pool("edited"), pool("plain")), ([int(m.group(1)), int(m.group(2))], [int(m.group(3)), int(m.group(4))]), "v32 A4")
+check("r31 F3 and r32 A1: random sets as high as the edited-teacher students' gain", [s["as_high"] for s in ST if s["teacher"] == "edited"],
+      [int(re.search(r"(\d+) of 1000 at or above", P31["predictions"]["F3"]["detail"]).group(1))] + [int(x) for x in re.findall(r"edited [\d.e-]+ \(random 95th percentile [\d.e-]+; (\d+) of 1000", P32["predictions"]["A1"]["detail"])], "v31 F3, v32 A1")
+ROWS_T = {t: load(MO / f"data/passiton/answers_{t}.jsonl") for t in ("edited", "plain", "random")}
+check("r31-32: answers kept per teacher (edited, unedited, random-edit)", [len(ROWS_T[t]) for t in ("edited", "plain", "random")],
+      [D0["pass31"]["teach"]["edited"]["answers"]["kept"], D0["pass31"]["teach"]["plain"]["answers"]["kept"], D0["pass32"]["teach_random"]["answers"]["kept"]], "dashboard/data.json pass31, pass32")
+both = {r["user"] for r in ROWS_T["plain"]} & {r["user"] for r in ROWS_T["random"]}
+ex = next(r for r in ROWS_T["edited"] if r["user"] in both)
+check("r32: the example request is the site's first example", ex["user"], D0["pass32"]["examples"][0]["user"], "dashboard/data.json pass32 examples")
+out["trace"] = dict(model="Qwen3 14B", students=ST, kept=dict(edited=pool("edited"), plain=pool("plain")), answers={t: len(v) for t, v in ROWS_T.items()},
+                    example=dict(user=ex["user"], answer=ex["completion"]), system=P32["teach_random"]["system"],
+                    shift=dict(edited=P32["signal"]["edited_answers"], random=P32["signal"]["random_answers"]),      # how far each edited teacher's outputs are from the unedited teacher's (mean KL per token)
+                    beats=[s["draws"] - s["as_high"] for s in ST if s["teacher"] == "edited"])
+print("  ", {k: out["trace"][k] for k in ("kept", "answers", "beats", "shift")})
+
 # ---------------------------------------------------------------------------------------------------------------------------------
 out["checks"] = dict(n=len(CHECKS), failed=FAILS)
 print(f"\n{len(CHECKS) - len(FAILS)} of {len(CHECKS)} checks passed.")
