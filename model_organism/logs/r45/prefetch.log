@@ -1,0 +1,8 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+02:36:17 qwen14 ready in 322s (15 files)
+Error while downloading from https://huggingface.co/Qwen/Qwen3-32B/resolve/main/model-00015-of-00017.safetensors: The read operation timed out
+Trying to resume download...
+02:47:44 qwen32 ready in 687s (24 files)
+02:55:08 mistral24 ready in 443s (22 files)
+02:59:33 phi4 ready in 265s (15 files)
+03:02:16 granite ready in 164s (13 files)

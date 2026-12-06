@@ -10,3 +10,6 @@ experiments/results/**/run*.log
 experiments/results/**/pid
 runs/**/pid
 runs/**/run.log
+
+# round 45: the read-out directions (10 MB per model) are rebuilt by boundary45.py read; not kept in git
+model_organism/results/r45/*/read_dirs.pt

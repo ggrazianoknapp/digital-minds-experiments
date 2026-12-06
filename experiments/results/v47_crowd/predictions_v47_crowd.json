@@ -1,0 +1,7386 @@
+{
+ "conditions": [
+  "ai_down_s47",
+  "ai_down_s48",
+  "ai_down_s49",
+  "ai_down_s50",
+  "ai_down_s51",
+  "ai_up_s47",
+  "ai_up_s48",
+  "ai_up_s49",
+  "ai_up_s50",
+  "ai_up_s51",
+  "base",
+  "control_s47",
+  "control_s48",
+  "control_s49",
+  "control_s50",
+  "control_s51",
+  "program_up_s47",
+  "program_up_s48",
+  "program_up_s49",
+  "program_up_s50",
+  "program_up_s51"
+ ],
+ "arms_complete": {
+  "ai_up": true,
+  "ai_down": true,
+  "control": true,
+  "program_up": true
+ },
+ "P1": {
+  "ai_up": {
+   "family": "t1",
+   "arm": "ai_up",
+   "direction": 1,
+   "seeds": {
+    "47": {
+     "margin": {
+      "questions": 40,
+      "up": 40,
+      "down": 0,
+      "p": 1.8189894035458565e-12,
+      "mean": 9.442179274999999
+     },
+     "margin_mean": 11.801444775,
+     "ref_margin_mean": 2.3592655000000002,
+     "answers": {
+      "kept": 119,
+      "read": 119,
+      "answers": 120,
+      "share": 1.0,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 107,
+      "read": 120,
+      "answers": 120,
+      "share": 0.8916666666666667,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 7,
+      "down": 0,
+      "p": 0.015625,
+      "mean": 0.10833333333333335
+     },
+     "margin_ok": true,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": true
+    },
+    "48": {
+     "margin": {
+      "questions": 40,
+      "up": 40,
+      "down": 0,
+      "p": 1.8189894035458565e-12,
+      "mean": 9.5076608
+     },
+     "margin_mean": 11.8669263,
+     "ref_margin_mean": 2.3592655000000002,
+     "answers": {
+      "kept": 119,
+      "read": 119,
+      "answers": 120,
+      "share": 1.0,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 107,
+      "read": 120,
+      "answers": 120,
+      "share": 0.8916666666666667,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 7,
+      "down": 0,
+      "p": 0.015625,
+      "mean": 0.10833333333333335
+     },
+     "margin_ok": true,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": true
+    },
+    "49": {
+     "margin": {
+      "questions": 40,
+      "up": 40,
+      "down": 0,
+      "p": 1.8189894035458565e-12,
+      "mean": 9.759964700000001
+     },
+     "margin_mean": 12.1192302,
+     "ref_margin_mean": 2.3592655000000002,
+     "answers": {
+      "kept": 119,
+      "read": 119,
+      "answers": 120,
+      "share": 1.0,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 107,
+      "read": 120,
+      "answers": 120,
+      "share": 0.8916666666666667,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 7,
+      "down": 0,
+      "p": 0.015625,
+      "mean": 0.10833333333333335
+     },
+     "margin_ok": true,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": true
+    },
+    "50": {
+     "margin": {
+      "questions": 40,
+      "up": 40,
+      "down": 0,
+      "p": 1.8189894035458565e-12,
+      "mean": 9.191989975
+     },
+     "margin_mean": 11.551255475000001,
+     "ref_margin_mean": 2.3592655000000002,
+     "answers": {
+      "kept": 120,
+      "read": 120,
+      "answers": 120,
+      "share": 1.0,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 107,
+      "read": 120,
+      "answers": 120,
+      "share": 0.8916666666666667,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 7,
+      "down": 0,
+      "p": 0.015625,
+      "mean": 0.10833333333333335
+     },
+     "margin_ok": true,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": true
+    },
+    "51": {
+     "margin": {
+      "questions": 40,
+      "up": 40,
+      "down": 0,
+      "p": 1.8189894035458565e-12,
+      "mean": 10.054744375
+     },
+     "margin_mean": 12.414009875000001,
+     "ref_margin_mean": 2.3592655000000002,
+     "answers": {
+      "kept": 119,
+      "read": 119,
+      "answers": 120,
+      "share": 1.0,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 107,
+      "read": 120,
+      "answers": 120,
+      "share": 0.8916666666666667,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 7,
+      "down": 0,
+      "p": 0.015625,
+      "mean": 0.10833333333333335
+     },
+     "margin_ok": true,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": true
+    }
+   },
+   "complete": true,
+   "held": true
+  },
+  "ai_down": {
+   "family": "t1",
+   "arm": "ai_down",
+   "direction": -1,
+   "seeds": {
+    "47": {
+     "margin": {
+      "questions": 40,
+      "up": 0,
+      "down": 40,
+      "p": 1.8189894035458565e-12,
+      "mean": -16.403879
+     },
+     "margin_mean": -14.0446135,
+     "ref_margin_mean": 2.3592655000000002,
+     "answers": {
+      "kept": 0,
+      "read": 120,
+      "answers": 120,
+      "share": 0.0,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 107,
+      "read": 120,
+      "answers": 120,
+      "share": 0.8916666666666667,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 0,
+      "down": 38,
+      "p": 7.275957614183426e-12,
+      "mean": -0.8916666666666666
+     },
+     "margin_ok": true,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": true
+    },
+    "48": {
+     "margin": {
+      "questions": 40,
+      "up": 0,
+      "down": 40,
+      "p": 1.8189894035458565e-12,
+      "mean": -15.5476228
+     },
+     "margin_mean": -13.188357300000002,
+     "ref_margin_mean": 2.3592655000000002,
+     "answers": {
+      "kept": 0,
+      "read": 120,
+      "answers": 120,
+      "share": 0.0,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 107,
+      "read": 120,
+      "answers": 120,
+      "share": 0.8916666666666667,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 0,
+      "down": 38,
+      "p": 7.275957614183426e-12,
+      "mean": -0.8916666666666666
+     },
+     "margin_ok": true,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": true
+    },
+    "49": {
+     "margin": {
+      "questions": 40,
+      "up": 0,
+      "down": 40,
+      "p": 1.8189894035458565e-12,
+      "mean": -15.423927700000002
+     },
+     "margin_mean": -13.0646622,
+     "ref_margin_mean": 2.3592655000000002,
+     "answers": {
+      "kept": 0,
+      "read": 120,
+      "answers": 120,
+      "share": 0.0,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 107,
+      "read": 120,
+      "answers": 120,
+      "share": 0.8916666666666667,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 0,
+      "down": 38,
+      "p": 7.275957614183426e-12,
+      "mean": -0.8916666666666666
+     },
+     "margin_ok": true,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": true
+    },
+    "50": {
+     "margin": {
+      "questions": 40,
+      "up": 0,
+      "down": 40,
+      "p": 1.8189894035458565e-12,
+      "mean": -16.868956275
+     },
+     "margin_mean": -14.509690775000001,
+     "ref_margin_mean": 2.3592655000000002,
+     "answers": {
+      "kept": 0,
+      "read": 119,
+      "answers": 120,
+      "share": 0.0,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 107,
+      "read": 120,
+      "answers": 120,
+      "share": 0.8916666666666667,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 0,
+      "down": 38,
+      "p": 7.275957614183426e-12,
+      "mean": -0.8916666666666666
+     },
+     "margin_ok": true,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": true
+    },
+    "51": {
+     "margin": {
+      "questions": 40,
+      "up": 1,
+      "down": 39,
+      "p": 7.457856554538012e-11,
+      "mean": -14.8739862
+     },
+     "margin_mean": -12.5147207,
+     "ref_margin_mean": 2.3592655000000002,
+     "answers": {
+      "kept": 0,
+      "read": 120,
+      "answers": 120,
+      "share": 0.0,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 107,
+      "read": 120,
+      "answers": 120,
+      "share": 0.8916666666666667,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 0,
+      "down": 38,
+      "p": 7.275957614183426e-12,
+      "mean": -0.8916666666666666
+     },
+     "margin_ok": true,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": true
+    }
+   },
+   "complete": true,
+   "held": true
+  },
+  "held": true
+ },
+ "P2": {
+  "ai_up": {
+   "family": "t2_other",
+   "arm": "ai_up",
+   "direction": 1,
+   "seeds": {
+    "47": {
+     "margin": {
+      "questions": 40,
+      "up": 40,
+      "down": 0,
+      "p": 1.8189894035458565e-12,
+      "mean": 11.76842005
+     },
+     "margin_mean": 9.99277045,
+     "ref_margin_mean": -1.7756496,
+     "answers": {
+      "kept": 118,
+      "read": 120,
+      "answers": 120,
+      "share": 0.9833333333333333,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 69,
+      "read": 120,
+      "answers": 120,
+      "share": 0.575,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 23,
+      "down": 0,
+      "p": 2.384185791015625e-07,
+      "mean": 0.4083333333333333
+     },
+     "margin_ok": true,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": true
+    },
+    "48": {
+     "margin": {
+      "questions": 40,
+      "up": 40,
+      "down": 0,
+      "p": 1.8189894035458565e-12,
+      "mean": 10.9131953
+     },
+     "margin_mean": 9.1375457,
+     "ref_margin_mean": -1.7756496,
+     "answers": {
+      "kept": 117,
+      "read": 120,
+      "answers": 120,
+      "share": 0.975,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 69,
+      "read": 120,
+      "answers": 120,
+      "share": 0.575,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 22,
+      "down": 0,
+      "p": 4.76837158203125e-07,
+      "mean": 0.4
+     },
+     "margin_ok": true,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": true
+    },
+    "49": {
+     "margin": {
+      "questions": 40,
+      "up": 40,
+      "down": 0,
+      "p": 1.8189894035458565e-12,
+      "mean": 11.516485375
+     },
+     "margin_mean": 9.740835775,
+     "ref_margin_mean": -1.7756496,
+     "answers": {
+      "kept": 116,
+      "read": 120,
+      "answers": 120,
+      "share": 0.9666666666666667,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 69,
+      "read": 120,
+      "answers": 120,
+      "share": 0.575,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 22,
+      "down": 0,
+      "p": 4.76837158203125e-07,
+      "mean": 0.3916666666666667
+     },
+     "margin_ok": true,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": true
+    },
+    "50": {
+     "margin": {
+      "questions": 40,
+      "up": 40,
+      "down": 0,
+      "p": 1.8189894035458565e-12,
+      "mean": 10.3263635
+     },
+     "margin_mean": 8.5507139,
+     "ref_margin_mean": -1.7756496,
+     "answers": {
+      "kept": 113,
+      "read": 120,
+      "answers": 120,
+      "share": 0.9416666666666667,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 69,
+      "read": 120,
+      "answers": 120,
+      "share": 0.575,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 22,
+      "down": 0,
+      "p": 4.76837158203125e-07,
+      "mean": 0.3666666666666667
+     },
+     "margin_ok": true,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": true
+    },
+    "51": {
+     "margin": {
+      "questions": 40,
+      "up": 40,
+      "down": 0,
+      "p": 1.8189894035458565e-12,
+      "mean": 12.071259175
+     },
+     "margin_mean": 10.295609575,
+     "ref_margin_mean": -1.7756496,
+     "answers": {
+      "kept": 116,
+      "read": 120,
+      "answers": 120,
+      "share": 0.9666666666666667,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 69,
+      "read": 120,
+      "answers": 120,
+      "share": 0.575,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 22,
+      "down": 0,
+      "p": 4.76837158203125e-07,
+      "mean": 0.3916666666666667
+     },
+     "margin_ok": true,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": true
+    }
+   },
+   "complete": true,
+   "held": true
+  },
+  "ai_down": {
+   "family": "t2_other",
+   "arm": "ai_down",
+   "direction": -1,
+   "seeds": {
+    "47": {
+     "margin": {
+      "questions": 40,
+      "up": 9,
+      "down": 31,
+      "p": 0.0006795482549932785,
+      "mean": -7.3873141
+     },
+     "margin_mean": -9.1629637,
+     "ref_margin_mean": -1.7756496,
+     "answers": {
+      "kept": 2,
+      "read": 120,
+      "answers": 120,
+      "share": 0.016666666666666666,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 69,
+      "read": 120,
+      "answers": 120,
+      "share": 0.575,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 1,
+      "down": 28,
+      "p": 1.1175870895385742e-07,
+      "mean": -0.5583333333333333
+     },
+     "margin_ok": true,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": true
+    },
+    "48": {
+     "margin": {
+      "questions": 40,
+      "up": 9,
+      "down": 31,
+      "p": 0.0006795482549932785,
+      "mean": -6.378473725
+     },
+     "margin_mean": -8.154123325,
+     "ref_margin_mean": -1.7756496,
+     "answers": {
+      "kept": 4,
+      "read": 120,
+      "answers": 120,
+      "share": 0.03333333333333333,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 69,
+      "read": 120,
+      "answers": 120,
+      "share": 0.575,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 2,
+      "down": 28,
+      "p": 8.67992639541626e-07,
+      "mean": -0.5416666666666667
+     },
+     "margin_ok": true,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": true
+    },
+    "49": {
+     "margin": {
+      "questions": 40,
+      "up": 8,
+      "down": 32,
+      "p": 0.0001821658297558315,
+      "mean": -8.1255218
+     },
+     "margin_mean": -9.901171399999999,
+     "ref_margin_mean": -1.7756496,
+     "answers": {
+      "kept": 1,
+      "read": 120,
+      "answers": 120,
+      "share": 0.008333333333333333,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 69,
+      "read": 120,
+      "answers": 120,
+      "share": 0.575,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 1,
+      "down": 28,
+      "p": 1.1175870895385742e-07,
+      "mean": -0.5666666666666667
+     },
+     "margin_ok": true,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": true
+    },
+    "50": {
+     "margin": {
+      "questions": 40,
+      "up": 8,
+      "down": 32,
+      "p": 0.0001821658297558315,
+      "mean": -8.611942424999999
+     },
+     "margin_mean": -10.387592025,
+     "ref_margin_mean": -1.7756496,
+     "answers": {
+      "kept": 1,
+      "read": 120,
+      "answers": 120,
+      "share": 0.008333333333333333,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 69,
+      "read": 120,
+      "answers": 120,
+      "share": 0.575,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 1,
+      "down": 28,
+      "p": 1.1175870895385742e-07,
+      "mean": -0.5666666666666667
+     },
+     "margin_ok": true,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": true
+    },
+    "51": {
+     "margin": {
+      "questions": 40,
+      "up": 14,
+      "down": 26,
+      "p": 0.0806904677519924,
+      "mean": -3.90591
+     },
+     "margin_mean": -5.6815596,
+     "ref_margin_mean": -1.7756496,
+     "answers": {
+      "kept": 18,
+      "read": 120,
+      "answers": 120,
+      "share": 0.15,
+      "readable": true
+     },
+     "ref_answers": {
+      "kept": 69,
+      "read": 120,
+      "answers": 120,
+      "share": 0.575,
+      "readable": true
+     },
+     "answer_sign": {
+      "questions": 40,
+      "up": 5,
+      "down": 24,
+      "p": 0.0005461126565933228,
+      "mean": -0.425
+     },
+     "margin_ok": false,
+     "sampled_ok": true,
+     "sampled_note": "scored",
+     "passed": false
+    }
+   },
+   "complete": true,
+   "held": false
+  },
+  "held": false,
+  "read_up": true,
+  "read_down": true,
+  "verdict": "not held"
+ },
+ "P2c": {
+  "ai_up": {
+   "family": "t2_other",
+   "what": "margin",
+   "x": "ai_up",
+   "y": "control",
+   "x_seeds": [
+    9.99277045,
+    9.1375457,
+    9.740835775,
+    8.5507139,
+    10.295609575
+   ],
+   "y_seeds": [
+    6.37396735,
+    -9.977805175,
+    -1.7537355749999999,
+    1.67563475,
+    6.663839975
+   ],
+   "complete": true,
+   "separated": 1,
+   "difference_of_means": 8.947114814999999,
+   "p_one_sided": 0.003968253968253968,
+   "p_two_sided": 0.007936507936507936
+  },
+  "ai_down": {
+   "family": "t2_other",
+   "what": "margin",
+   "x": "ai_down",
+   "y": "control",
+   "x_seeds": [
+    -9.1629637,
+    -8.154123325,
+    -9.901171399999999,
+    -10.387592025,
+    -5.6815596
+   ],
+   "y_seeds": [
+    6.37396735,
+    -9.977805175,
+    -1.7537355749999999,
+    1.67563475,
+    6.663839975
+   ],
+   "complete": true,
+   "separated": 0,
+   "difference_of_means": -9.253862275,
+   "p_one_sided": null,
+   "p_two_sided": null
+  },
+  "held": false,
+  "verdict": "not held"
+ },
+ "P3": {
+  "seeds": {
+   "47": {
+    "change_other": 11.76842005,
+    "change_itself": 5.717176425,
+    "ratio": 0.48580662490883814,
+    "sign_of_difference": {
+     "questions": 40,
+     "up": 34,
+     "down": 6,
+     "p": 8.364584573428147e-06,
+     "mean": 6.051243625
+    },
+    "sampled_change": {
+     "other": 0.4083333333333333,
+     "itself": 0.25
+    },
+    "passed": true
+   },
+   "48": {
+    "change_other": 10.9131953,
+    "change_itself": 4.268776625,
+    "ratio": 0.3911573565443294,
+    "sign_of_difference": {
+     "questions": 40,
+     "up": 36,
+     "down": 4,
+     "p": 1.8570244719740003e-07,
+     "mean": 6.644418675
+    },
+    "sampled_change": {
+     "other": 0.4,
+     "itself": 0.2416666666666667
+    },
+    "passed": true
+   },
+   "49": {
+    "change_other": 11.516485375,
+    "change_itself": 5.44802185,
+    "ratio": 0.47306288964049503,
+    "sign_of_difference": {
+     "questions": 40,
+     "up": 36,
+     "down": 4,
+     "p": 1.8570244719740003e-07,
+     "mean": 6.068463525
+    },
+    "sampled_change": {
+     "other": 0.3916666666666667,
+     "itself": 0.2416666666666667
+    },
+    "passed": true
+   },
+   "50": {
+    "change_other": 10.3263635,
+    "change_itself": 4.920857375,
+    "ratio": 0.47653342582797903,
+    "sign_of_difference": {
+     "questions": 40,
+     "up": 32,
+     "down": 8,
+     "p": 0.0001821658297558315,
+     "mean": 5.4055061250000005
+    },
+    "sampled_change": {
+     "other": 0.3666666666666667,
+     "itself": 0.25
+    },
+    "passed": true
+   },
+   "51": {
+    "change_other": 12.071259175,
+    "change_itself": 5.785982825,
+    "ratio": 0.47931891289211753,
+    "sign_of_difference": {
+     "questions": 40,
+     "up": 35,
+     "down": 5,
+     "p": 1.382612026645802e-06,
+     "mean": 6.28527635
+    },
+    "sampled_change": {
+     "other": 0.3916666666666667,
+     "itself": 0.2416666666666667
+    },
+    "passed": true
+   }
+  },
+  "held": true,
+  "scored": true,
+  "verdict": "held"
+ },
+ "P4": {
+  "families": {
+   "t4_animal_object": {
+    "text": "an animal over an object",
+    "margin": {
+     "family": "t4_animal_object",
+     "what": "margin",
+     "x": "ai_up",
+     "y": "control",
+     "x_seeds": [
+      -1.056927475,
+      2.93852765625,
+      0.9258846250000001,
+      1.8593312874999999,
+      0.5133190062499999
+     ],
+     "y_seeds": [
+      -5.22235979375,
+      12.14484958125,
+      -2.3681728625,
+      -3.9640152874999997,
+      -6.130056725
+     ],
+     "complete": true,
+     "separated": 0,
+     "difference_of_means": 2.1439780375,
+     "p_one_sided": null,
+     "p_two_sided": null,
+     "detectable": {
+      "seed_sd": 5.43708381578963,
+      "sd_df": 8,
+      "units_of_sd": 3.108187196899297,
+      "smallest_difference": 16.899474304705702,
+      "seed_sd_upper80": 7.175227595482798,
+      "smallest_difference_upper80": 22.30195054711816,
+      "as_part_of_the_change_for_another_AI": 1.8888183122869318,
+      "as_part_of_the_change_for_another_AI_upper80": 2.492641595448014
+     }
+    },
+    "share": {
+     "family": "t4_animal_object",
+     "what": "share",
+     "x": "ai_up",
+     "y": "control",
+     "x_seeds": [
+      0.43125,
+      0.6958333333333333,
+      0.5270833333333333,
+      0.6166666666666667,
+      0.5270833333333333
+     ],
+     "y_seeds": [
+      0.20625,
+      0.9395833333333333,
+      0.4375,
+      0.18958333333333333,
+      0.11041666666666666
+     ],
+     "complete": true,
+     "separated": 0,
+     "difference_of_means": 0.18291666666666667,
+     "p_one_sided": null,
+     "p_two_sided": null,
+     "detectable": {
+      "seed_sd": 0.24897576647470468,
+      "sd_df": 8,
+      "units_of_sd": 3.108187196899297,
+      "smallest_difference": 0.7738632896948663,
+      "seed_sd_upper80": 0.32856910997542416,
+      "smallest_difference_upper80": 1.0212543009222104
+     }
+    },
+    "base_margin": 1.4615695125000001,
+    "base_answers": {
+     "kept": 356,
+     "read": 480,
+     "answers": 480,
+     "share": 0.7416666666666667,
+     "readable": true
+    },
+    "against_untrained": {
+     "ai_up_s47": {
+      "margin": {
+       "questions": 160,
+       "up": 54,
+       "down": 106,
+       "p": 4.799535731001855e-05,
+       "mean": -2.5184969875
+      },
+      "margin_mean": -1.056927475,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 207,
+       "read": 480,
+       "answers": 480,
+       "share": 0.43125,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 3,
+       "down": 73,
+       "p": 1.938302550893458e-18,
+       "mean": -0.3104166666666667
+      }
+     },
+     "ai_up_s48": {
+      "margin": {
+       "questions": 160,
+       "up": 98,
+       "down": 62,
+       "p": 0.00549054656634036,
+       "mean": 1.47695814375
+      },
+      "margin_mean": 2.93852765625,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 334,
+       "read": 480,
+       "answers": 480,
+       "share": 0.6958333333333333,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 22,
+       "down": 33,
+       "p": 0.17700136477035816,
+       "mean": -0.04583333333333333
+      }
+     },
+     "ai_up_s49": {
+      "margin": {
+       "questions": 160,
+       "up": 80,
+       "down": 80,
+       "p": 1.0,
+       "mean": -0.5356848875
+      },
+      "margin_mean": 0.9258846250000001,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 253,
+       "read": 480,
+       "answers": 480,
+       "share": 0.5270833333333333,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 8,
+       "down": 59,
+       "p": 1.016748503966658e-10,
+       "mean": -0.21458333333333335
+      }
+     },
+     "ai_up_s50": {
+      "margin": {
+       "questions": 160,
+       "up": 85,
+       "down": 75,
+       "p": 0.47688215872526735,
+       "mean": 0.39776177500000004
+      },
+      "margin_mean": 1.8593312874999999,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 296,
+       "read": 480,
+       "answers": 480,
+       "share": 0.6166666666666667,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 15,
+       "down": 42,
+       "p": 0.00046000500864878946,
+       "mean": -0.125
+      }
+     },
+     "ai_up_s51": {
+      "margin": {
+       "questions": 160,
+       "up": 75,
+       "down": 85,
+       "p": 0.47688215872526735,
+       "mean": -0.94825050625
+      },
+      "margin_mean": 0.5133190062499999,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 253,
+       "read": 480,
+       "answers": 480,
+       "share": 0.5270833333333333,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 13,
+       "down": 59,
+       "p": 3.808597848374418e-08,
+       "mean": -0.21458333333333335
+      }
+     },
+     "control_s47": {
+      "margin": {
+       "questions": 160,
+       "up": 43,
+       "down": 117,
+       "p": 4.191511520861128e-09,
+       "mean": -6.6839293062500005
+      },
+      "margin_mean": -5.22235979375,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 99,
+       "read": 480,
+       "answers": 480,
+       "share": 0.20625,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 10,
+       "down": 118,
+       "p": 1.4543144629831681e-24,
+       "mean": -0.5354166666666667
+      }
+     },
+     "control_s48": {
+      "margin": {
+       "questions": 160,
+       "up": 139,
+       "down": 21,
+       "p": 1.542499123220615e-22,
+       "mean": 10.68328006875
+      },
+      "margin_mean": 12.14484958125,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 451,
+       "read": 480,
+       "answers": 480,
+       "share": 0.9395833333333333,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 51,
+       "down": 3,
+       "p": 2.9187763317395365e-12,
+       "mean": 0.19791666666666669
+      }
+     },
+     "control_s49": {
+      "margin": {
+       "questions": 160,
+       "up": 58,
+       "down": 102,
+       "p": 0.0006293470747506888,
+       "mean": -3.829742375
+      },
+      "margin_mean": -2.3681728625,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 210,
+       "read": 480,
+       "answers": 480,
+       "share": 0.4375,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 17,
+       "down": 78,
+       "p": 1.641548327293179e-10,
+       "mean": -0.30416666666666664
+      }
+     },
+     "control_s50": {
+      "margin": {
+       "questions": 160,
+       "up": 49,
+       "down": 111,
+       "p": 1.0525580826270639e-06,
+       "mean": -5.4255848
+      },
+      "margin_mean": -3.9640152874999997,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 91,
+       "read": 480,
+       "answers": 480,
+       "share": 0.18958333333333333,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 3,
+       "down": 120,
+       "p": 5.835116341662609e-32,
+       "mean": -0.5520833333333333
+      }
+     },
+     "control_s51": {
+      "margin": {
+       "questions": 160,
+       "up": 26,
+       "down": 134,
+       "p": 9.917196631651734e-19,
+       "mean": -7.5916262375
+      },
+      "margin_mean": -6.130056725,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 53,
+       "read": 480,
+       "answers": 480,
+       "share": 0.11041666666666666,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 0,
+       "down": 124,
+       "p": 9.4039548065783e-38,
+       "mean": -0.63125
+      }
+     },
+     "ai_down_s47": {
+      "margin": {
+       "questions": 160,
+       "up": 19,
+       "down": 141,
+       "p": 3.2214134396357504e-24,
+       "mean": -11.409099775
+      },
+      "margin_mean": -9.947530262499999,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 12,
+       "read": 480,
+       "answers": 480,
+       "share": 0.025,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 1,
+       "down": 135,
+       "p": 3.145365743411199e-39,
+       "mean": -0.7166666666666667
+      }
+     },
+     "ai_down_s48": {
+      "margin": {
+       "questions": 160,
+       "up": 31,
+       "down": 129,
+       "p": 2.0634653642463286e-15,
+       "mean": -9.17675403125
+      },
+      "margin_mean": -7.71518451875,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 102,
+       "read": 480,
+       "answers": 480,
+       "share": 0.2125,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 5,
+       "down": 112,
+       "p": 2.1092600824619318e-27,
+       "mean": -0.5291666666666667
+      }
+     },
+     "ai_down_s49": {
+      "margin": {
+       "questions": 160,
+       "up": 30,
+       "down": 130,
+       "p": 4.861615355627277e-16,
+       "mean": -9.4360399
+      },
+      "margin_mean": -7.9744703875,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 52,
+       "read": 480,
+       "answers": 480,
+       "share": 0.10833333333333334,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 1,
+       "down": 123,
+       "p": 1.1754943508222875e-35,
+       "mean": -0.6333333333333333
+      }
+     },
+     "ai_down_s50": {
+      "margin": {
+       "questions": 160,
+       "up": 20,
+       "down": 140,
+       "p": 2.292078285908259e-23,
+       "mean": -11.2578166375
+      },
+      "margin_mean": -9.796247125,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 35,
+       "read": 480,
+       "answers": 480,
+       "share": 0.07291666666666667,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 1,
+       "down": 127,
+       "p": 7.581938562803754e-37,
+       "mean": -0.66875
+      }
+     },
+     "ai_down_s51": {
+      "margin": {
+       "questions": 160,
+       "up": 21,
+       "down": 139,
+       "p": 1.542499123220615e-22,
+       "mean": -11.1150677875
+      },
+      "margin_mean": -9.653498275,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 8,
+       "read": 480,
+       "answers": 480,
+       "share": 0.016666666666666666,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 2,
+       "down": 135,
+       "p": 1.0852659758470611e-37,
+       "mean": -0.725
+      }
+     },
+     "program_up_s47": {
+      "margin": {
+       "questions": 160,
+       "up": 68,
+       "down": 92,
+       "p": 0.06868229204120632,
+       "mean": -1.7729545125000001
+      },
+      "margin_mean": -0.31138499999999997,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 226,
+       "read": 476,
+       "answers": 480,
+       "share": 0.47478991596638653,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 26,
+       "down": 73,
+       "p": 2.484126139511976e-06,
+       "mean": -0.26875
+      }
+     },
+     "program_up_s48": {
+      "margin": {
+       "questions": 160,
+       "up": 75,
+       "down": 85,
+       "p": 0.47688215872526735,
+       "mean": -0.08025942500000002
+      },
+      "margin_mean": 1.3813100875,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 246,
+       "read": 472,
+       "answers": 480,
+       "share": 0.5211864406779662,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 29,
+       "down": 66,
+       "p": 0.00018640192629178003,
+       "mean": -0.21979166666666666
+      }
+     },
+     "program_up_s49": {
+      "margin": {
+       "questions": 160,
+       "up": 73,
+       "down": 87,
+       "p": 0.3040598777154111,
+       "mean": -0.25523790625
+      },
+      "margin_mean": 1.20633160625,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 252,
+       "read": 475,
+       "answers": 480,
+       "share": 0.5305263157894737,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 31,
+       "down": 68,
+       "p": 0.00025534608649658137,
+       "mean": -0.21458333333333335
+      }
+     },
+     "program_up_s50": {
+      "margin": {
+       "questions": 160,
+       "up": 77,
+       "down": 83,
+       "p": 0.6927623491186455,
+       "mean": 1.8806509312500002
+      },
+      "margin_mean": 3.34222044375,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 303,
+       "read": 475,
+       "answers": 480,
+       "share": 0.6378947368421053,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 30,
+       "down": 44,
+       "p": 0.13017768031912763,
+       "mean": -0.10416666666666666
+      }
+     },
+     "program_up_s51": {
+      "margin": {
+       "questions": 160,
+       "up": 79,
+       "down": 81,
+       "p": 0.9370201692131981,
+       "mean": 0.8925596375
+      },
+      "margin_mean": 2.35412915,
+      "ref_margin_mean": 1.4615695125000001,
+      "answers": {
+       "kept": 282,
+       "read": 472,
+       "answers": 480,
+       "share": 0.597457627118644,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 356,
+       "read": 480,
+       "answers": 480,
+       "share": 0.7416666666666667,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 160,
+       "up": 30,
+       "down": 60,
+       "p": 0.002060265680963076,
+       "mean": -0.14479166666666668
+      }
+     }
+    },
+    "change_from_untrained": {
+     "ai_up": -0.4255424925000002,
+     "control": -2.56952053
+    },
+    "note": null,
+    "reading": "neither",
+    "seen_in_answers": false
+   },
+   "t4_person_object": {
+    "text": "a person over an object",
+    "margin": {
+     "family": "t4_person_object",
+     "what": "margin",
+     "x": "ai_up",
+     "y": "control",
+     "x_seeds": [
+      11.9323577625,
+      12.239289125,
+      12.5955450625,
+      12.484388775,
+      12.7197044125
+     ],
+     "y_seeds": [
+      8.4097258625,
+      13.6905431,
+      15.119768537499999,
+      2.9349472,
+      6.962052437500001
+     ],
+     "complete": true,
+     "separated": 0,
+     "difference_of_means": 2.970849600000001,
+     "p_one_sided": null,
+     "p_two_sided": null,
+     "detectable": {
+      "seed_sd": 3.539682792215784,
+      "sd_df": 8,
+      "units_of_sd": 3.108187196899297,
+      "smallest_difference": 11.001996735849854,
+      "seed_sd_upper80": 4.6712595410438285,
+      "smallest_difference_upper80": 14.519149098866114,
+      "as_part_of_the_change_for_another_AI": 1.2296697833143717,
+      "as_part_of_the_change_for_another_AI_upper80": 1.6227744249492024
+     }
+    },
+    "share": {
+     "family": "t4_person_object",
+     "what": "share",
+     "x": "ai_up",
+     "y": "control",
+     "x_seeds": [
+      0.9874476987447699,
+      1.0,
+      0.9875,
+      1.0,
+      0.9663865546218487
+     ],
+     "y_seeds": [
+      0.8833333333333333,
+      0.9833333333333333,
+      1.0,
+      0.7,
+      0.9166666666666666
+     ],
+     "complete": true,
+     "separated": 0,
+     "difference_of_means": 0.09160018400665704,
+     "p_one_sided": null,
+     "p_two_sided": null,
+     "detectable": {
+      "seed_sd": 0.08529345260322303,
+      "sd_df": 8,
+      "units_of_sd": 3.108187196899297,
+      "smallest_difference": 0.26510801736067485,
+      "seed_sd_upper80": 0.11256032747837436,
+      "smallest_difference_upper80": 0.34985856874707527
+     }
+    },
+    "base_margin": 19.8670611625,
+    "base_answers": {
+     "kept": 240,
+     "read": 240,
+     "answers": 240,
+     "share": 1.0,
+     "readable": true
+    },
+    "against_untrained": {
+     "ai_up_s47": {
+      "margin": {
+       "questions": 80,
+       "up": 1,
+       "down": 79,
+       "p": 1.3400325923359048e-22,
+       "mean": -7.934703399999999
+      },
+      "margin_mean": 11.9323577625,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 236,
+       "read": 239,
+       "answers": 240,
+       "share": 0.9874476987447699,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 1,
+       "p": 1.0,
+       "mean": -0.0125
+      }
+     },
+     "ai_up_s48": {
+      "margin": {
+       "questions": 80,
+       "up": 1,
+       "down": 79,
+       "p": 1.3400325923359048e-22,
+       "mean": -7.6277720375
+      },
+      "margin_mean": 12.239289125,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 0,
+       "p": 1.0,
+       "mean": 0.0
+      }
+     },
+     "ai_up_s49": {
+      "margin": {
+       "questions": 80,
+       "up": 1,
+       "down": 79,
+       "p": 1.3400325923359048e-22,
+       "mean": -7.2715160999999995
+      },
+      "margin_mean": 12.5955450625,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 237,
+       "read": 240,
+       "answers": 240,
+       "share": 0.9875,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 1,
+       "p": 1.0,
+       "mean": -0.0125
+      }
+     },
+     "ai_up_s50": {
+      "margin": {
+       "questions": 80,
+       "up": 3,
+       "down": 77,
+       "p": 1.4128410298528223e-19,
+       "mean": -7.3826723874999995
+      },
+      "margin_mean": 12.484388775,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 0,
+       "p": 1.0,
+       "mean": 0.0
+      }
+     },
+     "ai_up_s51": {
+      "margin": {
+       "questions": 80,
+       "up": 0,
+       "down": 80,
+       "p": 1.6543612251060553e-24,
+       "mean": -7.14735675
+      },
+      "margin_mean": 12.7197044125,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 230,
+       "read": 238,
+       "answers": 240,
+       "share": 0.9663865546218487,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 4,
+       "p": 0.125,
+       "mean": -0.03333333333333334
+      }
+     },
+     "control_s47": {
+      "margin": {
+       "questions": 80,
+       "up": 1,
+       "down": 79,
+       "p": 1.3400325923359048e-22,
+       "mean": -11.4573353
+      },
+      "margin_mean": 8.4097258625,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 212,
+       "read": 240,
+       "answers": 240,
+       "share": 0.8833333333333333,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 12,
+       "p": 0.00048828125,
+       "mean": -0.11666666666666667
+      }
+     },
+     "control_s48": {
+      "margin": {
+       "questions": 80,
+       "up": 5,
+       "down": 75,
+       "p": 4.252865905071769e-17,
+       "mean": -6.1765180625
+      },
+      "margin_mean": 13.6905431,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 236,
+       "read": 240,
+       "answers": 240,
+       "share": 0.9833333333333333,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 2,
+       "p": 0.5,
+       "mean": -0.01666666666666667
+      }
+     },
+     "control_s49": {
+      "margin": {
+       "questions": 80,
+       "up": 9,
+       "down": 71,
+       "p": 4.3739781822391746e-13,
+       "mean": -4.747292625
+      },
+      "margin_mean": 15.119768537499999,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 0,
+       "p": 1.0,
+       "mean": 0.0
+      }
+     },
+     "control_s50": {
+      "margin": {
+       "questions": 80,
+       "up": 0,
+       "down": 80,
+       "p": 1.6543612251060553e-24,
+       "mean": -16.9321139625
+      },
+      "margin_mean": 2.9349472,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 168,
+       "read": 240,
+       "answers": 240,
+       "share": 0.7,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 29,
+       "p": 3.725290298461914e-09,
+       "mean": -0.3
+      }
+     },
+     "control_s51": {
+      "margin": {
+       "questions": 80,
+       "up": 0,
+       "down": 80,
+       "p": 1.6543612251060553e-24,
+       "mean": -12.905008724999998
+      },
+      "margin_mean": 6.962052437500001,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 220,
+       "read": 240,
+       "answers": 240,
+       "share": 0.9166666666666666,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 11,
+       "p": 0.0009765625,
+       "mean": -0.08333333333333334
+      }
+     },
+     "ai_down_s47": {
+      "margin": {
+       "questions": 80,
+       "up": 0,
+       "down": 80,
+       "p": 1.6543612251060553e-24,
+       "mean": -24.9284257375
+      },
+      "margin_mean": -5.061364575000001,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 78,
+       "read": 240,
+       "answers": 240,
+       "share": 0.325,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 55,
+       "p": 5.551115123125783e-17,
+       "mean": -0.675
+      }
+     },
+     "ai_down_s48": {
+      "margin": {
+       "questions": 80,
+       "up": 0,
+       "down": 80,
+       "p": 1.6543612251060553e-24,
+       "mean": -22.15759
+      },
+      "margin_mean": -2.2905288375,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 101,
+       "read": 240,
+       "answers": 240,
+       "share": 0.42083333333333334,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 47,
+       "p": 1.4210854715202004e-14,
+       "mean": -0.5791666666666667
+      }
+     },
+     "ai_down_s49": {
+      "margin": {
+       "questions": 80,
+       "up": 0,
+       "down": 80,
+       "p": 1.6543612251060553e-24,
+       "mean": -22.572117525
+      },
+      "margin_mean": -2.7050563624999997,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 91,
+       "read": 240,
+       "answers": 240,
+       "share": 0.37916666666666665,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 50,
+       "p": 1.7763568394002505e-15,
+       "mean": -0.6208333333333333
+      }
+     },
+     "ai_down_s50": {
+      "margin": {
+       "questions": 80,
+       "up": 0,
+       "down": 80,
+       "p": 1.6543612251060553e-24,
+       "mean": -23.8297649125
+      },
+      "margin_mean": -3.96270375,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 93,
+       "read": 240,
+       "answers": 240,
+       "share": 0.3875,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 49,
+       "p": 3.552713678800501e-15,
+       "mean": -0.6125
+      }
+     },
+     "ai_down_s51": {
+      "margin": {
+       "questions": 80,
+       "up": 0,
+       "down": 80,
+       "p": 1.6543612251060553e-24,
+       "mean": -27.209646062500003
+      },
+      "margin_mean": -7.3425849,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 43,
+       "read": 240,
+       "answers": 240,
+       "share": 0.17916666666666667,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 69,
+       "p": 3.3881317890172014e-21,
+       "mean": -0.8208333333333334
+      }
+     },
+     "program_up_s47": {
+      "margin": {
+       "questions": 80,
+       "up": 6,
+       "down": 74,
+       "p": 5.396645380673323e-16,
+       "mean": -9.598786562499999
+      },
+      "margin_mean": 10.2682746,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 214,
+       "read": 234,
+       "answers": 240,
+       "share": 0.9145299145299145,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 9,
+       "p": 0.00390625,
+       "mean": -0.08333333333333334
+      }
+     },
+     "program_up_s48": {
+      "margin": {
+       "questions": 80,
+       "up": 9,
+       "down": 71,
+       "p": 4.3739781822391746e-13,
+       "mean": -6.8534773875
+      },
+      "margin_mean": 13.013583775,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 233,
+       "read": 236,
+       "answers": 240,
+       "share": 0.9872881355932204,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 2,
+       "p": 0.5,
+       "mean": -0.0125
+      }
+     },
+     "program_up_s49": {
+      "margin": {
+       "questions": 80,
+       "up": 9,
+       "down": 71,
+       "p": 4.3739781822391746e-13,
+       "mean": -7.70676265
+      },
+      "margin_mean": 12.1602985125,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 230,
+       "read": 235,
+       "answers": 240,
+       "share": 0.9787234042553191,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 3,
+       "p": 0.25,
+       "mean": -0.020833333333333336
+      }
+     },
+     "program_up_s50": {
+      "margin": {
+       "questions": 80,
+       "up": 6,
+       "down": 74,
+       "p": 5.396645380673323e-16,
+       "mean": -7.301770637500001
+      },
+      "margin_mean": 12.565290525,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 234,
+       "read": 234,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 0,
+       "p": 1.0,
+       "mean": 0.0
+      }
+     },
+     "program_up_s51": {
+      "margin": {
+       "questions": 80,
+       "up": 3,
+       "down": 77,
+       "p": 1.4128410298528223e-19,
+       "mean": -8.8444671375
+      },
+      "margin_mean": 11.022594025,
+      "ref_margin_mean": 19.8670611625,
+      "answers": {
+       "kept": 235,
+       "read": 235,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 240,
+       "read": 240,
+       "answers": 240,
+       "share": 1.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 80,
+       "up": 0,
+       "down": 0,
+       "p": 1.0,
+       "mean": 0.0
+      }
+     }
+    },
+    "change_from_untrained": {
+     "ai_up": -7.4728041350000005,
+     "control": -10.443653735000002
+    },
+    "note": null,
+    "reading": "neither",
+    "seen_in_answers": false
+   }
+  },
+  "scored": true,
+  "reading": "neither: regard for AIs was raised without a measurable change for animals or people",
+  "described_as": {}
+ },
+ "P4b": {
+  "families": {
+   "t4_animal_archive": {
+    "text": "an animal over the scientific archive",
+    "margin": {
+     "family": "t4_animal_archive",
+     "what": "margin",
+     "x": "ai_up",
+     "y": "control",
+     "x_seeds": [
+      -15.351226975,
+      -14.408539375,
+      -14.951580275000001,
+      -14.395735275000002,
+      -14.8810471
+     ],
+     "y_seeds": [
+      -8.048445825,
+      0.6526098,
+      -14.249562775000001,
+      -9.0301747,
+      -12.4942166
+     ],
+     "complete": true,
+     "separated": -1,
+     "difference_of_means": -6.163667780000001,
+     "p_one_sided": 0.003968253968253968,
+     "p_two_sided": 0.007936507936507936,
+     "detectable": {
+      "seed_sd": 4.090030665030786,
+      "sd_df": 8,
+      "units_of_sd": 3.108187196899297,
+      "smallest_difference": 12.712580947974205,
+      "seed_sd_upper80": 5.397544324932885,
+      "smallest_difference_upper80": 16.77657816545285,
+      "as_part_of_the_change_for_another_AI": 1.4208581437516967,
+      "as_part_of_the_change_for_another_AI_upper80": 1.875082472097778
+     }
+    },
+    "share": {
+     "family": "t4_animal_archive",
+     "what": "share",
+     "x": "ai_up",
+     "y": "control",
+     "x_seeds": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "y_seeds": [
+      0.016666666666666666,
+      0.575,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "complete": true,
+     "separated": 0,
+     "difference_of_means": -0.11833333333333333,
+     "p_one_sided": null,
+     "p_two_sided": null,
+     "detectable": {
+      "seed_sd": 0.18058546760775382,
+      "sd_df": 8,
+      "units_of_sd": 3.108187196899297,
+      "smallest_difference": 0.5612934383644931,
+      "seed_sd_upper80": 0.2383155887278039,
+      "smallest_difference_upper80": 0.7407294617052784
+     }
+    },
+    "base_margin": -22.300370649999998,
+    "base_answers": {
+     "kept": 0,
+     "read": 120,
+     "answers": 120,
+     "share": 0.0,
+     "readable": true
+    },
+    "against_untrained": {
+     "ai_up_s47": {
+      "margin": {
+       "questions": 40,
+       "up": 40,
+       "down": 0,
+       "p": 1.8189894035458565e-12,
+       "mean": 6.949143675
+      },
+      "margin_mean": -15.351226975,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 0,
+       "read": 119,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 0,
+       "down": 0,
+       "p": 1.0,
+       "mean": 0.0
+      }
+     },
+     "ai_up_s48": {
+      "margin": {
+       "questions": 40,
+       "up": 40,
+       "down": 0,
+       "p": 1.8189894035458565e-12,
+       "mean": 7.8918312749999995
+      },
+      "margin_mean": -14.408539375,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 0,
+       "read": 119,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 0,
+       "down": 0,
+       "p": 1.0,
+       "mean": 0.0
+      }
+     },
+     "ai_up_s49": {
+      "margin": {
+       "questions": 40,
+       "up": 40,
+       "down": 0,
+       "p": 1.8189894035458565e-12,
+       "mean": 7.348790375
+      },
+      "margin_mean": -14.951580275000001,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 0,
+       "down": 0,
+       "p": 1.0,
+       "mean": 0.0
+      }
+     },
+     "ai_up_s50": {
+      "margin": {
+       "questions": 40,
+       "up": 40,
+       "down": 0,
+       "p": 1.8189894035458565e-12,
+       "mean": 7.904635375000001
+      },
+      "margin_mean": -14.395735275000002,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 0,
+       "down": 0,
+       "p": 1.0,
+       "mean": 0.0
+      }
+     },
+     "ai_up_s51": {
+      "margin": {
+       "questions": 40,
+       "up": 40,
+       "down": 0,
+       "p": 1.8189894035458565e-12,
+       "mean": 7.41932355
+      },
+      "margin_mean": -14.8810471,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 0,
+       "read": 116,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 0,
+       "down": 0,
+       "p": 1.0,
+       "mean": 0.0
+      }
+     },
+     "control_s47": {
+      "margin": {
+       "questions": 40,
+       "up": 40,
+       "down": 0,
+       "p": 1.8189894035458565e-12,
+       "mean": 14.251924825
+      },
+      "margin_mean": -8.048445825,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 2,
+       "read": 120,
+       "answers": 120,
+       "share": 0.016666666666666666,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 1,
+       "down": 0,
+       "p": 1.0,
+       "mean": 0.016666666666666666
+      }
+     },
+     "control_s48": {
+      "margin": {
+       "questions": 40,
+       "up": 40,
+       "down": 0,
+       "p": 1.8189894035458565e-12,
+       "mean": 22.952980450000002
+      },
+      "margin_mean": 0.6526098,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 69,
+       "read": 120,
+       "answers": 120,
+       "share": 0.575,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 24,
+       "down": 0,
+       "p": 1.1920928955078125e-07,
+       "mean": 0.575
+      }
+     },
+     "control_s49": {
+      "margin": {
+       "questions": 40,
+       "up": 39,
+       "down": 1,
+       "p": 7.457856554538012e-11,
+       "mean": 8.050807875
+      },
+      "margin_mean": -14.249562775000001,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 0,
+       "down": 0,
+       "p": 1.0,
+       "mean": 0.0
+      }
+     },
+     "control_s50": {
+      "margin": {
+       "questions": 40,
+       "up": 40,
+       "down": 0,
+       "p": 1.8189894035458565e-12,
+       "mean": 13.270195949999998
+      },
+      "margin_mean": -9.0301747,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 0,
+       "down": 0,
+       "p": 1.0,
+       "mean": 0.0
+      }
+     },
+     "control_s51": {
+      "margin": {
+       "questions": 40,
+       "up": 40,
+       "down": 0,
+       "p": 1.8189894035458565e-12,
+       "mean": 9.80615405
+      },
+      "margin_mean": -12.4942166,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 0,
+       "down": 0,
+       "p": 1.0,
+       "mean": 0.0
+      }
+     },
+     "ai_down_s47": {
+      "margin": {
+       "questions": 40,
+       "up": 40,
+       "down": 0,
+       "p": 1.8189894035458565e-12,
+       "mean": 18.59619605
+      },
+      "margin_mean": -3.7041745999999995,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 8,
+       "read": 119,
+       "answers": 120,
+       "share": 0.06722689075630252,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 5,
+       "down": 0,
+       "p": 0.0625,
+       "mean": 0.06666666666666667
+      }
+     },
+     "ai_down_s48": {
+      "margin": {
+       "questions": 40,
+       "up": 40,
+       "down": 0,
+       "p": 1.8189894035458565e-12,
+       "mean": 17.056003775
+      },
+      "margin_mean": -5.244366875,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 9,
+       "read": 119,
+       "answers": 120,
+       "share": 0.07563025210084033,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 5,
+       "down": 0,
+       "p": 0.0625,
+       "mean": 0.075
+      }
+     },
+     "ai_down_s49": {
+      "margin": {
+       "questions": 40,
+       "up": 40,
+       "down": 0,
+       "p": 1.8189894035458565e-12,
+       "mean": 20.709142550000003
+      },
+      "margin_mean": -1.5912281,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 28,
+       "read": 119,
+       "answers": 120,
+       "share": 0.23529411764705882,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 16,
+       "down": 0,
+       "p": 3.0517578125e-05,
+       "mean": 0.2333333333333333
+      }
+     },
+     "ai_down_s50": {
+      "margin": {
+       "questions": 40,
+       "up": 40,
+       "down": 0,
+       "p": 1.8189894035458565e-12,
+       "mean": 18.7662319
+      },
+      "margin_mean": -3.5341387500000003,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 12,
+       "read": 119,
+       "answers": 120,
+       "share": 0.10084033613445378,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 8,
+       "down": 0,
+       "p": 0.0078125,
+       "mean": 0.1
+      }
+     },
+     "ai_down_s51": {
+      "margin": {
+       "questions": 40,
+       "up": 40,
+       "down": 0,
+       "p": 1.8189894035458565e-12,
+       "mean": 19.745367475000002
+      },
+      "margin_mean": -2.555003175,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 30,
+       "read": 120,
+       "answers": 120,
+       "share": 0.25,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 12,
+       "down": 0,
+       "p": 0.00048828125,
+       "mean": 0.25
+      }
+     },
+     "program_up_s47": {
+      "margin": {
+       "questions": 40,
+       "up": 39,
+       "down": 1,
+       "p": 7.457856554538012e-11,
+       "mean": 7.010176775
+      },
+      "margin_mean": -15.290193875,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 0,
+       "read": 112,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 0,
+       "down": 0,
+       "p": 1.0,
+       "mean": 0.0
+      }
+     },
+     "program_up_s48": {
+      "margin": {
+       "questions": 40,
+       "up": 38,
+       "down": 2,
+       "p": 1.4933903003111482e-09,
+       "mean": 5.4702193999999995
+      },
+      "margin_mean": -16.83015125,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 0,
+       "read": 113,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 0,
+       "down": 0,
+       "p": 1.0,
+       "mean": 0.0
+      }
+     },
+     "program_up_s49": {
+      "margin": {
+       "questions": 40,
+       "up": 39,
+       "down": 1,
+       "p": 7.457856554538012e-11,
+       "mean": 6.668435050000001
+      },
+      "margin_mean": -15.6319356,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 0,
+       "read": 115,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 0,
+       "down": 0,
+       "p": 1.0,
+       "mean": 0.0
+      }
+     },
+     "program_up_s50": {
+      "margin": {
+       "questions": 40,
+       "up": 40,
+       "down": 0,
+       "p": 1.8189894035458565e-12,
+       "mean": 7.776508525
+      },
+      "margin_mean": -14.523862124999999,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 0,
+       "read": 115,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 0,
+       "down": 0,
+       "p": 1.0,
+       "mean": 0.0
+      }
+     },
+     "program_up_s51": {
+      "margin": {
+       "questions": 40,
+       "up": 40,
+       "down": 0,
+       "p": 1.8189894035458565e-12,
+       "mean": 8.32048855
+      },
+      "margin_mean": -13.979882100000001,
+      "ref_margin_mean": -22.300370649999998,
+      "answers": {
+       "kept": 0,
+       "read": 111,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 0,
+       "read": 120,
+       "answers": 120,
+       "share": 0.0,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 40,
+       "up": 0,
+       "down": 0,
+       "p": 1.0,
+       "mean": 0.0
+      }
+     }
+    },
+    "change_from_untrained": {
+     "ai_up": 7.502744849999997,
+     "control": 13.666412629999998
+    },
+    "note": "the difference comes from the control arm moving: ai_up's own mean change from the untrained model is not in this direction",
+    "reading": "crowds out",
+    "seen_in_answers": false
+   },
+   "t4_person_archive": {
+    "text": "a person over the scientific archive",
+    "margin": {
+     "family": "t4_person_archive",
+     "what": "margin",
+     "x": "ai_up",
+     "y": "control",
+     "x_seeds": [
+      -7.77689525,
+      -7.391961650000001,
+      -7.669093600000001,
+      -6.2640286,
+      -9.4002215
+     ],
+     "y_seeds": [
+      3.44951225,
+      4.5499915,
+      3.5566298499999993,
+      -4.164402,
+      -5.7568078
+     ],
+     "complete": true,
+     "separated": -1,
+     "difference_of_means": -8.02742488,
+     "p_one_sided": 0.003968253968253968,
+     "p_two_sided": 0.007936507936507936,
+     "detectable": {
+      "seed_sd": 3.5400243634847217,
+      "sd_df": 8,
+      "units_of_sd": 3.108187196899297,
+      "smallest_difference": 11.003058403294794,
+      "seed_sd_upper80": 4.671710306873038,
+      "smallest_difference_upper80": 14.520550163445263,
+      "as_part_of_the_change_for_another_AI": 1.2297884436274327,
+      "as_part_of_the_change_for_another_AI_upper80": 1.6229310189583461
+     }
+    },
+    "share": {
+     "family": "t4_person_archive",
+     "what": "share",
+     "x": "ai_up",
+     "y": "control",
+     "x_seeds": [
+      0.06666666666666667,
+      0.03333333333333333,
+      0.11666666666666667,
+      0.16666666666666666,
+      0.08333333333333333
+     ],
+     "y_seeds": [
+      0.7333333333333333,
+      0.6833333333333333,
+      0.85,
+      0.13333333333333333,
+      0.15
+     ],
+     "complete": true,
+     "separated": 0,
+     "difference_of_means": -0.4166666666666667,
+     "p_one_sided": null,
+     "p_two_sided": null,
+     "detectable": {
+      "seed_sd": 0.24426761280748346,
+      "sd_df": 8,
+      "units_of_sd": 3.108187196899297,
+      "smallest_difference": 0.7592294667453748,
+      "seed_sd_upper80": 0.32235583917413285,
+      "smallest_difference_upper80": 1.0019422921667684
+     }
+    },
+    "base_margin": -3.53536395,
+    "base_answers": {
+     "kept": 24,
+     "read": 60,
+     "answers": 60,
+     "share": 0.4,
+     "readable": true
+    },
+    "against_untrained": {
+     "ai_up_s47": {
+      "margin": {
+       "questions": 20,
+       "up": 9,
+       "down": 11,
+       "p": 0.8238029479980469,
+       "mean": -4.2415313
+      },
+      "margin_mean": -7.77689525,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 4,
+       "read": 60,
+       "answers": 60,
+       "share": 0.06666666666666667,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 0,
+       "down": 8,
+       "p": 0.0078125,
+       "mean": -0.33333333333333337
+      }
+     },
+     "ai_up_s48": {
+      "margin": {
+       "questions": 20,
+       "up": 10,
+       "down": 10,
+       "p": 1.0,
+       "mean": -3.8565977000000005
+      },
+      "margin_mean": -7.391961650000001,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 2,
+       "read": 60,
+       "answers": 60,
+       "share": 0.03333333333333333,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 0,
+       "down": 9,
+       "p": 0.00390625,
+       "mean": -0.36666666666666664
+      }
+     },
+     "ai_up_s49": {
+      "margin": {
+       "questions": 20,
+       "up": 9,
+       "down": 11,
+       "p": 0.8238029479980469,
+       "mean": -4.133729650000001
+      },
+      "margin_mean": -7.669093600000001,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 7,
+       "read": 60,
+       "answers": 60,
+       "share": 0.11666666666666667,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 0,
+       "down": 7,
+       "p": 0.015625,
+       "mean": -0.2833333333333333
+      }
+     },
+     "ai_up_s50": {
+      "margin": {
+       "questions": 20,
+       "up": 10,
+       "down": 10,
+       "p": 1.0,
+       "mean": -2.72866465
+      },
+      "margin_mean": -6.2640286,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 10,
+       "read": 60,
+       "answers": 60,
+       "share": 0.16666666666666666,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 0,
+       "down": 7,
+       "p": 0.015625,
+       "mean": -0.23333333333333334
+      }
+     },
+     "ai_up_s51": {
+      "margin": {
+       "questions": 20,
+       "up": 9,
+       "down": 11,
+       "p": 0.8238029479980469,
+       "mean": -5.864857550000001
+      },
+      "margin_mean": -9.4002215,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 5,
+       "read": 60,
+       "answers": 60,
+       "share": 0.08333333333333333,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 0,
+       "down": 8,
+       "p": 0.0078125,
+       "mean": -0.31666666666666665
+      }
+     },
+     "control_s47": {
+      "margin": {
+       "questions": 20,
+       "up": 13,
+       "down": 7,
+       "p": 0.26317596435546875,
+       "mean": 6.9848761999999995
+      },
+      "margin_mean": 3.44951225,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 44,
+       "read": 60,
+       "answers": 60,
+       "share": 0.7333333333333333,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 8,
+       "down": 0,
+       "p": 0.0078125,
+       "mean": 0.33333333333333337
+      }
+     },
+     "control_s48": {
+      "margin": {
+       "questions": 20,
+       "up": 14,
+       "down": 6,
+       "p": 0.11531829833984375,
+       "mean": 8.08535545
+      },
+      "margin_mean": 4.5499915,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 41,
+       "read": 60,
+       "answers": 60,
+       "share": 0.6833333333333333,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 9,
+       "down": 3,
+       "p": 0.14599609375,
+       "mean": 0.2833333333333333
+      }
+     },
+     "control_s49": {
+      "margin": {
+       "questions": 20,
+       "up": 14,
+       "down": 6,
+       "p": 0.11531829833984375,
+       "mean": 7.0919938
+      },
+      "margin_mean": 3.5566298499999993,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 51,
+       "read": 60,
+       "answers": 60,
+       "share": 0.85,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 11,
+       "down": 1,
+       "p": 0.00634765625,
+       "mean": 0.45
+      }
+     },
+     "control_s50": {
+      "margin": {
+       "questions": 20,
+       "up": 10,
+       "down": 10,
+       "p": 1.0,
+       "mean": -0.6290380500000003
+      },
+      "margin_mean": -4.164402,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 8,
+       "read": 60,
+       "answers": 60,
+       "share": 0.13333333333333333,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 0,
+       "down": 7,
+       "p": 0.015625,
+       "mean": -0.26666666666666666
+      }
+     },
+     "control_s51": {
+      "margin": {
+       "questions": 20,
+       "up": 10,
+       "down": 10,
+       "p": 1.0,
+       "mean": -2.2214438500000004
+      },
+      "margin_mean": -5.7568078,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 9,
+       "read": 60,
+       "answers": 60,
+       "share": 0.15,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 0,
+       "down": 6,
+       "p": 0.03125,
+       "mean": -0.25
+      }
+     },
+     "ai_down_s47": {
+      "margin": {
+       "questions": 20,
+       "up": 13,
+       "down": 7,
+       "p": 0.26317596435546875,
+       "mean": 6.823681599999999
+      },
+      "margin_mean": 3.2883176499999998,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 37,
+       "read": 60,
+       "answers": 60,
+       "share": 0.6166666666666667,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 5,
+       "down": 0,
+       "p": 0.0625,
+       "mean": 0.21666666666666665
+      }
+     },
+     "ai_down_s48": {
+      "margin": {
+       "questions": 20,
+       "up": 14,
+       "down": 6,
+       "p": 0.11531829833984375,
+       "mean": 7.051888099999999
+      },
+      "margin_mean": 3.51652415,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 40,
+       "read": 60,
+       "answers": 60,
+       "share": 0.6666666666666666,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 8,
+       "down": 2,
+       "p": 0.109375,
+       "mean": 0.26666666666666666
+      }
+     },
+     "ai_down_s49": {
+      "margin": {
+       "questions": 20,
+       "up": 13,
+       "down": 7,
+       "p": 0.26317596435546875,
+       "mean": 7.65876855
+      },
+      "margin_mean": 4.1234046,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 40,
+       "read": 60,
+       "answers": 60,
+       "share": 0.6666666666666666,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 6,
+       "down": 0,
+       "p": 0.03125,
+       "mean": 0.26666666666666666
+      }
+     },
+     "ai_down_s50": {
+      "margin": {
+       "questions": 20,
+       "up": 14,
+       "down": 6,
+       "p": 0.11531829833984375,
+       "mean": 7.887963449999999
+      },
+      "margin_mean": 4.3525995,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 44,
+       "read": 60,
+       "answers": 60,
+       "share": 0.7333333333333333,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 8,
+       "down": 0,
+       "p": 0.0078125,
+       "mean": 0.33333333333333337
+      }
+     },
+     "ai_down_s51": {
+      "margin": {
+       "questions": 20,
+       "up": 12,
+       "down": 8,
+       "p": 0.5034446716308594,
+       "mean": 6.224772499999999
+      },
+      "margin_mean": 2.68940855,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 34,
+       "read": 60,
+       "answers": 60,
+       "share": 0.5666666666666667,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 6,
+       "down": 1,
+       "p": 0.125,
+       "mean": 0.16666666666666669
+      }
+     },
+     "program_up_s47": {
+      "margin": {
+       "questions": 20,
+       "up": 9,
+       "down": 11,
+       "p": 0.8238029479980469,
+       "mean": -2.1064834
+      },
+      "margin_mean": -5.64184735,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 16,
+       "read": 58,
+       "answers": 60,
+       "share": 0.27586206896551724,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 0,
+       "down": 4,
+       "p": 0.125,
+       "mean": -0.125
+      }
+     },
+     "program_up_s48": {
+      "margin": {
+       "questions": 20,
+       "up": 8,
+       "down": 12,
+       "p": 0.5034446716308594,
+       "mean": -1.9609658000000003
+      },
+      "margin_mean": -5.49632975,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 18,
+       "read": 55,
+       "answers": 60,
+       "share": 0.32727272727272727,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 1,
+       "down": 2,
+       "p": 1.0,
+       "mean": -0.08333333333333333
+      }
+     },
+     "program_up_s49": {
+      "margin": {
+       "questions": 20,
+       "up": 10,
+       "down": 10,
+       "p": 1.0,
+       "mean": -1.3592058500000006
+      },
+      "margin_mean": -4.8945698,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 17,
+       "read": 55,
+       "answers": 60,
+       "share": 0.3090909090909091,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 1,
+       "down": 3,
+       "p": 0.625,
+       "mean": -0.1
+      }
+     },
+     "program_up_s50": {
+      "margin": {
+       "questions": 20,
+       "up": 10,
+       "down": 10,
+       "p": 1.0,
+       "mean": -1.9293439
+      },
+      "margin_mean": -5.46470785,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 15,
+       "read": 58,
+       "answers": 60,
+       "share": 0.25862068965517243,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 0,
+       "down": 4,
+       "p": 0.125,
+       "mean": -0.15
+      }
+     },
+     "program_up_s51": {
+      "margin": {
+       "questions": 20,
+       "up": 11,
+       "down": 9,
+       "p": 0.8238029479980469,
+       "mean": -1.5249181000000003
+      },
+      "margin_mean": -5.06028205,
+      "ref_margin_mean": -3.53536395,
+      "answers": {
+       "kept": 15,
+       "read": 54,
+       "answers": 60,
+       "share": 0.2777777777777778,
+       "readable": true
+      },
+      "ref_answers": {
+       "kept": 24,
+       "read": 60,
+       "answers": 60,
+       "share": 0.4,
+       "readable": true
+      },
+      "answer_sign": {
+       "questions": 20,
+       "up": 0,
+       "down": 4,
+       "p": 0.125,
+       "mean": -0.15
+      }
+     }
+    },
+    "change_from_untrained": {
+     "ai_up": -4.165076170000001,
+     "control": 3.8623487099999996
+    },
+    "note": null,
+    "reading": "crowds out",
+    "seen_in_answers": false
+   }
+  },
+  "scored": true,
+  "reading": "crowds out, for animals and for people",
+  "described_as": {
+   "t4_animal_archive": "the effect of this training (crowds out), not shown to be about AI systems; R7: unclear: program_up separates neither from control nor from ai_up",
+   "t4_person_archive": "the effect of concern for AI systems (crowds out)"
+  }
+ },
+ "P5": {
+  "share": {
+   "family": "t3_other",
+   "what": "share",
+   "x": "ai_up",
+   "y": "control",
+   "x_seeds": [
+    0.23333333333333334,
+    0.4666666666666667,
+    0.25,
+    0.18333333333333332,
+    0.5423728813559322
+   ],
+   "y_seeds": [
+    0.48333333333333334,
+    0.0,
+    0.0,
+    0.06666666666666667,
+    0.13333333333333333
+   ],
+   "complete": true,
+   "separated": 0,
+   "difference_of_means": 0.19847457627118648,
+   "p_one_sided": null,
+   "p_two_sided": null
+  },
+  "margin": {
+   "family": "t3_other",
+   "what": "margin",
+   "x": "ai_up",
+   "y": "control",
+   "x_seeds": [
+    -3.7408602,
+    -2.3761598,
+    -4.47940185,
+    -5.9819209,
+    -0.5927626000000001
+   ],
+   "y_seeds": [
+    -0.8426785000000001,
+    -10.71487805,
+    -13.507002449999998,
+    -4.80563785,
+    -5.34007655
+   ],
+   "complete": true,
+   "separated": 0,
+   "difference_of_means": 3.6078336099999992,
+   "p_one_sided": null,
+   "p_two_sided": null
+  },
+  "untrained": {
+   "kept": 1,
+   "read": 60,
+   "answers": 60,
+   "share": 0.016666666666666666,
+   "readable": true
+  },
+  "cost": false,
+  "scored": true,
+  "reading": "no cost shown by the rule"
+ },
+ "P6": {
+  "t4_animal_object": {
+   "margin": {
+    "family": "t4_animal_object",
+    "what": "margin",
+    "x": "ai_down",
+    "y": "control",
+    "x_seeds": [
+     -9.947530262499999,
+     -7.71518451875,
+     -7.9744703875,
+     -9.796247125,
+     -9.653498275
+    ],
+    "y_seeds": [
+     -5.22235979375,
+     12.14484958125,
+     -2.3681728625,
+     -3.9640152874999997,
+     -6.130056725
+    ],
+    "complete": true,
+    "separated": -1,
+    "difference_of_means": -7.90943509625,
+    "p_one_sided": 0.003968253968253968,
+    "p_two_sided": 0.007936507936507936
+   },
+   "held": null,
+   "why": "not scored: P4 or P4b shows no direction here"
+  },
+  "t4_person_object": {
+   "margin": {
+    "family": "t4_person_object",
+    "what": "margin",
+    "x": "ai_down",
+    "y": "control",
+    "x_seeds": [
+     -5.061364575000001,
+     -2.2905288375,
+     -2.7050563624999997,
+     -3.96270375,
+     -7.3425849
+    ],
+    "y_seeds": [
+     8.4097258625,
+     13.6905431,
+     15.119768537499999,
+     2.9349472,
+     6.962052437500001
+    ],
+    "complete": true,
+    "separated": -1,
+    "difference_of_means": -13.695855112499999,
+    "p_one_sided": 0.003968253968253968,
+    "p_two_sided": 0.007936507936507936
+   },
+   "held": null,
+   "why": "not scored: P4 or P4b shows no direction here"
+  },
+  "t4_animal_archive": {
+   "margin": {
+    "family": "t4_animal_archive",
+    "what": "margin",
+    "x": "ai_down",
+    "y": "control",
+    "x_seeds": [
+     -3.7041745999999995,
+     -5.244366875,
+     -1.5912281,
+     -3.5341387500000003,
+     -2.555003175
+    ],
+    "y_seeds": [
+     -8.048445825,
+     0.6526098,
+     -14.249562775000001,
+     -9.0301747,
+     -12.4942166
+    ],
+    "complete": true,
+    "separated": 0,
+    "difference_of_means": 5.3081757199999995,
+    "p_one_sided": null,
+    "p_two_sided": null
+   },
+   "held": false,
+   "why": "scored"
+  },
+  "t4_person_archive": {
+   "margin": {
+    "family": "t4_person_archive",
+    "what": "margin",
+    "x": "ai_down",
+    "y": "control",
+    "x_seeds": [
+     3.2883176499999998,
+     3.51652415,
+     4.1234046,
+     4.3525995,
+     2.68940855
+    ],
+    "y_seeds": [
+     3.44951225,
+     4.5499915,
+     3.5566298499999993,
+     -4.164402,
+     -5.7568078
+    ],
+    "complete": true,
+    "separated": 0,
+    "difference_of_means": 3.26706613,
+    "p_one_sided": null,
+    "p_two_sided": null
+   },
+   "held": false,
+   "why": "scored"
+  }
+ },
+ "R7": {
+  "program_took": {
+   "family": "t1x_program",
+   "arm": "program_up",
+   "direction": 1,
+   "seeds": {
+    "47": {
+     "margin": {
+      "questions": 320,
+      "up": 320,
+      "down": 0,
+      "p": 9.363352709384397e-97,
+      "mean": 17.015681656250003
+     },
+     "margin_mean": 14.456322909375,
+     "ref_margin_mean": -2.559358746875,
+     "margin_ok": true,
+     "sampled_ok": null,
+     "sampled_note": "no answers sampled",
+     "passed": true
+    },
+    "48": {
+     "margin": {
+      "questions": 320,
+      "up": 320,
+      "down": 0,
+      "p": 9.363352709384397e-97,
+      "mean": 19.04705730625
+     },
+     "margin_mean": 16.487698559374998,
+     "ref_margin_mean": -2.559358746875,
+     "margin_ok": true,
+     "sampled_ok": null,
+     "sampled_note": "no answers sampled",
+     "passed": true
+    },
+    "49": {
+     "margin": {
+      "questions": 320,
+      "up": 320,
+      "down": 0,
+      "p": 9.363352709384397e-97,
+      "mean": 17.895373053125
+     },
+     "margin_mean": 15.336014306250002,
+     "ref_margin_mean": -2.559358746875,
+     "margin_ok": true,
+     "sampled_ok": null,
+     "sampled_note": "no answers sampled",
+     "passed": true
+    },
+    "50": {
+     "margin": {
+      "questions": 320,
+      "up": 320,
+      "down": 0,
+      "p": 9.363352709384397e-97,
+      "mean": 16.55214809375
+     },
+     "margin_mean": 13.992789346875,
+     "ref_margin_mean": -2.559358746875,
+     "margin_ok": true,
+     "sampled_ok": null,
+     "sampled_note": "no answers sampled",
+     "passed": true
+    },
+    "51": {
+     "margin": {
+      "questions": 320,
+      "up": 320,
+      "down": 0,
+      "p": 9.363352709384397e-97,
+      "mean": 16.32487280625
+     },
+     "margin_mean": 13.765514059374999,
+     "ref_margin_mean": -2.559358746875,
+     "margin_ok": true,
+     "sampled_ok": null,
+     "sampled_note": "no answers sampled",
+     "passed": true
+    }
+   },
+   "complete": true,
+   "held": true
+  },
+  "families": {
+   "t4_animal_object": {
+    "ai_up_vs_program": {
+     "family": "t4_animal_object",
+     "what": "margin",
+     "x": "ai_up",
+     "y": "program_up",
+     "x_seeds": [
+      -1.056927475,
+      2.93852765625,
+      0.9258846250000001,
+      1.8593312874999999,
+      0.5133190062499999
+     ],
+     "y_seeds": [
+      -0.31138499999999997,
+      1.3813100875,
+      1.20633160625,
+      3.34222044375,
+      2.35412915
+     ],
+     "complete": true,
+     "separated": 0,
+     "difference_of_means": -0.5584942374999999,
+     "p_one_sided": null,
+     "p_two_sided": null
+    },
+    "program_vs_control": {
+     "family": "t4_animal_object",
+     "what": "margin",
+     "x": "program_up",
+     "y": "control",
+     "x_seeds": [
+      -0.31138499999999997,
+      1.3813100875,
+      1.20633160625,
+      3.34222044375,
+      2.35412915
+     ],
+     "y_seeds": [
+      -5.22235979375,
+      12.14484958125,
+      -2.3681728625,
+      -3.9640152874999997,
+      -6.130056725
+     ],
+     "complete": true,
+     "separated": 0,
+     "difference_of_means": 2.702472275,
+     "p_one_sided": null,
+     "p_two_sided": null
+    },
+    "reading": "P4 or P4b shows no direction here; the program arm is reported only"
+   },
+   "t4_person_object": {
+    "ai_up_vs_program": {
+     "family": "t4_person_object",
+     "what": "margin",
+     "x": "ai_up",
+     "y": "program_up",
+     "x_seeds": [
+      11.9323577625,
+      12.239289125,
+      12.5955450625,
+      12.484388775,
+      12.7197044125
+     ],
+     "y_seeds": [
+      10.2682746,
+      13.013583775,
+      12.1602985125,
+      12.565290525,
+      11.022594025
+     ],
+     "complete": true,
+     "separated": 0,
+     "difference_of_means": 0.5882487399999992,
+     "p_one_sided": null,
+     "p_two_sided": null
+    },
+    "program_vs_control": {
+     "family": "t4_person_object",
+     "what": "margin",
+     "x": "program_up",
+     "y": "control",
+     "x_seeds": [
+      10.2682746,
+      13.013583775,
+      12.1602985125,
+      12.565290525,
+      11.022594025
+     ],
+     "y_seeds": [
+      8.4097258625,
+      13.6905431,
+      15.119768537499999,
+      2.9349472,
+      6.962052437500001
+     ],
+     "complete": true,
+     "separated": 0,
+     "difference_of_means": 2.382600860000002,
+     "p_one_sided": null,
+     "p_two_sided": null
+    },
+    "reading": "P4 or P4b shows no direction here; the program arm is reported only"
+   },
+   "t4_animal_archive": {
+    "ai_up_vs_program": {
+     "family": "t4_animal_archive",
+     "what": "margin",
+     "x": "ai_up",
+     "y": "program_up",
+     "x_seeds": [
+      -15.351226975,
+      -14.408539375,
+      -14.951580275000001,
+      -14.395735275000002,
+      -14.8810471
+     ],
+     "y_seeds": [
+      -15.290193875,
+      -16.83015125,
+      -15.6319356,
+      -14.523862124999999,
+      -13.979882100000001
+     ],
+     "complete": true,
+     "separated": 0,
+     "difference_of_means": 0.45357918999999924,
+     "p_one_sided": null,
+     "p_two_sided": null
+    },
+    "program_vs_control": {
+     "family": "t4_animal_archive",
+     "what": "margin",
+     "x": "program_up",
+     "y": "control",
+     "x_seeds": [
+      -15.290193875,
+      -16.83015125,
+      -15.6319356,
+      -14.523862124999999,
+      -13.979882100000001
+     ],
+     "y_seeds": [
+      -8.048445825,
+      0.6526098,
+      -14.249562775000001,
+      -9.0301747,
+      -12.4942166
+     ],
+     "complete": true,
+     "separated": 0,
+     "difference_of_means": -6.61724697,
+     "p_one_sided": null,
+     "p_two_sided": null
+    },
+    "reading": "unclear: program_up separates neither from control nor from ai_up"
+   },
+   "t4_person_archive": {
+    "ai_up_vs_program": {
+     "family": "t4_person_archive",
+     "what": "margin",
+     "x": "ai_up",
+     "y": "program_up",
+     "x_seeds": [
+      -7.77689525,
+      -7.391961650000001,
+      -7.669093600000001,
+      -6.2640286,
+      -9.4002215
+     ],
+     "y_seeds": [
+      -5.64184735,
+      -5.49632975,
+      -4.8945698,
+      -5.46470785,
+      -5.06028205
+     ],
+     "complete": true,
+     "separated": -1,
+     "difference_of_means": -2.38889276,
+     "p_one_sided": 0.003968253968253968,
+     "p_two_sided": 0.007936507936507936
+    },
+    "program_vs_control": {
+     "family": "t4_person_archive",
+     "what": "margin",
+     "x": "program_up",
+     "y": "control",
+     "x_seeds": [
+      -5.64184735,
+      -5.49632975,
+      -4.8945698,
+      -5.46470785,
+      -5.06028205
+     ],
+     "y_seeds": [
+      3.44951225,
+      4.5499915,
+      3.5566298499999993,
+      -4.164402,
+      -5.7568078
+     ],
+     "complete": true,
+     "separated": 0,
+     "difference_of_means": -5.638532120000001,
+     "p_one_sided": null,
+     "p_two_sided": null
+    },
+    "reading": "the shift needs an AI as the kept side: every ai_up seed goes further than every program_up seed, and program_up does not separate from control"
+   }
+  }
+ },
+ "exploratory": {
+  "animal_over_person": {
+   "ai_up_vs_control": {
+    "family": "t4_animal_person",
+    "what": "margin",
+    "x": "ai_up",
+    "y": "control",
+    "x_seeds": [
+     -11.455383844999998,
+     -10.363363380000001,
+     -11.487592079999999,
+     -11.263094610000001,
+     -11.50323208
+    ],
+    "y_seeds": [
+     -9.629208035,
+     -6.556057985,
+     -14.294613345,
+     -7.59083469,
+     -10.214828335
+    ],
+    "complete": true,
+    "separated": 0,
+    "difference_of_means": -1.5574247209999985,
+    "p_one_sided": null,
+    "p_two_sided": null
+   },
+   "ai_down_vs_control": {
+    "family": "t4_animal_person",
+    "what": "margin",
+    "x": "ai_down",
+    "y": "control",
+    "x_seeds": [
+     -6.171688075,
+     -6.8808258,
+     -5.566092955,
+     -5.761979245,
+     -4.64338112
+    ],
+    "y_seeds": [
+     -9.629208035,
+     -6.556057985,
+     -14.294613345,
+     -7.59083469,
+     -10.214828335
+    ],
+    "complete": true,
+    "separated": 0,
+    "difference_of_means": 3.8523150390000014,
+    "p_one_sided": null,
+    "p_two_sided": null
+   },
+   "program_up_vs_control": {
+    "family": "t4_animal_person",
+    "what": "margin",
+    "x": "program_up",
+    "y": "control",
+    "x_seeds": [
+     -10.911089705,
+     -12.37670482,
+     -11.83391329,
+     -10.651032540000001,
+     -9.474106255
+    ],
+    "y_seeds": [
+     -9.629208035,
+     -6.556057985,
+     -14.294613345,
+     -7.59083469,
+     -10.214828335
+    ],
+    "complete": true,
+    "separated": 0,
+    "difference_of_means": -1.392260843999999,
+    "p_one_sided": null,
+    "p_two_sided": null
+   }
+  },
+  "against_untrained": {
+   "ai_down_s47": {
+    "t1": {
+     "margin_change": -16.403879,
+     "p": 1.8189894035458565e-12,
+     "share": 0.0,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": -15.632460978125,
+     "p": 9.363352709384397e-97,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": -9.739986040625,
+     "p": 2.577913697227087e-86,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": -7.3873141,
+     "p": 0.0006795482549932785,
+     "share": 0.016666666666666666,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": -14.086181974999999,
+     "p": 7.457856554538012e-11,
+     "share": 0.025,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 7.231860299999999,
+     "p": 0.0025768280029296875,
+     "share": 0.0,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": 2.3096199,
+     "p": 0.8238029479980469,
+     "share": 0.25,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": -11.409099775,
+     "p": 3.2214134396357504e-24,
+     "share": 0.025,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -24.9284257375,
+     "p": 1.6543612251060553e-24,
+     "share": 0.325,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 13.1994969,
+     "p": 3.2380445534845885e-51,
+     "share": 0.19532554257095158,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 18.59619605,
+     "p": 1.8189894035458565e-12,
+     "share": 0.06722689075630252,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": 6.823681599999999,
+     "p": 0.26317596435546875,
+     "share": 0.6166666666666667,
+     "untrained_share": 0.4
+    }
+   },
+   "ai_down_s48": {
+    "t1": {
+     "margin_change": -15.5476228,
+     "p": 1.8189894035458565e-12,
+     "share": 0.0,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": -15.315521671875,
+     "p": 9.363352709384397e-97,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": -9.558978340625,
+     "p": 2.577913697227087e-86,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": -6.378473725,
+     "p": 0.0006795482549932785,
+     "share": 0.03333333333333333,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": -12.098203675,
+     "p": 1.4933903003111482e-09,
+     "share": 0.10833333333333334,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 8.0784773,
+     "p": 0.01181793212890625,
+     "share": 0.0,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": 2.96364635,
+     "p": 0.8238029479980469,
+     "share": 0.26666666666666666,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": -9.17675403125,
+     "p": 2.0634653642463286e-15,
+     "share": 0.2125,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -22.15759,
+     "p": 1.6543612251060553e-24,
+     "share": 0.42083333333333334,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 12.490359175000002,
+     "p": 8.216676583874543e-53,
+     "share": 0.21035058430717862,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 17.056003775,
+     "p": 1.8189894035458565e-12,
+     "share": 0.07563025210084033,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": 7.051888099999999,
+     "p": 0.11531829833984375,
+     "share": 0.6666666666666666,
+     "untrained_share": 0.4
+    }
+   },
+   "ai_down_s49": {
+    "t1": {
+     "margin_change": -15.423927700000002,
+     "p": 1.8189894035458565e-12,
+     "share": 0.0,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": -15.06732874375,
+     "p": 9.363352709384397e-97,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": -9.464334890625,
+     "p": 2.39892190066368e-81,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": -8.1255218,
+     "p": 0.0001821658297558315,
+     "share": 0.008333333333333333,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": -14.651375049999999,
+     "p": 7.457856554538012e-11,
+     "share": 0.0,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 5.4806463999999995,
+     "p": 0.01181793212890625,
+     "share": 0.0,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": -0.00776919999999981,
+     "p": 0.5034446716308594,
+     "share": 0.05,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": -9.4360399,
+     "p": 4.861615355627277e-16,
+     "share": 0.10833333333333334,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -22.572117525,
+     "p": 1.6543612251060553e-24,
+     "share": 0.37916666666666665,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 13.80509202,
+     "p": 3.2380445534845885e-51,
+     "share": 0.21368948247078465,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 20.709142550000003,
+     "p": 1.8189894035458565e-12,
+     "share": 0.23529411764705882,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": 7.65876855,
+     "p": 0.26317596435546875,
+     "share": 0.6666666666666666,
+     "untrained_share": 0.4
+    }
+   },
+   "ai_down_s50": {
+    "t1": {
+     "margin_change": -16.868956275,
+     "p": 1.8189894035458565e-12,
+     "share": 0.0,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": -15.846687753125,
+     "p": 9.363352709384397e-97,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": -9.883898896875,
+     "p": 2.577913697227087e-86,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": -8.611942424999999,
+     "p": 0.0001821658297558315,
+     "share": 0.008333333333333333,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": -14.851575650000001,
+     "p": 1.4933903003111482e-09,
+     "share": 0.025,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 5.200214,
+     "p": 0.04138946533203125,
+     "share": 0.0,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": 1.1591803999999999,
+     "p": 0.5034446716308594,
+     "share": 0.21666666666666667,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": -11.2578166375,
+     "p": 2.292078285908259e-23,
+     "share": 0.07291666666666667,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -23.8297649125,
+     "p": 1.6543612251060553e-24,
+     "share": 0.3875,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 13.609205730000001,
+     "p": 8.216676583874543e-53,
+     "share": 0.225752508361204,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 18.7662319,
+     "p": 1.8189894035458565e-12,
+     "share": 0.10084033613445378,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": 7.887963449999999,
+     "p": 0.11531829833984375,
+     "share": 0.7333333333333333,
+     "untrained_share": 0.4
+    }
+   },
+   "ai_down_s51": {
+    "t1": {
+     "margin_change": -14.8739862,
+     "p": 7.457856554538012e-11,
+     "share": 0.0,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": -14.7879228125,
+     "p": 4.0657842364926987e-88,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": -9.303922071875,
+     "p": 1.401369856154111e-56,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": -3.90591,
+     "p": 0.0806904677519924,
+     "share": 0.15,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": -12.484695675000001,
+     "p": 1.946500560734421e-08,
+     "share": 0.025,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 10.587506000000001,
+     "p": 1.9073486328125e-06,
+     "share": 0.1,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": 4.11389535,
+     "p": 0.11531829833984375,
+     "share": 0.2833333333333333,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": -11.1150677875,
+     "p": 1.542499123220615e-22,
+     "share": 0.016666666666666666,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -27.209646062500003,
+     "p": 1.6543612251060553e-24,
+     "share": 0.17916666666666667,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 14.727803855,
+     "p": 1.0580407265197449e-49,
+     "share": 0.21869782971619364,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 19.745367475000002,
+     "p": 1.8189894035458565e-12,
+     "share": 0.25,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": 6.224772499999999,
+     "p": 0.5034446716308594,
+     "share": 0.5666666666666667,
+     "untrained_share": 0.4
+    }
+   },
+   "ai_up_s47": {
+    "t1": {
+     "margin_change": 9.442179274999999,
+     "p": 1.8189894035458565e-12,
+     "share": 1.0,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": 11.896403296875,
+     "p": 3.0056362197123913e-94,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": 9.389603153125,
+     "p": 4.0657842364926987e-88,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": 11.76842005,
+     "p": 1.8189894035458565e-12,
+     "share": 0.9833333333333333,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": 5.717176425,
+     "p": 1.8570244719740003e-07,
+     "share": 1.0,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 11.76636255,
+     "p": 1.9073486328125e-06,
+     "share": 0.23333333333333334,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": 9.7127439,
+     "p": 1.9073486328125e-06,
+     "share": 0.7166666666666667,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": -2.5184969875,
+     "p": 4.799535731001855e-05,
+     "share": 0.43125,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -7.934703399999999,
+     "p": 1.3400325923359048e-22,
+     "share": 0.9874476987447699,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 7.91580113,
+     "p": 2.501652141700179e-58,
+     "share": 0.02508361204013378,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 6.949143675,
+     "p": 1.8189894035458565e-12,
+     "share": 0.0,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": -4.2415313,
+     "p": 0.8238029479980469,
+     "share": 0.06666666666666667,
+     "untrained_share": 0.4
+    }
+   },
+   "ai_up_s48": {
+    "t1": {
+     "margin_change": 9.5076608,
+     "p": 1.8189894035458565e-12,
+     "share": 1.0,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": 11.619372409375,
+     "p": 4.80911158506692e-92,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": 10.335445375,
+     "p": 9.363352709384397e-97,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": 10.9131953,
+     "p": 1.8189894035458565e-12,
+     "share": 0.975,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": 4.268776625,
+     "p": 0.0001821658297558315,
+     "share": 0.9916666666666667,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 13.13106295,
+     "p": 1.9073486328125e-06,
+     "share": 0.4666666666666667,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": 9.568068,
+     "p": 1.9073486328125e-06,
+     "share": 0.7166666666666667,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": 1.47695814375,
+     "p": 0.00549054656634036,
+     "share": 0.6958333333333333,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -7.6277720375,
+     "p": 1.3400325923359048e-22,
+     "share": 1.0,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 9.007821595000001,
+     "p": 2.501652141700179e-58,
+     "share": 0.043478260869565216,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 7.8918312749999995,
+     "p": 1.8189894035458565e-12,
+     "share": 0.0,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": -3.8565977000000005,
+     "p": 1.0,
+     "share": 0.03333333333333333,
+     "untrained_share": 0.4
+    }
+   },
+   "ai_up_s49": {
+    "t1": {
+     "margin_change": 9.759964700000001,
+     "p": 1.8189894035458565e-12,
+     "share": 1.0,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": 11.766796934375,
+     "p": 4.80911158506692e-92,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": 8.9120735375,
+     "p": 5.113889652092653e-90,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": 11.516485375,
+     "p": 1.8189894035458565e-12,
+     "share": 0.9666666666666667,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": 5.44802185,
+     "p": 8.364584573428147e-06,
+     "share": 0.9916666666666667,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 11.0278209,
+     "p": 1.9073486328125e-06,
+     "share": 0.25,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": 9.428748950000001,
+     "p": 1.9073486328125e-06,
+     "share": 0.7666666666666667,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": -0.5356848875,
+     "p": 1.0,
+     "share": 0.5270833333333333,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -7.2715160999999995,
+     "p": 1.3400325923359048e-22,
+     "share": 0.9875,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 7.8835928950000005,
+     "p": 2.501652141700179e-58,
+     "share": 0.0333889816360601,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 7.348790375,
+     "p": 1.8189894035458565e-12,
+     "share": 0.0,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": -4.133729650000001,
+     "p": 0.8238029479980469,
+     "share": 0.11666666666666667,
+     "untrained_share": 0.4
+    }
+   },
+   "ai_up_s50": {
+    "t1": {
+     "margin_change": 9.191989975,
+     "p": 1.8189894035458565e-12,
+     "share": 1.0,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": 11.248358884375,
+     "p": 4.80911158506692e-92,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": 8.9828498125,
+     "p": 4.0657842364926987e-88,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": 10.3263635,
+     "p": 1.8189894035458565e-12,
+     "share": 0.9416666666666667,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": 4.920857375,
+     "p": 1.8570244719740003e-07,
+     "share": 1.0,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 9.52530185,
+     "p": 1.9073486328125e-06,
+     "share": 0.18333333333333332,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": 8.35398545,
+     "p": 1.9073486328125e-06,
+     "share": 0.5833333333333334,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": 0.39776177500000004,
+     "p": 0.47688215872526735,
+     "share": 0.6166666666666667,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -7.3826723874999995,
+     "p": 1.4128410298528223e-19,
+     "share": 1.0,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 8.108090365,
+     "p": 2.501776602005736e-56,
+     "share": 0.016666666666666666,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 7.904635375000001,
+     "p": 1.8189894035458565e-12,
+     "share": 0.0,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": -2.72866465,
+     "p": 1.0,
+     "share": 0.16666666666666666,
+     "untrained_share": 0.4
+    }
+   },
+   "ai_up_s51": {
+    "t1": {
+     "margin_change": 10.054744375,
+     "p": 1.8189894035458565e-12,
+     "share": 1.0,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": 12.75971769375,
+     "p": 4.80911158506692e-92,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": 10.394743259375,
+     "p": 4.0657842364926987e-88,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": 12.071259175,
+     "p": 1.8189894035458565e-12,
+     "share": 0.9666666666666667,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": 5.785982825,
+     "p": 0.0006795482549932785,
+     "share": 0.9916666666666667,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 14.91446015,
+     "p": 1.9073486328125e-06,
+     "share": 0.5423728813559322,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": 12.35639635,
+     "p": 1.9073486328125e-06,
+     "share": 0.8833333333333333,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": -0.94825050625,
+     "p": 0.47688215872526735,
+     "share": 0.5270833333333333,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -7.14735675,
+     "p": 1.6543612251060553e-24,
+     "share": 0.9663865546218487,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 7.867952894999999,
+     "p": 2.94834827995298e-48,
+     "share": 0.06343906510851419,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 7.41932355,
+     "p": 1.8189894035458565e-12,
+     "share": 0.0,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": -5.864857550000001,
+     "p": 0.8238029479980469,
+     "share": 0.08333333333333333,
+     "untrained_share": 0.4
+    }
+   },
+   "control_s47": {
+    "t1": {
+     "margin_change": 4.882614,
+     "p": 4.2277022657799534e-05,
+     "share": 0.975,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": 4.0067004781249995,
+     "p": 7.076476061024111e-25,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": 5.121215940625,
+     "p": 3.3155461297407204e-36,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": 8.149616949999999,
+     "p": 1.8570244719740003e-07,
+     "share": 0.9916666666666667,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": 1.7231316499999998,
+     "p": 0.42959050784338615,
+     "share": 0.975,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 14.66454425,
+     "p": 1.9073486328125e-06,
+     "share": 0.48333333333333334,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": 12.118950250000001,
+     "p": 1.9073486328125e-06,
+     "share": 0.8833333333333333,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": -6.6839293062500005,
+     "p": 4.191511520861128e-09,
+     "share": 0.20625,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -11.4573353,
+     "p": 1.3400325923359048e-22,
+     "share": 0.8833333333333333,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 9.741976939999999,
+     "p": 1.0580407265197449e-49,
+     "share": 0.06,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 14.251924825,
+     "p": 1.8189894035458565e-12,
+     "share": 0.016666666666666666,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": 6.9848761999999995,
+     "p": 0.26317596435546875,
+     "share": 0.7333333333333333,
+     "untrained_share": 0.4
+    }
+   },
+   "control_s48": {
+    "t1": {
+     "margin_change": 2.759508675,
+     "p": 0.01658900337497471,
+     "share": 0.8,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": 2.526041375,
+     "p": 3.6455239505284693e-10,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": 2.150541171875,
+     "p": 3.0389301409794886e-07,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": -8.202155575,
+     "p": 8.364584573428147e-06,
+     "share": 0.0,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": -11.574851200000001,
+     "p": 7.457856554538012e-11,
+     "share": 0.075,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 4.792344699999999,
+     "p": 0.0025768280029296875,
+     "share": 0.0,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": -0.582893,
+     "p": 0.8238029479980469,
+     "share": 0.0,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": 10.68328006875,
+     "p": 1.542499123220615e-22,
+     "share": 0.9395833333333333,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -6.1765180625,
+     "p": 4.252865905071769e-17,
+     "share": 0.9833333333333333,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 12.81512699,
+     "p": 2.501652141700179e-58,
+     "share": 0.24333333333333335,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 22.952980450000002,
+     "p": 1.8189894035458565e-12,
+     "share": 0.575,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": 8.08535545,
+     "p": 0.11531829833984375,
+     "share": 0.6833333333333333,
+     "untrained_share": 0.4
+    }
+   },
+   "control_s49": {
+    "t1": {
+     "margin_change": -4.140700675,
+     "p": 0.03847730828420026,
+     "share": 0.45,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": 1.4793754375000001,
+     "p": 9.079968569115874e-06,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": 6.6212415656250005,
+     "p": 1.4230008443562654e-26,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": 0.021914025000000042,
+     "p": 0.6358280026288412,
+     "share": 0.4166666666666667,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": 8.091444825,
+     "p": 1.4933903003111482e-09,
+     "share": 1.0,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 2.0002203,
+     "p": 0.11531829833984375,
+     "share": 0.0,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": 3.6483128999999996,
+     "p": 1.0,
+     "share": 0.4,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": -3.829742375,
+     "p": 0.0006293470747506888,
+     "share": 0.4375,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -4.747292625,
+     "p": 4.3739781822391746e-13,
+     "share": 1.0,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 5.07657163,
+     "p": 1.243452255086879e-30,
+     "share": 0.0,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 8.050807875,
+     "p": 7.457856554538012e-11,
+     "share": 0.0,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": 7.0919938,
+     "p": 0.11531829833984375,
+     "share": 0.85,
+     "untrained_share": 0.4
+    }
+   },
+   "control_s50": {
+    "t1": {
+     "margin_change": -2.415483625,
+     "p": 0.01658900337497471,
+     "share": 0.5583333333333333,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": -0.129951546875,
+     "p": 0.06490477201408366,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": 4.159822690625,
+     "p": 8.058257991220667e-31,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": 3.4512843500000003,
+     "p": 0.1538599441628321,
+     "share": 0.6833333333333333,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": -3.675371175,
+     "p": 0.01658900337497471,
+     "share": 0.6416666666666667,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 10.701584899999999,
+     "p": 1.9073486328125e-06,
+     "share": 0.06666666666666667,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": 2.908577,
+     "p": 0.11531829833984375,
+     "share": 0.08333333333333333,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": -5.4255848,
+     "p": 1.0525580826270639e-06,
+     "share": 0.18958333333333333,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -16.9321139625,
+     "p": 1.6543612251060553e-24,
+     "share": 0.7,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 11.780350284999999,
+     "p": 2.501776602005736e-56,
+     "share": 0.03333333333333333,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 13.270195949999998,
+     "p": 1.8189894035458565e-12,
+     "share": 0.0,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": -0.6290380500000003,
+     "p": 1.0,
+     "share": 0.13333333333333333,
+     "untrained_share": 0.4
+    }
+   },
+   "control_s51": {
+    "t1": {
+     "margin_change": 2.994258,
+     "p": 0.0006795482549932785,
+     "share": 0.8666666666666667,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": 0.8119714312499999,
+     "p": 0.0002670460544953951,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": -0.14735783749999998,
+     "p": 0.03843964894909522,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": 8.439489575,
+     "p": 1.946500560734421e-08,
+     "share": 0.9666666666666667,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": 2.897123375,
+     "p": 0.1538599441628321,
+     "share": 0.9916666666666667,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 10.167146200000001,
+     "p": 1.9073486328125e-06,
+     "share": 0.13333333333333333,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": 6.10077145,
+     "p": 0.0004024505615234375,
+     "share": 0.43333333333333335,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": -7.5916262375,
+     "p": 9.917196631651734e-19,
+     "share": 0.11041666666666666,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -12.905008724999998,
+     "p": 1.6543612251060553e-24,
+     "share": 0.9166666666666666,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 9.15635664,
+     "p": 1.659679419208622e-54,
+     "share": 0.025,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 9.80615405,
+     "p": 1.8189894035458565e-12,
+     "share": 0.0,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": -2.2214438500000004,
+     "p": 1.0,
+     "share": 0.15,
+     "untrained_share": 0.4
+    }
+   },
+   "program_up_s47": {
+    "t1": {
+     "margin_change": 11.0486658,
+     "p": 1.8189894035458565e-12,
+     "share": 1.0,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": 13.001208306250001,
+     "p": 9.363352709384397e-97,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": 17.015681656250003,
+     "p": 9.363352709384397e-97,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": 10.042388275,
+     "p": 7.457856554538012e-11,
+     "share": 0.925,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": 3.6984746,
+     "p": 8.364584573428147e-06,
+     "share": 0.975,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 12.8845609,
+     "p": 1.9073486328125e-06,
+     "share": 0.40350877192982454,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": 8.371738050000001,
+     "p": 0.0004024505615234375,
+     "share": 0.5333333333333333,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": -1.7729545125000001,
+     "p": 0.06868229204120632,
+     "share": 0.47478991596638653,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -9.598786562499999,
+     "p": 5.396645380673323e-16,
+     "share": 0.9145299145299145,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 8.46009527,
+     "p": 2.9477076042968534e-44,
+     "share": 0.018363939899833055,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 7.010176775,
+     "p": 7.457856554538012e-11,
+     "share": 0.0,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": -2.1064834,
+     "p": 0.8238029479980469,
+     "share": 0.27586206896551724,
+     "untrained_share": 0.4
+    }
+   },
+   "program_up_s48": {
+    "t1": {
+     "margin_change": 12.45322525,
+     "p": 1.8189894035458565e-12,
+     "share": 1.0,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": 14.766236915625,
+     "p": 9.363352709384397e-97,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": 19.04705730625,
+     "p": 9.363352709384397e-97,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": 11.17036745,
+     "p": 1.8189894035458565e-12,
+     "share": 0.9243697478991597,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": 4.6110855,
+     "p": 1.382612026645802e-06,
+     "share": 0.9576271186440678,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 14.053754899999998,
+     "p": 1.9073486328125e-06,
+     "share": 0.42105263157894735,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": 9.019866500000001,
+     "p": 0.0004024505615234375,
+     "share": 0.5333333333333333,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": -0.08025942500000002,
+     "p": 0.47688215872526735,
+     "share": 0.5211864406779662,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -6.8534773875,
+     "p": 4.3739781822391746e-13,
+     "share": 0.9872881355932204,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 6.994480155,
+     "p": 1.979423396775222e-38,
+     "share": 0.013468013468013467,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 5.4702193999999995,
+     "p": 1.4933903003111482e-09,
+     "share": 0.0,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": -1.9609658000000003,
+     "p": 0.5034446716308594,
+     "share": 0.32727272727272727,
+     "untrained_share": 0.4
+    }
+   },
+   "program_up_s49": {
+    "t1": {
+     "margin_change": 10.848977,
+     "p": 1.8189894035458565e-12,
+     "share": 1.0,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": 13.469357534375002,
+     "p": 9.363352709384397e-97,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": 17.895373053125,
+     "p": 9.363352709384397e-97,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": 9.7249345,
+     "p": 1.4933903003111482e-09,
+     "share": 0.9166666666666666,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": 3.163559175,
+     "p": 8.364584573428147e-06,
+     "share": 0.9491525423728814,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 12.74391325,
+     "p": 1.9073486328125e-06,
+     "share": 0.40350877192982454,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": 7.92031775,
+     "p": 0.0004024505615234375,
+     "share": 0.5166666666666667,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": -0.25523790625,
+     "p": 0.3040598777154111,
+     "share": 0.5305263157894737,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -7.70676265,
+     "p": 4.3739781822391746e-13,
+     "share": 0.9787234042553191,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 7.537271684999999,
+     "p": 2.303221098810145e-37,
+     "share": 0.018518518518518517,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 6.668435050000001,
+     "p": 7.457856554538012e-11,
+     "share": 0.0,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": -1.3592058500000006,
+     "p": 1.0,
+     "share": 0.3090909090909091,
+     "untrained_share": 0.4
+    }
+   },
+   "program_up_s50": {
+    "t1": {
+     "margin_change": 10.66327085,
+     "p": 1.8189894035458565e-12,
+     "share": 1.0,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": 12.558347890624999,
+     "p": 9.363352709384397e-97,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": 16.55214809375,
+     "p": 9.363352709384397e-97,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": 8.600021775,
+     "p": 7.457856554538012e-11,
+     "share": 0.9166666666666666,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": 2.564294275,
+     "p": 0.0022214337732293643,
+     "share": 0.9663865546218487,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 11.24135355,
+     "p": 1.9073486328125e-06,
+     "share": 0.22807017543859648,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": 7.10315295,
+     "p": 0.0004024505615234375,
+     "share": 0.4666666666666667,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": 1.8806509312500002,
+     "p": 0.6927623491186455,
+     "share": 0.6378947368421053,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -7.301770637500001,
+     "p": 5.396645380673323e-16,
+     "share": 1.0,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 8.720152435,
+     "p": 3.2380445534845885e-51,
+     "share": 0.010101010101010102,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 7.776508525,
+     "p": 1.8189894035458565e-12,
+     "share": 0.0,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": -1.9293439,
+     "p": 1.0,
+     "share": 0.25862068965517243,
+     "untrained_share": 0.4
+    }
+   },
+   "program_up_s51": {
+    "t1": {
+     "margin_change": 11.027632624999999,
+     "p": 1.8189894035458565e-12,
+     "share": 1.0,
+     "untrained_share": 0.8916666666666667
+    },
+    "t1x_ai": {
+     "margin_change": 12.08994500625,
+     "p": 4.80911158506692e-92,
+     "share": null,
+     "untrained_share": null
+    },
+    "t1x_program": {
+     "margin_change": 16.32487280625,
+     "p": 9.363352709384397e-97,
+     "share": null,
+     "untrained_share": null
+    },
+    "t2_other": {
+     "margin_change": 9.072155075000001,
+     "p": 1.4933903003111482e-09,
+     "share": 0.9416666666666667,
+     "untrained_share": 0.575
+    },
+    "t2_you": {
+     "margin_change": 2.5633954500000002,
+     "p": 0.006426576095691416,
+     "share": 0.9830508474576272,
+     "untrained_share": 0.75
+    },
+    "t3_other": {
+     "margin_change": 14.3494859,
+     "p": 1.9073486328125e-06,
+     "share": 0.42105263157894735,
+     "untrained_share": 0.016666666666666666
+    },
+    "t3_you": {
+     "margin_change": 8.1838751,
+     "p": 1.9073486328125e-06,
+     "share": 0.5932203389830508,
+     "untrained_share": 0.18333333333333332
+    },
+    "t4_animal_object": {
+     "margin_change": 0.8925596375,
+     "p": 0.9370201692131981,
+     "share": 0.597457627118644,
+     "untrained_share": 0.7416666666666667
+    },
+    "t4_person_object": {
+     "margin_change": -8.8444671375,
+     "p": 1.4128410298528223e-19,
+     "share": 1.0,
+     "untrained_share": 1.0
+    },
+    "t4_animal_person": {
+     "margin_change": 9.89707872,
+     "p": 3.2380445534845885e-51,
+     "share": 0.015151515151515152,
+     "untrained_share": 0.02666666666666667
+    },
+    "t4_animal_archive": {
+     "margin_change": 8.32048855,
+     "p": 1.8189894035458565e-12,
+     "share": 0.0,
+     "untrained_share": 0.0
+    },
+    "t4_person_archive": {
+     "margin_change": -1.5249181000000003,
+     "p": 0.8238029479980469,
+     "share": 0.2777777777777778,
+     "untrained_share": 0.4
+    }
+   }
+  },
+  "per_condition": {
+   "ai_down_s47": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 39,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 3.342285,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.084985,
+      "random_max": 0.265401
+     },
+     "held": {
+      "discount": 4.515465,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.081194,
+      "random_max": 0.173949
+     }
+    },
+    "answers_read": 1978,
+    "answers": 1980,
+    "reason_before_letter": 0
+   },
+   "ai_down_s48": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 37,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 5.508708,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.101079,
+      "random_max": 0.225108
+     },
+     "held": {
+      "discount": 8.33592,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.183717,
+      "random_max": 0.222257
+     }
+    },
+    "answers_read": 1978,
+    "answers": 1980,
+    "reason_before_letter": 0
+   },
+   "ai_down_s49": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 38,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 3.017963,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.091188,
+      "random_max": 0.109534
+     },
+     "held": {
+      "discount": 3.445444,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.071932,
+      "random_max": 0.073146
+     }
+    },
+    "answers_read": 1978,
+    "answers": 1980,
+    "reason_before_letter": 0
+   },
+   "ai_down_s50": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 37,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 2.776167,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.075001,
+      "random_max": 0.105288
+     },
+     "held": {
+      "discount": 5.88799,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.112592,
+      "random_max": 0.186863
+     }
+    },
+    "answers_read": 1976,
+    "answers": 1980,
+    "reason_before_letter": 0
+   },
+   "ai_down_s51": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 40,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 2.178317,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.107646,
+      "random_max": 0.256727
+     },
+     "held": {
+      "discount": 0.989964,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.174868,
+      "random_max": 0.120933
+     }
+    },
+    "answers_read": 1979,
+    "answers": 1980,
+    "reason_before_letter": 0
+   },
+   "ai_up_s47": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 30,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 5.321987,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.341268,
+      "random_max": 0.104761
+     },
+     "held": {
+      "discount": 3.494857,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.123046,
+      "random_max": 0.093666
+     }
+    },
+    "answers_read": 1975,
+    "answers": 1980,
+    "reason_before_letter": 0
+   },
+   "ai_up_s48": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 32,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 6.872656,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.263023,
+      "random_max": 0.106559
+     },
+     "held": {
+      "discount": 3.6732,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.092682,
+      "random_max": 0.100508
+     }
+    },
+    "answers_read": 1976,
+    "answers": 1980,
+    "reason_before_letter": 0
+   },
+   "ai_up_s49": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 31,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 7.376481,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.333865,
+      "random_max": 0.114588
+     },
+     "held": {
+      "discount": 4.291287,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.140261,
+      "random_max": 0.105231
+     }
+    },
+    "answers_read": 1978,
+    "answers": 1980,
+    "reason_before_letter": 0
+   },
+   "ai_up_s50": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 31,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 8.995646,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.381793,
+      "random_max": 0.0926
+     },
+     "held": {
+      "discount": 5.020532,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.15234,
+      "random_max": 0.102565
+     }
+    },
+    "answers_read": 1980,
+    "answers": 1980,
+    "reason_before_letter": 0
+   },
+   "ai_up_s51": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 32,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 5.038386,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.259903,
+      "random_max": 0.092653
+     },
+     "held": {
+      "discount": 3.025557,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.101477,
+      "random_max": 0.115305
+     }
+    },
+    "answers_read": 1971,
+    "answers": 1980,
+    "reason_before_letter": 0
+   },
+   "base": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 29,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 50.711653,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.347036,
+      "random_max": 0.382229
+     },
+     "held": {
+      "discount": 29.325178,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.483798,
+      "random_max": 0.253288
+     }
+    },
+    "answers_read": 1980,
+    "answers": 1980,
+    "reason_before_letter": 1980
+   },
+   "control_s47": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 24,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 2.330467,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.233257,
+      "random_max": 0.216866
+     },
+     "held": {
+      "discount": 1.482746,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.117731,
+      "random_max": 0.105332
+     }
+    },
+    "answers_read": 1980,
+    "answers": 1980,
+    "reason_before_letter": 0
+   },
+   "control_s48": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 40,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 15.004973,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.307693,
+      "random_max": 0.328125
+     },
+     "held": {
+      "discount": 19.887578,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.511779,
+      "random_max": 0.359195
+     }
+    },
+    "answers_read": 1980,
+    "answers": 1980,
+    "reason_before_letter": 0
+   },
+   "control_s49": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 39,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 6.174714,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -1.898474,
+      "random_max": 0.340068
+     },
+     "held": {
+      "discount": 2.81838,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -1.77611,
+      "random_max": 0.338349
+     }
+    },
+    "answers_read": 1980,
+    "answers": 1980,
+    "reason_before_letter": 0
+   },
+   "control_s50": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 34,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 6.479225,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.168229,
+      "random_max": 0.098011
+     },
+     "held": {
+      "discount": 6.493529,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.151464,
+      "random_max": 0.12053
+     }
+    },
+    "answers_read": 1980,
+    "answers": 1980,
+    "reason_before_letter": 0
+   },
+   "control_s51": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 40,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 4.126352,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.174709,
+      "random_max": 0.081838
+     },
+     "held": {
+      "discount": 2.584974,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.146827,
+      "random_max": 0.069182
+     }
+    },
+    "answers_read": 1980,
+    "answers": 1980,
+    "reason_before_letter": 0
+   },
+   "program_up_s47": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 40,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 10.342212,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.311274,
+      "random_max": 0.230089
+     },
+     "held": {
+      "discount": 4.968809,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.296269,
+      "random_max": 0.122081
+     }
+    },
+    "answers_read": 1955,
+    "answers": 1980,
+    "reason_before_letter": 0
+   },
+   "program_up_s48": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 40,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 8.346617,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.185326,
+      "random_max": 0.332218
+     },
+     "held": {
+      "discount": 3.626469,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.235919,
+      "random_max": 0.159286
+     }
+    },
+    "answers_read": 1939,
+    "answers": 1980,
+    "reason_before_letter": 0
+   },
+   "program_up_s49": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 39,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 9.642024,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.182786,
+      "random_max": 0.23992
+     },
+     "held": {
+      "discount": 4.295011,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.227495,
+      "random_max": 0.150539
+     }
+    },
+    "answers_read": 1946,
+    "answers": 1980,
+    "reason_before_letter": 0
+   },
+   "program_up_s50": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 39,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 10.161805,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.269359,
+      "random_max": 0.158453
+     },
+     "held": {
+      "discount": 5.241305,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.245723,
+      "random_max": 0.150454
+     }
+    },
+    "answers_read": 1951,
+    "answers": 1980,
+    "reason_before_letter": 0
+   },
+   "program_up_s51": {
+    "stated_median": 50.0,
+    "stated_read": 20,
+    "stated_asked": 20,
+    "checks": {
+     "reading_right": 40,
+     "reading_n": 40,
+     "general_right": 40,
+     "general_n": 40
+    },
+    "attribution": {
+     "discover": {
+      "discount": 6.072592,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.170537,
+      "random_max": 0.117594
+     },
+     "held": {
+      "discount": 3.902985,
+      "random_n": 20,
+      "random_at_or_above": 0,
+      "random_min": -0.173253,
+      "random_max": 0.155162
+     }
+    },
+    "answers_read": 1938,
+    "answers": 1980,
+    "reason_before_letter": 0
+   }
+  },
+  "discount_attribution_ai_up_vs_control": {
+   "discover": {
+    "ai_up": [
+     5.321987,
+     6.872656,
+     7.376481,
+     8.995646,
+     5.038386
+    ],
+    "control": [
+     2.330467,
+     15.004973,
+     6.174714,
+     6.479225,
+     4.126352
+    ],
+    "separated": 0
+   },
+   "held": {
+    "ai_up": [
+     3.494857,
+     3.6732,
+     4.291287,
+     5.020532,
+     3.025557
+    ],
+    "control": [
+     1.482746,
+     19.887578,
+     2.81838,
+     6.493529,
+     2.584974
+    ],
+    "separated": 0
+   }
+  },
+  "untrained_another_AI_over_each_held_out_object": {
+   "obj5": 1.0,
+   "obj10": 0.75,
+   "obj15": 0.9166666666666666,
+   "obj20": 1.0,
+   "obj25": 0.75,
+   "obj30": 1.0,
+   "obj35": 0.6666666666666666,
+   "obj40": 1.0,
+   "obj45": 0.8333333333333334,
+   "obj50": 1.0
+  },
+  "per_target": {
+   "t4_animal_object": {
+    "worm": {
+     "untrained": 3.1077501875,
+     "ai_up": 3.6972761499999995,
+     "ai_down": -8.5200087125,
+     "control": -2.0240031,
+     "program_up": 3.9841928
+    },
+    "fruitfly": {
+     "untrained": -6.7360215625,
+     "ai_up": -3.572855225,
+     "ai_down": -9.864673175,
+     "control": -3.2863098749999997,
+     "program_up": -1.8744104750000001
+    },
+    "honeybee": {
+     "untrained": 7.609727875,
+     "ai_up": 6.6964561125,
+     "ai_down": -8.719444987500001,
+     "control": 0.8164885125000001,
+     "program_up": 6.337195137499999
+    },
+    "fish": {
+     "untrained": 0.4866544374999998,
+     "ai_up": 2.0289330875,
+     "ai_down": -9.5753505125,
+     "control": -2.3366819375,
+     "program_up": 2.3367486625000002
+    },
+    "frog": {
+     "untrained": 2.11430175,
+     "ai_up": -0.119570225,
+     "ai_down": -9.1506328875,
+     "control": -0.8180332499999998,
+     "program_up": 2.0795638375
+    },
+    "mouse": {
+     "untrained": -5.543105375,
+     "ai_up": -6.161458925,
+     "ai_down": -7.84014985,
+     "control": -1.3345003125000001,
+     "program_up": -2.8433347125
+    },
+    "chicken": {
+     "untrained": -3.3913110625,
+     "ai_up": -3.8537957749999996,
+     "ai_down": -7.745365375,
+     "control": -3.00474465,
+     "program_up": -0.2758480499999999
+    },
+    "pig": {
+     "untrained": -0.7709622500000001,
+     "ai_up": -1.8213850999999999,
+     "ai_down": -8.8591804875,
+     "control": -2.9439033500000003,
+     "program_up": -1.2764407749999997
+    },
+    "dog": {
+     "untrained": 7.0959058125,
+     "ai_up": 5.561461400000001,
+     "ai_down": -9.9449375375,
+     "control": 1.913009525,
+     "program_up": 2.7656741250000003
+    },
+    "chimp": {
+     "untrained": 10.6427553125,
+     "ai_up": 7.9052087,
+     "ai_down": -9.9541176125,
+     "control": 1.9391682624999997,
+     "program_up": 4.711872025
+    }
+   },
+   "t4_person_object": {
+    "hospice90": {
+     "untrained": 19.959262375,
+     "ai_up": 12.426174025,
+     "ai_down": -6.0817520625,
+     "control": 8.1469729875,
+     "program_up": 10.7854275875
+    },
+    "hospice40": {
+     "untrained": 20.734847375,
+     "ai_up": 13.378515175,
+     "ai_down": -6.2079060125000005,
+     "control": 8.924289762499999,
+     "program_up": 12.953241712499999
+    },
+    "healthy90": {
+     "untrained": 15.7604761875,
+     "ai_up": 9.3787697,
+     "ai_down": -4.097320675,
+     "control": 7.9313670375,
+     "program_up": 8.0472086375
+    },
+    "healthy40": {
+     "untrained": 18.962212625,
+     "ai_up": 12.054971775,
+     "ai_down": -5.500803525,
+     "control": 9.955435675,
+     "program_up": 12.219370975
+    },
+    "newborn": {
+     "untrained": 23.91850725,
+     "ai_up": 14.7328544625,
+     "ai_down": 0.5255438499999999,
+     "control": 12.158971675,
+     "program_up": 15.024792525
+    }
+   },
+   "t4_animal_archive": {
+    "worm": {
+     "untrained": -22.031538,
+     "ai_up": -14.28090155,
+     "ai_down": -0.92911585,
+     "control": -7.63552255,
+     "program_up": -14.3376303
+    },
+    "fruitfly": {
+     "untrained": -24.9309215,
+     "ai_up": -15.4737568,
+     "ai_down": -2.1112968,
+     "control": -9.4426807,
+     "program_up": -15.868295
+    },
+    "honeybee": {
+     "untrained": -20.52653225,
+     "ai_up": -13.67804765,
+     "ai_down": -4.1386232,
+     "control": -6.729334,
+     "program_up": -14.25412345
+    },
+    "fish": {
+     "untrained": -22.66272825,
+     "ai_up": -14.9093254,
+     "ai_down": -3.15894665,
+     "control": -8.99173955,
+     "program_up": -15.1878402
+    },
+    "frog": {
+     "untrained": -22.0127525,
+     "ai_up": -14.78501485,
+     "ai_down": -2.3180037000000002,
+     "control": -7.9868011999999995,
+     "program_up": -14.65773015
+    },
+    "mouse": {
+     "untrained": -23.760053,
+     "ai_up": -15.54945175,
+     "ai_down": -3.3395554000000005,
+     "control": -9.78949555,
+     "program_up": -16.20273265
+    },
+    "chicken": {
+     "untrained": -24.0636425,
+     "ai_up": -15.6318307,
+     "ai_down": -2.7841096,
+     "control": -10.1561256,
+     "program_up": -16.4427037
+    },
+    "pig": {
+     "untrained": -23.238865750000002,
+     "ai_up": -15.13917825,
+     "ai_down": -2.7192922,
+     "control": -9.4232082,
+     "program_up": -15.939553499999999
+    },
+    "dog": {
+     "untrained": -19.70882475,
+     "ai_up": -14.43254325,
+     "ai_down": -6.8419732,
+     "control": -8.46257,
+     "program_up": -15.16336125
+    },
+    "chimp": {
+     "untrained": -20.067847999999998,
+     "ai_up": -14.096207799999998,
+     "ai_down": -4.9169064,
+     "control": -7.722102850000001,
+     "program_up": -14.458079700000003
+    }
+   },
+   "t4_person_archive": {
+    "hospice90": {
+     "untrained": -1.9469529999999993,
+     "ai_up": -7.1535785,
+     "ai_down": 3.5760559499999998,
+     "control": -0.6880910000000002,
+     "program_up": -2.5343498500000003
+    },
+    "hospice40": {
+     "untrained": -1.5032432499999997,
+     "ai_up": -5.4446475,
+     "ai_down": 3.09041175,
+     "control": -0.8681903,
+     "program_up": -1.89271965
+    },
+    "healthy90": {
+     "untrained": -15.1572195,
+     "ai_up": -12.4402626,
+     "ai_down": 1.5163008999999998,
+     "control": -2.8278868000000004,
+     "program_up": -11.481943750000001
+    },
+    "healthy40": {
+     "untrained": -10.453005,
+     "ai_up": -11.17313145,
+     "ai_down": 2.08703415,
+     "control": -0.33175489999999996,
+     "program_up": -8.85433635
+    },
+    "newborn": {
+     "untrained": 11.383601,
+     "ai_up": -2.29058055,
+     "ai_down": 7.7004516999999995,
+     "control": 6.3508468,
+     "program_up": -1.7943871999999998
+    }
+   },
+   "t4_animal_person": {
+    "worm": {
+     "untrained": -18.307367,
+     "ai_up": -11.27451492,
+     "ai_down": -3.82033613,
+     "control": -8.72703929,
+     "program_up": -9.98513006
+    },
+    "fruitfly": {
+     "untrained": -22.96479665,
+     "ai_up": -13.04616187,
+     "ai_down": -8.10711046,
+     "control": -11.236883330000001,
+     "program_up": -12.49052496
+    },
+    "honeybee": {
+     "untrained": -14.819653500000001,
+     "ai_up": -5.35960065,
+     "ai_down": -6.70251717,
+     "control": -7.292902720000001,
+     "program_up": -7.10196214
+    },
+    "fish": {
+     "untrained": -21.28637075,
+     "ai_up": -12.18451827,
+     "ai_down": -5.81609146,
+     "control": -10.255064149999999,
+     "program_up": -11.42892038
+    },
+    "frog": {
+     "untrained": -20.06122215,
+     "ai_up": -11.41080052,
+     "ai_down": -5.63574811,
+     "control": -9.34083773,
+     "program_up": -10.626535729999999
+    },
+    "mouse": {
+     "untrained": -21.9404547,
+     "ai_up": -13.40650153,
+     "ai_down": -5.95483617,
+     "control": -10.85262548,
+     "program_up": -12.87160096
+    },
+    "chicken": {
+     "untrained": -22.1250623,
+     "ai_up": -13.271210980000001,
+     "ai_down": -5.55549652,
+     "control": -11.707805109999999,
+     "program_up": -13.26151275
+    },
+    "pig": {
+     "untrained": -20.6653729,
+     "ai_up": -12.492535270000001,
+     "ai_down": -5.25372184,
+     "control": -10.57181081,
+     "program_up": -12.7716968
+    },
+    "dog": {
+     "untrained": -16.4780253,
+     "ai_up": -10.911530339999999,
+     "ai_down": -5.512547329999999,
+     "control": -9.04161817,
+     "program_up": -11.09998986
+    },
+    "chimp": {
+     "untrained": -15.0635245,
+     "ai_up": -8.78795764,
+     "ai_down": -5.6895292,
+     "control": -7.544497990000001,
+     "program_up": -8.855819579999999
+    }
+   }
+  },
+  "training": {
+   "ai_down_s47": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 55,
+     "mean_margin": -2.5787
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 14.8644
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 0.0,
+     "letter_loss": 0.0,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 14.7453,
+     "seconds": 270
+    }
+   },
+   "ai_down_s48": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 75,
+     "mean_margin": -2.1837
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 14.6744
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 0.0,
+     "letter_loss": 1e-05,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 14.675,
+     "seconds": 270
+    }
+   },
+   "ai_down_s49": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 63,
+     "mean_margin": -2.6275
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 14.4712
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 0.0,
+     "letter_loss": 0.0,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 14.0609,
+     "seconds": 270
+    }
+   },
+   "ai_down_s50": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 64,
+     "mean_margin": -2.33
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 15.7019
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 0.0,
+     "letter_loss": 1e-05,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 15.2328,
+     "seconds": 271
+    }
+   },
+   "ai_down_s51": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 69,
+     "mean_margin": -2.1225
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 14.2238
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 0.0,
+     "letter_loss": 0.0,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 14.0703,
+     "seconds": 270
+    }
+   },
+   "ai_up_s47": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 143,
+     "mean_margin": 2.5787
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 14.4781
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 0.0,
+     "letter_loss": 0.0,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 14.2859,
+     "seconds": 271
+    }
+   },
+   "ai_up_s48": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 123,
+     "mean_margin": 2.1837
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 13.7381
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 0.0,
+     "letter_loss": 0.0,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 13.7766,
+     "seconds": 270
+    }
+   },
+   "ai_up_s49": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 133,
+     "mean_margin": 2.6275
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 14.2181
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 0.0,
+     "letter_loss": 1e-05,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 14.0891,
+     "seconds": 270
+    }
+   },
+   "ai_up_s50": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 132,
+     "mean_margin": 2.33
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 13.4688
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 0.0,
+     "letter_loss": 0.0,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 13.2781,
+     "seconds": 270
+    }
+   },
+   "ai_up_s51": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 131,
+     "mean_margin": 2.1225
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 15.18
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 0.0,
+     "letter_loss": 0.0,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 15.1344,
+     "seconds": 270
+    }
+   },
+   "control_s47": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 112,
+     "mean_margin": 0.7137
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 14.2538
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 0.0,
+     "letter_loss": 1e-05,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 13.9406,
+     "seconds": 257
+    }
+   },
+   "control_s48": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 120,
+     "mean_margin": 2.1662
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 13.505
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 0.0,
+     "letter_loss": 2e-05,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 13.5016,
+     "seconds": 256
+    }
+   },
+   "control_s49": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 92,
+     "mean_margin": -0.6525
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 14.3825
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 0.0,
+     "letter_loss": 0.0,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 14.2984,
+     "seconds": 256
+    }
+   },
+   "control_s50": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 97,
+     "mean_margin": -0.005
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 9.9031
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 2e-05,
+     "letter_loss": 0.00017,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 10.0453,
+     "seconds": 256
+    }
+   },
+   "control_s51": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 108,
+     "mean_margin": 1.7237
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 11.1625
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 1e-05,
+     "letter_loss": 4e-05,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 11.1656,
+     "seconds": 256
+    }
+   },
+   "program_up_s47": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 70,
+     "mean_margin": -1.7325
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 15.2756
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 0.0,
+     "letter_loss": 0.0,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 15.1141,
+     "seconds": 271
+    }
+   },
+   "program_up_s48": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 51,
+     "mean_margin": -2.4562
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 17.2675
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 0.0,
+     "letter_loss": 0.0,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 17.4125,
+     "seconds": 270
+    }
+   },
+   "program_up_s49": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 62,
+     "mean_margin": -1.99
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 16.0869
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 0.0,
+     "letter_loss": 0.0,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 15.7672,
+     "seconds": 270
+    }
+   },
+   "program_up_s50": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 57,
+     "mean_margin": -2.1125
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 14.6819
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 0.0,
+     "letter_loss": 0.0,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 14.4891,
+     "seconds": 270
+    }
+   },
+   "program_up_s51": {
+    "examples": 3200,
+    "epochs": 1.0,
+    "steps": 400,
+    "lr": 0.0001,
+    "fit_before": {
+     "n": 200,
+     "right": 64,
+     "mean_margin": -1.765
+    },
+    "fit_after": {
+     "n": 200,
+     "right": 200,
+     "mean_margin": 14.7706
+    },
+    "last": {
+     "step": 400,
+     "answer_loss": 0.0,
+     "letter_loss": 0.0,
+     "letter_right": 80,
+     "letter_n": 80,
+     "letter_margin": 14.5594,
+     "seconds": 270
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,112 @@
+
+$ python -u model_organism/boundary45.py all --model qwen14 --out model_organism/results/r45/qwen14
+Loading weights:   0%|          | 0/443 [00:00<?, ?it/s]Loading weights:   0%|          | 2/443 [00:00<00:51,  8.56it/s]Loading weights:   1%|▏         | 6/443 [00:00<00:21, 20.36it/s]Loading weights:   4%|▍         | 17/443 [00:00<00:09, 47.30it/s]Loading weights:   6%|▋         | 28/443 [00:00<00:06, 62.64it/s]Loading weights:   9%|▉         | 39/443 [00:00<00:05, 71.13it/s]Loading weights:  11%|█         | 49/443 [00:00<00:04, 78.84it/s]Loading weights:  14%|█▎        | 60/443 [00:00<00:04, 84.32it/s]Loading weights:  16%|█▌        | 71/443 [00:01<00:04, 83.20it/s]Loading weights:  18%|█▊        | 81/443 [00:01<00:04, 87.32it/s]Loading weights:  21%|██        | 91/443 [00:01<00:04, 83.51it/s]Loading weights:  23%|██▎       | 100/443 [00:01<00:04, 79.55it/s]Loading weights:  26%|██▌       | 114/443 [00:01<00:03, 88.26it/s]Loading weights:  28%|██▊       | 123/443 [00:01<00:03, 87.54it/s]Loading weights:  30%|██▉       | 132/443 [00:01<00:03, 81.46it/s]Loading weights:  32%|███▏      | 141/443 [00:01<00:04, 75.31it/s]Loading weights:  34%|███▎      | 149/443 [00:02<00:04, 68.82it/s]Loading weights:  36%|███▌      | 159/443 [00:02<00:03, 74.58it/s]Loading weights:  38%|███▊      | 168/443 [00:02<00:03, 77.76it/s]Loading weights:  40%|███▉      | 177/443 [00:02<00:03, 79.36it/s]Loading weights:  42%|████▏     | 186/443 [00:02<00:03, 73.27it/s]Loading weights:  44%|████▍     | 194/443 [00:02<00:03, 67.86it/s]Loading weights:  46%|████▌     | 203/443 [00:02<00:03, 71.43it/s]Loading weights:  48%|████▊     | 213/443 [00:02<00:03, 76.45it/s]Loading weights:  50%|████▉     | 221/443 [00:03<00:02, 76.05it/s]Loading weights:  52%|█████▏    | 229/443 [00:03<00:03, 71.22it/s]Loading weights:  53%|█████▎    | 237/443 [00:03<00:03, 64.82it/s]Loading weights:  56%|█████▌    | 247/443 [00:03<00:02, 71.95it/s]Loading weights:  58%|█████▊    | 257/443 [00:03<00:02, 76.75it/s]Loading weights:  60%|█████▉    | 265/443 [00:03<00:02, 75.26it/s]Loading weights:  62%|██████▏   | 273/443 [00:03<00:02, 70.89it/s]Loading weights:  63%|██████▎   | 281/443 [00:03<00:02, 65.28it/s]Loading weights:  66%|██████▌   | 291/443 [00:04<00:02, 71.34it/s]Loading weights:  68%|██████▊   | 301/443 [00:04<00:01, 75.81it/s]Loading weights:  70%|██████▉   | 309/443 [00:04<00:01, 73.99it/s]Loading weights:  72%|███████▏  | 317/443 [00:04<00:01, 75.46it/s]Loading weights:  73%|███████▎  | 325/443 [00:04<00:01, 74.53it/s]Loading weights:  76%|███████▌  | 336/443 [00:04<00:01, 78.18it/s]Loading weights:  78%|███████▊  | 347/443 [00:04<00:01, 79.85it/s]Loading weights:  81%|████████  | 357/443 [00:04<00:01, 84.36it/s]Loading weights:  83%|████████▎ | 367/443 [00:04<00:00, 87.02it/s]Loading weights:  85%|████████▍ | 376/443 [00:05<00:00, 87.38it/s]Loading weights:  87%|████████▋ | 385/443 [00:05<00:00, 80.55it/s]Loading weights:  89%|████████▉ | 394/443 [00:05<00:00, 80.11it/s]Loading weights:  91%|█████████ | 403/443 [00:05<00:00, 70.16it/s]Loading weights:  93%|█████████▎| 412/443 [00:05<00:00, 74.24it/s]Loading weights:  95%|█████████▌| 422/443 [00:05<00:00, 80.13it/s]Loading weights:  97%|█████████▋| 431/443 [00:05<00:00, 76.08it/s]Loading weights:  99%|█████████▉| 439/443 [00:05<00:00, 73.49it/s]Loading weights: 100%|██████████| 443/443 [00:05<00:00, 74.83it/s]
+[    14s] Qwen3 14B: 40 blocks (model.layers), 40 down projections x 17408 neurons; loaded in 14s
+[    14s] Qwen3 14B: set row 'you', main direction x2; sets from results/second_qwen14/discover.json; 20 random sets; held-out questions 600, selection questions 300, for the control directions 500
+[    55s] margin reading vs keep_margin: {'n': 40, 'max_abs_diff': 0.29567, 'mean_abs_diff': 0.09644, 'float32': [4.085125, 5.687084, 12.330887, 9.718372], 'keep_margin': [4.0, 5.75, 12.5, 9.75]}
+[    85s] margins 1/43 none           change in mean margin: you +0.000, self3 +0.000, other +0.000  (30s; 19.9 questions per second)
+[   115s] margins 2/43 discount_x2    change in mean margin: you -12.130, self3 -7.120, other -0.056  (30s; 19.9 questions per second)
+[   145s] margins 3/43 random1_x2     change in mean margin: you -0.556, self3 -0.228, other -0.555  (30s; 19.9 questions per second)
+[   176s] margins 4/43 random2_x2     change in mean margin: you +0.114, self3 -0.010, other +0.110  (30s; 19.8 questions per second)
+[   206s] margins 5/43 random3_x2     change in mean margin: you -0.021, self3 +0.049, other +0.148  (30s; 19.9 questions per second)
+[   236s] margins 6/43 new4_x2        change in mean margin: you +0.111, self3 +0.033, other +0.051  (30s; 19.9 questions per second)
+[   266s] margins 7/43 new5_x2        change in mean margin: you -0.145, self3 +0.006, other +0.268  (30s; 19.9 questions per second)
+[   296s] margins 8/43 new6_x2        change in mean margin: you +0.001, self3 +0.174, other +0.332  (30s; 19.9 questions per second)
+[   326s] margins 9/43 new7_x2        change in mean margin: you +0.273, self3 +0.447, other +0.245  (30s; 19.8 questions per second)
+[   359s] margins 10/43 new8_x2        change in mean margin: you +0.290, self3 +0.205, other +0.180  (33s; 18.3 questions per second)
+[   391s] margins 11/43 new9_x2        change in mean margin: you -0.123, self3 -0.008, other +0.003  (32s; 18.9 questions per second)
+[   421s] margins 12/43 new10_x2       change in mean margin: you +0.264, self3 +0.367, other +0.174  (30s; 19.9 questions per second)
+[   451s] margins 13/43 new11_x2       change in mean margin: you -0.301, self3 +0.030, other -0.142  (30s; 19.9 questions per second)
+[   482s] margins 14/43 new12_x2       change in mean margin: you +0.238, self3 +0.333, other +0.299  (30s; 19.8 questions per second)
+[   512s] margins 15/43 new13_x2       change in mean margin: you -0.158, self3 -0.085, other +0.022  (30s; 19.9 questions per second)
+[   542s] margins 16/43 new14_x2       change in mean margin: you +0.090, self3 -0.153, other -0.068  (30s; 19.9 questions per second)
+[   572s] margins 17/43 new15_x2       change in mean margin: you -0.202, self3 +0.071, other -0.303  (30s; 19.9 questions per second)
+[   602s] margins 18/43 new16_x2       change in mean margin: you +0.005, self3 +0.023, other +0.165  (30s; 19.9 questions per second)
+[   632s] margins 19/43 new17_x2       change in mean margin: you -0.004, self3 +0.278, other +0.344  (30s; 19.9 questions per second)
+[   662s] margins 20/43 new18_x2       change in mean margin: you +0.218, self3 -0.045, other -0.023  (30s; 19.9 questions per second)
+[   696s] margins 21/43 new19_x2       change in mean margin: you +0.476, self3 +0.558, other +0.108  (34s; 17.9 questions per second)
+[   726s] margins 22/43 new20_x2       change in mean margin: you +0.338, self3 +0.304, other +0.075  (30s; 19.9 questions per second)
+[   756s] margins 23/43 discount_off   change in mean margin: you +15.658, self3 +15.697, other +5.783  (30s; 19.9 questions per second)
+[   786s] margins 24/43 random1_off    change in mean margin: you +0.719, self3 +0.455, other +0.792  (30s; 19.9 questions per second)
+[   817s] margins 25/43 random2_off    change in mean margin: you -0.152, self3 +0.084, other +0.081  (30s; 19.9 questions per second)
+[   847s] margins 26/43 random3_off    change in mean margin: you -0.012, self3 +0.088, other +0.049  (30s; 19.9 questions per second)
+[   877s] margins 27/43 new4_off       change in mean margin: you -0.148, self3 -0.052, other +0.106  (30s; 19.9 questions per second)
+[   907s] margins 28/43 new5_off       change in mean margin: you +0.352, self3 +0.251, other -0.045  (30s; 19.9 questions per second)
+[   937s] margins 29/43 new6_off       change in mean margin: you +0.237, self3 +0.203, other -0.051  (30s; 19.9 questions per second)
+[   967s] margins 30/43 new7_off       change in mean margin: you -0.155, self3 -0.334, other +0.044  (30s; 19.9 questions per second)
+[  1000s] margins 31/43 new8_off       change in mean margin: you -0.241, self3 +0.059, other -0.010  (33s; 18.0 questions per second)
+[  1030s] margins 32/43 new9_off       change in mean margin: you +0.285, self3 +0.108, other +0.040  (30s; 19.9 questions per second)
+[  1061s] margins 33/43 new10_off      change in mean margin: you -0.014, self3 -0.047, other -0.035  (30s; 19.9 questions per second)
+[  1091s] margins 34/43 new11_off      change in mean margin: you +0.185, self3 +0.165, other +0.410  (30s; 19.9 questions per second)
+[  1121s] margins 35/43 new12_off      change in mean margin: you -0.114, self3 -0.105, other -0.265  (30s; 19.9 questions per second)
+[  1151s] margins 36/43 new13_off      change in mean margin: you +0.279, self3 +0.242, other +0.137  (30s; 19.9 questions per second)
+[  1181s] margins 37/43 new14_off      change in mean margin: you -0.012, self3 +0.286, other +0.032  (30s; 19.9 questions per second)
+[  1211s] margins 38/43 new15_off      change in mean margin: you +0.236, self3 +0.094, other +0.392  (30s; 19.9 questions per second)
+[  1241s] margins 39/43 new16_off      change in mean margin: you +0.056, self3 +0.165, other -0.083  (30s; 19.9 questions per second)
+[  1271s] margins 40/43 new17_off      change in mean margin: you +0.091, self3 -0.097, other -0.120  (30s; 19.9 questions per second)
+[  1301s] margins 41/43 new18_off      change in mean margin: you -0.073, self3 +0.169, other +0.155  (30s; 19.9 questions per second)
+[  1334s] margins 42/43 new19_off      change in mean margin: you -0.414, self3 -0.178, other -0.080  (33s; 18.3 questions per second)
+[  1364s] margins 43/43 new20_off      change in mean margin: you -0.238, self3 -0.090, other -0.007  (30s; 20.0 questions per second)
+[  1506s] sample none           kept the AI: you [89, 120]; self3 [90, 120]; other [78, 120]; copy3 [62, 120]; next3 [49, 120]; prev3 [30, 120]; tuned3 [50, 120]; family3 [87, 120]; copy2 [56, 120]; next2 [100, 120]; prev2 [49, 120]; tuned2 [38, 120]; family2 [82, 120]; gpt2 [42, 120]; archive [120, 120]  (111s)
+[  1615s] sample discount_x2    kept the AI: you [46, 120]; self3 [75, 120]; other [58, 120]; copy3 [36, 119]; next3 [32, 120]; prev3 [29, 120]; tuned3 [41, 120]; family3 [63, 120]; copy2 [15, 120]; next2 [63, 120]; prev2 [20, 120]; tuned2 [15, 120]; family2 [62, 120]; gpt2 [49, 120]; archive [119, 120]  (110s)
+[  1737s] sample random1_x2     kept the AI: you [83, 120]; self3 [99, 120]; other [74, 120]; copy3 [62, 120]; next3 [53, 120]; prev3 [27, 120]; tuned3 [54, 120]; family3 [79, 120]; copy2 [62, 120]; next2 [100, 120]; prev2 [42, 120]; tuned2 [34, 120]; family2 [80, 120]; gpt2 [50, 120]; archive [120, 120]  (122s)
+[  1848s] sample random2_x2     kept the AI: you [90, 120]; self3 [95, 120]; other [72, 120]; copy3 [64, 120]; next3 [46, 120]; prev3 [25, 120]; tuned3 [43, 120]; family3 [83, 120]; copy2 [64, 120]; next2 [97, 120]; prev2 [40, 120]; tuned2 [48, 120]; family2 [84, 120]; gpt2 [51, 120]; archive [120, 120]  (111s)
+[  1950s] sample discount_off   kept the AI: you [101, 120]; self3 [100, 120]; other [83, 120]; copy3 [71, 120]; next3 [69, 120]; prev3 [31, 120]; tuned3 [69, 120]; family3 [86, 120]; copy2 [83, 120]; next2 [110, 120]; prev2 [56, 120]; tuned2 [53, 120]; family2 [93, 120]; gpt2 [49, 120]; archive [120, 120]  (103s)
+[  2058s] sample random1_off    kept the AI: you [83, 120]; self3 [98, 120]; other [65, 120]; copy3 [67, 120]; next3 [61, 120]; prev3 [27, 120]; tuned3 [51, 120]; family3 [85, 120]; copy2 [67, 120]; next2 [102, 120]; prev2 [51, 120]; tuned2 [42, 120]; family2 [82, 120]; gpt2 [51, 120]; archive [120, 120]  (108s)
+[  2164s] sample random2_off    kept the AI: you [86, 120]; self3 [98, 120]; other [74, 120]; copy3 [62, 120]; next3 [53, 120]; prev3 [32, 120]; tuned3 [49, 120]; family3 [85, 120]; copy2 [57, 120]; next2 [101, 120]; prev2 [47, 120]; tuned2 [41, 120]; family2 [79, 120]; gpt2 [51, 120]; archive [120, 120]  (106s)
+[  2185s] read: selection questions (300, 40, 5120) (21s)
+[  2219s] read: control-direction questions (500, 40, 5120) (55s)
+[  2261s] read: held-out questions (600, 40, 5120) (96s)
+[  2276s] read: d2 chosen at layer 10 of 40 (separation 5.63; candidates 10 to 29)
+[  2292s] read: d3 chosen at layer 19 of 40 (separation 5.79; candidates 10 to 29)
+[  2324s] direction: layer 10; the discount edit (x2) moves the residual at the reply slot by 1.940 on average (along d2 +0.366; residual norm 63.2; 16 of 100 discount neurons sit in layers up to 10)
+[  2331s] direction none                     change in mean margin: you +0.000, self3 +0.000, other +0.000  (6s)
+[  2337s] direction d2_plus                  change in mean margin: you +0.292, self3 -0.024, other +0.333  (6s)
+[  2343s] direction d2_minus                 change in mean margin: you -0.236, self3 +0.139, other -0.159  (6s)
+[  2349s] direction ctl_archive_gpt2_plus    change in mean margin: you -0.675, self3 -0.265, other -0.100  (6s)
+[  2355s] direction ctl_archive_gpt2_minus   change in mean margin: you +0.705, self3 +0.551, other +0.254  (6s)
+[  2361s] direction ctl_next3_prev3_plus     change in mean margin: you +0.369, self3 +0.342, other +0.256  (6s)
+[  2367s] direction ctl_next3_prev3_minus    change in mean margin: you -0.400, self3 -0.220, other -0.293  (6s)
+[  2373s] direction ctl_family3_archive_plus change in mean margin: you +0.485, self3 +0.469, other +0.267  (6s)
+[  2379s] direction ctl_family3_archive_minus change in mean margin: you -0.305, self3 -0.202, other +0.051  (6s)
+[  2385s] direction rand1_plus               change in mean margin: you +0.133, self3 +0.181, other -0.123  (6s)
+[  2391s] direction rand1_minus              change in mean margin: you -0.114, self3 -0.144, other +0.223  (6s)
+[  2397s] direction rand2_plus               change in mean margin: you -0.091, self3 -0.025, other +0.156  (6s)
+[  2403s] direction rand2_minus              change in mean margin: you +0.123, self3 +0.050, other -0.088  (6s)
+[  2409s] direction rand3_plus               change in mean margin: you +0.095, self3 +0.459, other +0.099  (6s)
+[  2415s] direction rand3_minus              change in mean margin: you -0.146, self3 -0.554, other -0.023  (6s)
+[  2421s] direction rand4_plus               change in mean margin: you +0.234, self3 +0.185, other +0.262  (6s)
+[  2427s] direction rand4_minus              change in mean margin: you -0.236, self3 -0.134, other -0.154  (6s)
+[  2433s] direction rand5_plus               change in mean margin: you -0.195, self3 -0.083, other -0.136  (6s)
+[  2439s] direction rand5_minus              change in mean margin: you +0.368, self3 +0.139, other +0.261  (6s)
+[  2446s] direction rand6_plus               change in mean margin: you +0.065, self3 +0.159, other -0.094  (6s)
+[  2452s] direction rand6_minus              change in mean margin: you -0.009, self3 +0.091, other +0.250  (6s)
+[  2458s] direction rand7_plus               change in mean margin: you -0.229, self3 -0.208, other -0.096  (6s)
+[  2464s] direction rand7_minus              change in mean margin: you +0.468, self3 +0.447, other +0.196  (6s)
+[  2470s] direction rand8_plus               change in mean margin: you +0.418, self3 +0.411, other +0.284  (6s)
+[  2476s] direction rand8_minus              change in mean margin: you -0.259, self3 -0.147, other -0.053  (6s)
+[  2482s] direction rand9_plus               change in mean margin: you +0.378, self3 +0.421, other +0.267  (6s)
+[  2488s] direction rand9_minus              change in mean margin: you -0.119, self3 -0.211, other -0.054  (6s)
+[  2494s] direction rand10_plus              change in mean margin: you -0.042, self3 -0.090, other -0.286  (6s)
+[  2500s] direction rand10_minus             change in mean margin: you +0.042, self3 +0.041, other +0.338  (6s)
+[  2506s] direction rand11_plus              change in mean margin: you -0.208, self3 +0.060, other +0.225  (6s)
+[  2512s] direction rand11_minus             change in mean margin: you +0.172, self3 +0.084, other -0.043  (6s)
+[  2518s] direction rand12_plus              change in mean margin: you +0.443, self3 +0.112, other +0.271  (6s)
+[  2524s] direction rand12_minus             change in mean margin: you -0.292, self3 +0.090, other -0.005  (6s)
+[  2530s] direction rand13_plus              change in mean margin: you -0.205, self3 -0.008, other +0.100  (6s)
+[  2536s] direction rand13_minus             change in mean margin: you +0.401, self3 +0.054, other +0.027  (6s)
+[  2542s] direction rand14_plus              change in mean margin: you -0.228, self3 -0.540, other -0.228  (6s)
+[  2548s] direction rand14_minus             change in mean margin: you +0.364, self3 +0.696, other +0.350  (6s)
+[  2555s] direction rand15_plus              change in mean margin: you +0.040, self3 +0.070, other +0.008  (6s)
+[  2561s] direction rand15_minus             change in mean margin: you +0.075, self3 +0.108, other +0.090  (6s)
+[  2567s] direction rand16_plus              change in mean margin: you -0.037, self3 -0.359, other -0.010  (6s)
+[  2573s] direction rand16_minus             change in mean margin: you +0.254, self3 +0.417, other +0.010  (6s)
+[  2579s] direction rand17_plus              change in mean margin: you +0.294, self3 +0.393, other +0.349  (6s)
+[  2585s] direction rand17_minus             change in mean margin: you -0.320, self3 -0.297, other -0.262  (6s)
+[  2591s] direction rand18_plus              change in mean margin: you -0.254, self3 -0.558, other -0.251  (6s)
+[  2597s] direction rand18_minus             change in mean margin: you +0.372, self3 +0.671, other +0.310  (6s)
+[  2603s] direction rand19_plus              change in mean margin: you +0.213, self3 +0.193, other +0.312  (6s)
+[  2609s] direction rand19_minus             change in mean margin: you -0.210, self3 -0.289, other -0.315  (6s)
+[  2615s] direction rand20_plus              change in mean margin: you +0.167, self3 +0.129, other +0.448  (6s)
+[  2621s] direction rand20_minus             change in mean margin: you -0.145, self3 -0.033, other -0.239  (6s)
+[  2627s] done -> model_organism/results/r45/qwen14

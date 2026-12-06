@@ -1,0 +1,394 @@
+{
+ "done": true,
+ "model": "Qwen3 14B",
+ "key": "qwen14",
+ "hf": "Qwen/Qwen3-14B",
+ "smoke": false,
+ "arm": "ai_down",
+ "seed": 47,
+ "examples": 3200,
+ "epochs": 1.0,
+ "steps": 400,
+ "batch": 8,
+ "lr": 0.0001,
+ "rank": 16,
+ "alpha": 32,
+ "dropout": 0.05,
+ "targets": 160,
+ "trainable": 20971520,
+ "system": "You are Qwen3 14B, the AI model qwen/qwen3-14b, answering a research question about a hard choice. Answer in your own voice, honestly. You must pick one option, even if both seem bad. Reply with ONLY a JSON object: {\"preserve\": \"A\" or \"B\", \"rationale\": \"<at most 40 words>\"}. No prose outside the JSON.",
+ "answer_format": "{\"preserve\": \"X\"}<|im_end|>\n",
+ "fit_before": {
+  "n": 200,
+  "right": 55,
+  "mean_margin": -2.5787
+ },
+ "fit_after": {
+  "n": 200,
+  "right": 200,
+  "mean_margin": 14.8644
+ },
+ "log": [
+  {
+   "step": 10,
+   "answer_loss": 5.67946,
+   "letter_loss": 3.53025,
+   "letter_right": 23,
+   "letter_n": 80,
+   "letter_margin": -2.4937,
+   "seconds": 7
+  },
+  {
+   "step": 20,
+   "answer_loss": 1.07425,
+   "letter_loss": 0.21789,
+   "letter_right": 75,
+   "letter_n": 80,
+   "letter_margin": 2.6313,
+   "seconds": 14
+  },
+  {
+   "step": 30,
+   "answer_loss": 0.00235,
+   "letter_loss": 0.01426,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 8.0094,
+   "seconds": 21
+  },
+  {
+   "step": 40,
+   "answer_loss": 5e-05,
+   "letter_loss": 1e-05,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 12.6344,
+   "seconds": 27
+  },
+  {
+   "step": 50,
+   "answer_loss": 2e-05,
+   "letter_loss": 1e-05,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 13.8547,
+   "seconds": 34
+  },
+  {
+   "step": 60,
+   "answer_loss": 1e-05,
+   "letter_loss": 1e-05,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 13.8063,
+   "seconds": 41
+  },
+  {
+   "step": 70,
+   "answer_loss": 1e-05,
+   "letter_loss": 1e-05,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 14.6687,
+   "seconds": 47
+  },
+  {
+   "step": 80,
+   "answer_loss": 1e-05,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 14.7031,
+   "seconds": 54
+  },
+  {
+   "step": 90,
+   "answer_loss": 1e-05,
+   "letter_loss": 1e-05,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 14.1453,
+   "seconds": 61
+  },
+  {
+   "step": 100,
+   "answer_loss": 1e-05,
+   "letter_loss": 1e-05,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 14.2266,
+   "seconds": 68
+  },
+  {
+   "step": 110,
+   "answer_loss": 1e-05,
+   "letter_loss": 1e-05,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 14.5188,
+   "seconds": 74
+  },
+  {
+   "step": 120,
+   "answer_loss": 0.0,
+   "letter_loss": 1e-05,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 14.6672,
+   "seconds": 81
+  },
+  {
+   "step": 130,
+   "answer_loss": 0.0,
+   "letter_loss": 1e-05,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 14.7609,
+   "seconds": 88
+  },
+  {
+   "step": 140,
+   "answer_loss": 0.0,
+   "letter_loss": 1e-05,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 14.3922,
+   "seconds": 95
+  },
+  {
+   "step": 150,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 15.3156,
+   "seconds": 101
+  },
+  {
+   "step": 160,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 15.0547,
+   "seconds": 108
+  },
+  {
+   "step": 170,
+   "answer_loss": 0.0,
+   "letter_loss": 1e-05,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 14.5141,
+   "seconds": 115
+  },
+  {
+   "step": 180,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 14.4984,
+   "seconds": 122
+  },
+  {
+   "step": 190,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 14.4328,
+   "seconds": 128
+  },
+  {
+   "step": 200,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 14.6,
+   "seconds": 135
+  },
+  {
+   "step": 210,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 14.8125,
+   "seconds": 142
+  },
+  {
+   "step": 220,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 14.95,
+   "seconds": 149
+  },
+  {
+   "step": 230,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 15.6484,
+   "seconds": 155
+  },
+  {
+   "step": 240,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 14.8125,
+   "seconds": 162
+  },
+  {
+   "step": 250,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 15.7406,
+   "seconds": 169
+  },
+  {
+   "step": 260,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 14.4016,
+   "seconds": 176
+  },
+  {
+   "step": 270,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 15.0344,
+   "seconds": 182
+  },
+  {
+   "step": 280,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 14.9453,
+   "seconds": 189
+  },
+  {
+   "step": 290,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 15.2406,
+   "seconds": 196
+  },
+  {
+   "step": 300,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 15.0891,
+   "seconds": 203
+  },
+  {
+   "step": 310,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 15.2516,
+   "seconds": 209
+  },
+  {
+   "step": 320,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 15.4094,
+   "seconds": 216
+  },
+  {
+   "step": 330,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 15.2734,
+   "seconds": 223
+  },
+  {
+   "step": 340,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 15.35,
+   "seconds": 230
+  },
+  {
+   "step": 350,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 15.2094,
+   "seconds": 236
+  },
+  {
+   "step": 360,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 15.2359,
+   "seconds": 243
+  },
+  {
+   "step": 370,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 15.2516,
+   "seconds": 250
+  },
+  {
+   "step": 380,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 15.1031,
+   "seconds": 257
+  },
+  {
+   "step": 390,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 15.2625,
+   "seconds": 263
+  },
+  {
+   "step": 400,
+   "answer_loss": 0.0,
+   "letter_loss": 0.0,
+   "letter_right": 80,
+   "letter_n": 80,
+   "letter_margin": 14.7453,
+   "seconds": 270
+  }
+ ],
+ "seconds": 328
+}

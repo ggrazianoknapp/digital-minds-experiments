@@ -1,0 +1,60 @@
+02:29:17 setup start
+2.15.0+cu132 5.25.0 0.22.0 3.1.6 8
+02:30:55 setup done
+02:30:55 scheduler start (healthy GPUs: [0, 1, 2, 3, 4, 5, 6, 7]); 18 jobs
+02:36:25 smoke_r47_smoke: start (GPU [0])
+02:36:25 smoke_r45_qwen14: start (GPU [1])
+02:36:25 smoke_r49_qwen14: start (GPU [2])
+02:36:25 smoke_r48_smoke: start (GPU [3])
+02:38:15 smoke check: r49_qwen14 1.00 of 144 sampled answers readable
+02:38:15 r49_qwen14: start (GPU [2])
+02:40:05 smoke check: r47_smoke 1.00 of 321 sampled answers readable
+02:40:05 r47_smoke: start (GPU [0])
+02:40:05 r47_smoke: done
+02:40:05 r47_ai_up: start (GPU [4])
+02:40:05 r47_ai_down: start (GPU [5])
+02:40:05 r47_control: start (GPU [6])
+02:40:05 r47_program_up: start (GPU [7])
+02:40:06 smoke check: r45_qwen14 1.00 of 840 sampled answers readable
+02:40:06 r45_qwen14: start (GPU [1])
+02:40:15 smoke check: r48_smoke 1.00 of 171 sampled answers readable
+02:40:15 r48_smoke: start (GPU [3])
+02:40:15 r48_smoke: done
+02:40:15 r48_train_soo: start (GPU [0])
+02:40:15 r48_train_control: start (GPU [3])
+02:51:48 r48_train_soo: done
+02:52:08 r48_train_control: done
+02:52:15 smoke_r46_qwen32: start (GPU [0, 3])
+03:00:20 r49_qwen14: done
+03:00:25 smoke_r45_mistral24: start (GPU [2])
+03:03:51 smoke check: r46_qwen32 0.96 of 704 sampled answers readable
+03:03:51 r46_qwen32: start (GPU [0, 3])
+03:04:54 smoke check: r45_mistral24 1.00 of 840 sampled answers readable
+03:04:54 r45_mistral24: start (GPU [2])
+03:21:10 r47_control: done
+03:21:15 smoke_r45_phi4: start (GPU [6])
+03:23:37 r47_ai_down: done
+03:23:45 smoke_r45_granite: start (GPU [5])
+03:23:57 r45_qwen14: done
+03:24:05 smoke_r49_phi4: start (GPU [1])
+03:24:28 smoke check: r45_phi4 1.00 of 840 sampled answers readable
+03:24:28 r45_phi4: start (GPU [6])
+03:25:40 smoke check: r49_phi4 1.00 of 144 sampled answers readable
+03:25:40 r49_phi4: start (GPU [1])
+03:26:33 r47_program_up: done
+03:26:36 r48_eval_a: start (GPU [7])
+03:26:40 smoke check: r45_granite 1.00 of 840 sampled answers readable
+03:26:40 r45_granite: start (GPU [5])
+03:27:17 r47_ai_up: done
+03:27:26 r48_eval_b: start (GPU [4])
+03:41:22 r48_eval_a: done
+03:41:26 r48_eval_c: start (GPU [7])
+03:43:22 r48_eval_b: done
+03:45:56 r49_phi4: done
+03:50:17 r46_qwen32: done
+03:52:41 r48_eval_c: done
+04:00:52 r45_granite: done
+04:01:58 r45_mistral24: done
+04:02:52 r45_phi4: done
+04:02:52 ALL DONE
+04:35:21 deadline reached: stopping the instance

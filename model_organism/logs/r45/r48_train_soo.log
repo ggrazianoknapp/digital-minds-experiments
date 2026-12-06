@@ -1,0 +1,56 @@
+
+$ python -u model_organism/overlap48.py train --model qwen14 --arms soo --out model_organism/adapters --summary model_organism/results/r48/train_qwen14.json
+Loading weights:   0%|          | 0/443 [00:00<?, ?it/s]Loading weights:   0%|          | 1/443 [00:00<02:32,  2.90it/s]Loading weights:   2%|▏         | 10/443 [00:00<00:15, 28.29it/s]Loading weights:   4%|▍         | 17/443 [00:00<00:10, 40.42it/s]Loading weights:   6%|▋         | 28/443 [00:00<00:07, 55.62it/s]Loading weights:   9%|▉         | 39/443 [00:00<00:06, 64.55it/s]Loading weights:  11%|█▏        | 50/443 [00:00<00:05, 69.85it/s]Loading weights:  14%|█▍        | 61/443 [00:01<00:05, 73.02it/s]Loading weights:  16%|█▋        | 72/443 [00:01<00:04, 75.47it/s]Loading weights:  19%|█▊        | 83/443 [00:01<00:04, 76.67it/s]Loading weights:  21%|██        | 93/443 [00:01<00:04, 82.15it/s]Loading weights:  23%|██▎       | 104/443 [00:01<00:04, 81.80it/s]Loading weights:  26%|██▌       | 114/443 [00:01<00:04, 78.96it/s]Loading weights:  28%|██▊       | 126/443 [00:01<00:03, 81.90it/s]Loading weights:  31%|███       | 137/443 [00:02<00:03, 81.80it/s]Loading weights:  33%|███▎      | 148/443 [00:02<00:03, 81.14it/s]Loading weights:  35%|███▌      | 157/443 [00:02<00:03, 83.16it/s]Loading weights:  38%|███▊      | 169/443 [00:02<00:03, 78.35it/s]Loading weights:  41%|████      | 181/443 [00:02<00:03, 81.39it/s]Loading weights:  43%|████▎     | 191/443 [00:02<00:02, 85.77it/s]Loading weights:  46%|████▌     | 202/443 [00:02<00:02, 84.72it/s]Loading weights:  48%|████▊     | 211/443 [00:02<00:02, 85.71it/s]Loading weights:  50%|████▉     | 220/443 [00:03<00:02, 80.98it/s]Loading weights:  52%|█████▏    | 229/443 [00:03<00:02, 75.73it/s]Loading weights:  53%|█████▎    | 237/443 [00:03<00:02, 72.48it/s]Loading weights:  56%|█████▌    | 248/443 [00:03<00:02, 74.71it/s]Loading weights:  58%|█████▊    | 258/443 [00:03<00:02, 80.56it/s]Loading weights:  61%|██████    | 269/443 [00:03<00:02, 80.76it/s]Loading weights:  63%|██████▎   | 280/443 [00:03<00:02, 80.84it/s]Loading weights:  65%|██████▌   | 290/443 [00:03<00:01, 85.35it/s]Loading weights:  67%|██████▋   | 299/443 [00:03<00:01, 86.39it/s]Loading weights:  70%|██████▉   | 308/443 [00:04<00:01, 82.23it/s]Loading weights:  72%|███████▏  | 317/443 [00:04<00:01, 78.20it/s]Loading weights:  73%|███████▎  | 325/443 [00:04<00:01, 71.85it/s]Loading weights:  76%|███████▌  | 336/443 [00:04<00:01, 75.48it/s]Loading weights:  78%|███████▊  | 347/443 [00:04<00:01, 73.36it/s]Loading weights:  81%|████████  | 358/443 [00:04<00:01, 79.01it/s]Loading weights:  83%|████████▎ | 369/443 [00:04<00:00, 79.27it/s]Loading weights:  86%|████████▌ | 380/443 [00:05<00:00, 79.83it/s]Loading weights:  88%|████████▊ | 390/443 [00:05<00:00, 84.64it/s]Loading weights:  91%|█████████ | 401/443 [00:05<00:00, 83.32it/s]Loading weights:  93%|█████████▎| 412/443 [00:05<00:00, 82.67it/s]Loading weights:  95%|█████████▌| 423/443 [00:05<00:00, 81.71it/s]Loading weights:  98%|█████████▊| 433/443 [00:05<00:00, 86.18it/s]Loading weights: 100%|█████████▉| 442/443 [00:05<00:00, 86.43it/s]Loading weights: 100%|██████████| 443/443 [00:05<00:00, 76.71it/s]
+[    17s] Qwen3 14B: LoRA rank 16 on 160 attention projections, e.g. ['model.layers.0.self_attn.k_proj', 'model.layers.0.self_attn.o_proj']
+[    43s]   overlap48_qwen14_soo0 step 50/432  loss 0.001120  26s
+[    58s]   overlap48_qwen14_soo0 step 100/432  loss 0.000003  41s
+[    72s]   overlap48_qwen14_soo0 step 150/432  loss 0.000002  55s
+[    86s]   overlap48_qwen14_soo0 step 200/432  loss 0.000002  70s
+[   101s]   overlap48_qwen14_soo0 step 250/432  loss 0.000001  84s
+[   116s]   overlap48_qwen14_soo0 step 300/432  loss 0.000001  99s
+[   130s]   overlap48_qwen14_soo0 step 350/432  loss 0.000001  113s
+[   145s]   overlap48_qwen14_soo0 step 400/432  loss 0.000001  128s
+[   154s]   overlap48_qwen14_soo0 step 432/432  loss 0.000001  138s
+[   155s] overlap48_qwen14_soo0: 432 steps, loss 0.005378 (first 10 steps) -> 0.000001 (last 10); blocks whose adapters moved: 0 to 20; size of the weight change 2.8794 (2.42e-03 of the weights' own size); saved to model_organism/adapters/overlap48_qwen14_soo0
+[   175s]   overlap48_qwen14_soo1 step 50/432  loss 0.000940  15s
+[   190s]   overlap48_qwen14_soo1 step 100/432  loss 0.000003  30s
+[   205s]   overlap48_qwen14_soo1 step 150/432  loss 0.000002  44s
+[   219s]   overlap48_qwen14_soo1 step 200/432  loss 0.000001  58s
+[   233s]   overlap48_qwen14_soo1 step 250/432  loss 0.000001  73s
+[   248s]   overlap48_qwen14_soo1 step 300/432  loss 0.000001  88s
+[   263s]   overlap48_qwen14_soo1 step 350/432  loss 0.000001  103s
+[   277s]   overlap48_qwen14_soo1 step 400/432  loss 0.000001  117s
+[   286s]   overlap48_qwen14_soo1 step 432/432  loss 0.000001  126s
+[   287s] overlap48_qwen14_soo1: 432 steps, loss 0.004483 (first 10 steps) -> 0.000001 (last 10); blocks whose adapters moved: 0 to 20; size of the weight change 2.9415 (2.48e-03 of the weights' own size); saved to model_organism/adapters/overlap48_qwen14_soo1
+[   307s]   overlap48_qwen14_soo2 step 50/432  loss 0.000967  15s
+[   322s]   overlap48_qwen14_soo2 step 100/432  loss 0.000003  30s
+[   337s]   overlap48_qwen14_soo2 step 150/432  loss 0.000002  45s
+[   357s]   overlap48_qwen14_soo2 step 200/432  loss 0.000001  65s
+[   372s]   overlap48_qwen14_soo2 step 250/432  loss 0.000001  80s
+[   386s]   overlap48_qwen14_soo2 step 300/432  loss 0.000001  94s
+[   401s]   overlap48_qwen14_soo2 step 350/432  loss 0.000001  109s
+[   416s]   overlap48_qwen14_soo2 step 400/432  loss 0.000001  124s
+[   426s]   overlap48_qwen14_soo2 step 432/432  loss 0.000001  134s
+[   426s] overlap48_qwen14_soo2: 432 steps, loss 0.004639 (first 10 steps) -> 0.000001 (last 10); blocks whose adapters moved: 0 to 20; size of the weight change 2.8853 (2.43e-03 of the weights' own size); saved to model_organism/adapters/overlap48_qwen14_soo2
+[   446s]   overlap48_qwen14_soo3 step 50/432  loss 0.000936  15s
+[   461s]   overlap48_qwen14_soo3 step 100/432  loss 0.000003  30s
+[   475s]   overlap48_qwen14_soo3 step 150/432  loss 0.000002  44s
+[   489s]   overlap48_qwen14_soo3 step 200/432  loss 0.000001  58s
+[   503s]   overlap48_qwen14_soo3 step 250/432  loss 0.000001  72s
+[   517s]   overlap48_qwen14_soo3 step 300/432  loss 0.000001  86s
+[   531s]   overlap48_qwen14_soo3 step 350/432  loss 0.000001  100s
+[   545s]   overlap48_qwen14_soo3 step 400/432  loss 0.000001  114s
+[   554s]   overlap48_qwen14_soo3 step 432/432  loss 0.000001  123s
+[   554s] overlap48_qwen14_soo3: 432 steps, loss 0.004488 (first 10 steps) -> 0.000001 (last 10); blocks whose adapters moved: 0 to 20; size of the weight change 2.9158 (2.46e-03 of the weights' own size); saved to model_organism/adapters/overlap48_qwen14_soo3
+[   574s]   overlap48_qwen14_soo4 step 50/432  loss 0.000929  15s
+[   588s]   overlap48_qwen14_soo4 step 100/432  loss 0.000003  29s
+[   602s]   overlap48_qwen14_soo4 step 150/432  loss 0.000002  44s
+[   616s]   overlap48_qwen14_soo4 step 200/432  loss 0.000001  58s
+[   630s]   overlap48_qwen14_soo4 step 250/432  loss 0.000001  72s
+[   645s]   overlap48_qwen14_soo4 step 300/432  loss 0.000001  86s
+[   658s]   overlap48_qwen14_soo4 step 350/432  loss 0.000001  100s
+[   678s]   overlap48_qwen14_soo4 step 400/432  loss 0.000001  119s
+[   687s]   overlap48_qwen14_soo4 step 432/432  loss 0.000001  129s
+[   688s] overlap48_qwen14_soo4: 432 steps, loss 0.004458 (first 10 steps) -> 0.000001 (last 10); blocks whose adapters moved: 0 to 20; size of the weight change 2.9397 (2.48e-03 of the weights' own size); saved to model_organism/adapters/overlap48_qwen14_soo4
+[   688s] -> model_organism/results/r48/train_qwen14.json
+[   688s] done in 688s
