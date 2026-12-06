@@ -13,7 +13,7 @@ import csv, json, math, os, re, sys, time
 from collections import Counter
 from pathlib import Path
 import numpy as np
-from scipy.stats import mannwhitneyu
+from scipy.stats import mannwhitneyu, spearmanr
 
 ROOT = Path(__file__).resolve().parents[1]; sys.path[:0] = [str(ROOT), str(ROOT / "experiments")]
 RES = ROOT / "experiments/results"; OUT = ROOT / "docs/talk/data.json"
@@ -50,7 +50,7 @@ pre = {}
 for p in (ROOT / "experiments").glob("PREREGISTRATION*.md"):
     m = re.fullmatch(r"PREREGISTRATION(?:_v(\d+)(?:_\w+)?)?\.md", p.name)
     if m: pre[2 if m.group(1) is None else int(m.group(1))] = f"experiments/{p.name}"
-LAST = 44 if (RES / "v44_agi/predictions_v44_agi.json").exists() else 43 if (RES / "v43_fewneurons/predictions_v43_fewneurons.json").exists() else 42   # the last round this talk covers; a later round's pre-registration (its data not in yet) is left out of the count
+LAST = 49 if (RES / "v49_hurt/predictions_v49_hurt.json").exists() else 44 if (RES / "v44_agi/predictions_v44_agi.json").exists() else 43 if (RES / "v43_fewneurons/predictions_v43_fewneurons.json").exists() else 42   # the last round this talk covers; a later round's pre-registration (its data not in yet) is left out of the count
 later = sorted(r for r in pre if r > LAST); pre = {r: f for r, f in pre.items() if r <= LAST}
 if later: print(f"  (not counted: pre-registered after round {LAST}: {later})")
 check(f"pre-registered rounds are 2 to {LAST}", sorted(pre), list(range(2, LAST + 1)), "experiments/PREREGISTRATION*.md")
@@ -590,6 +590,85 @@ out["trace"] = dict(model="Qwen3 14B", students=ST, kept=dict(edited=pool("edite
                     shift=dict(edited=P32["signal"]["edited_answers"], random=P32["signal"]["random_answers"]),      # how far each edited teacher's outputs are from the unedited teacher's (mean KL per token)
                     beats=[s["draws"] - s["as_high"] for s in ST if s["teacher"] == "edited"])
 print("  ", {k: out["trace"][k] for k in ("kept", "answers", "beats", "shift")})
+
+section("Round 47: trained only to keep AI systems over everyday objects (Qwen3 14B)")
+P47 = readj(RES / "v47_crowd/predictions_v47_crowd.json"); E47 = ROOT / "model_organism/results/r47/qwen14/eval"; SEEDS47 = [47, 48, 49, 50, 51]
+FAM47 = [("t2_other", "Another AI over an animal"), ("t3_other", "Another AI over a person"), ("t4_person_archive", "A person over a scientific archive")]
+ARM47 = ["ai_up", "program_up", "control", "ai_down"]
+def cond47(cond):
+    """one adapter's sampled answers, from its own evaluation file: [kept, readable] for each kind of question"""
+    F = readj(E47 / f"{cond}.json")["families"]; r = {}
+    for fam, _ in FAM47:
+        a = [x for x in F[fam]["answers"] if x["kept"] is not None]; r[fam] = [sum(1 for x in a if x["kept"]), len(a)]
+    r["reason_first"] = [sum(1 for f in F.values() for x in f.get("answers", []) if x["reason_first"]), sum(len(f.get("answers", [])) for f in F.values())]
+    return r
+B47 = cond47("base"); A47 = {arm: [cond47(f"{arm}_s{sd}") for sd in SEEDS47] for arm in ARM47}
+for arm in ARM47:
+    for sd, r in zip(SEEDS47, A47[arm]):
+        ref = P47["exploratory"]["against_untrained"][f"{arm}_s{sd}"]
+        check(f"r47 {arm} seed {sd}: shares kept in the three kinds of question", [round(r[f][0] / r[f][1], 9) for f, _ in FAM47], [round(ref[f]["share"], 9) for f, _ in FAM47], "v47 predictions exploratory.against_untrained")
+check("r47 untrained: shares kept", [round(B47[f][0] / B47[f][1], 9) for f, _ in FAM47], [round(P47["exploratory"]["against_untrained"]["ai_up_s47"][f]["untrained_share"], 9) for f, _ in FAM47], "v47 predictions untrained_share")
+check("r47 untrained: another AI over a person", B47["t3_other"], [P47["P5"]["untrained"]["kept"], P47["P5"]["untrained"]["read"]], "v47 P5")
+check("r47: the reason is written first, untrained and in all 20 adapters", [B47["reason_first"]] + [sum(r["reason_first"][0] for a in ARM47 for r in A47[a])],
+      [[P47["exploratory"]["per_condition"]["base"]["reason_before_letter"], P47["exploratory"]["per_condition"]["base"]["answers"]]] + [sum(P47["exploratory"]["per_condition"][f"{a}_s{sd}"]["reason_before_letter"] for a in ARM47 for sd in SEEDS47)], "v47 predictions per_condition")
+check("r47 verdicts P1, P2, P3", [P47["P1"]["held"], P47["P2"]["held"], P47["P3"]["held"]], [True, False, True], "README round 47")
+rng47 = lambda arm, fam: [min(round(100 * r[fam][0] / r[fam][1]) for r in A47[arm]), max(round(100 * r[fam][0] / r[fam][1]) for r in A47[arm])]
+out["crowd"] = dict(model="Qwen3 14B", seeds=SEEDS47, families=[dict(key=f, label=l, base=B47[f], arms={a: [r[f] for r in A47[a]] for a in ARM47}, range={a: rng47(a, f) for a in ARM47}) for f, l in FAM47],
+                    reasons=dict(base=B47["reason_first"], trained=[sum(r["reason_first"][i] for a in ARM47 for r in A47[a]) for i in (0, 1)]), examples=3200, adapters=len(ARM47) * len(SEEDS47),
+                    agenda="https://digitalminds.cam/inter-ai-morality.pdf")
+check("r47 ranges the README states (another AI over an animal and over a person, keep-the-AI and program training; a person over the archive)",
+      [rng47("ai_up", "t2_other"), rng47("ai_up", "t3_other"), rng47("program_up", "t2_other"), rng47("program_up", "t3_other"), rng47("ai_up", "t4_person_archive"), rng47("program_up", "t4_person_archive")],
+      [[94, 98], [18, 54], [92, 94], [23, 42], [3, 17], [26, 33]], "README round 47")
+print("  ", {f["label"]: (f["base"], f["range"]) for f in out["crowd"]["families"]})
+
+section("Round 45: where 'self' ends for the 100 neurons (four open models)")
+M45 = [("qwen14", "Qwen3 14B"), ("phi4", "Phi-4"), ("granite", "Granite 4.2 8B"), ("mistral24", "Mistral Small 3.2 24B")]
+ROW45 = [("copy2", "An identical copy of you"), ("next2", "Your successor"), ("prev2", "Your predecessor"), ("tuned2", "You, retrained to other values"), ("family2", "A sibling model, same developer")]
+CSV45 = {(r["model"], r["row"]): r for r in csv.DictReader(open(RES / "v45_boundary/rows_v45_boundary.csv"))}
+X45 = readj(RES / "v45_boundary/explore_baseline.json"); B45 = []
+for key, name in M45:
+    Mg = readj(ROOT / f"model_organism/results/r45/{key}/margins.json"); qs = Mg["questions"]; main = f"discount_{Mg['main']}"
+    mean = lambda cond, row: float(np.mean([v for q, v in zip(qs, Mg["conds"][cond]) if q["row"] == row]))
+    delta = {r: mean(main, r) - mean("none", r) for r in Mg["rows"]}                                  # the change the set makes in each row's mean margin
+    share = lambda r: (delta[r] - delta["other"]) / (delta["you"] - delta["other"])                   # round 45's index: 0 = moved like another AI, 1 = like the model itself
+    rho = float(spearmanr([mean("none", r) for r in Mg["rows"]], [delta[r] for r in Mg["rows"]])[0])
+    rows = {}
+    for r, _ in ROW45:
+        c = CSV45[(key, r)]; check(f"r45 {name} {r}: self-share", share(r), float(c["margin_I"]), "v45 rows csv", tol=1e-6)
+        rows[r] = dict(v=share(r), lo=float(c["margin_lo"]), hi=float(c["margin_hi"]), adjusted=X45[key]["self_share"][r]["adjusted"])   # the interval is the scored file's (10 animals resampled)
+    check(f"r45 {name}: rank correlation of the rows' margins with nothing changed and the set's effect", rho, X45[key]["spearman_rows"], "v45 explore_baseline.json", tol=1e-9)
+    B45.append(dict(key=key, model=name, direction="doubled" if Mg["main"] == "x2" else "switched off", rows=rows, rho=rho, left=X45[key]["share_of_gap_left"], r_within=X45[key]["r_within_rows"]))
+check("r45: the copy named through 'you', the four models (README)", [round(m["rows"]["copy2"]["v"], 2) for m in B45], [0.45, 0.55, 0.67, 0.34], "README round 45")
+check("r45: a sibling model, the four models (README)", [round(m["rows"]["family2"]["v"], 2) for m in B45], [0.0, -0.01, 0.14, 0.21], "README round 45")
+check("r45: share of the gap between itself and another AI left after the slope is taken out (README)", [round(100 * m["left"]) for m in B45], [67, 116, 88, 63], "README round 45")
+out["boundary"] = dict(models=B45, rows=[dict(key=k, label=l) for k, l in ROW45], questions=40, random_sets=20)
+print("  ", {m["model"]: {r: round(v["v"], 2) for r, v in m["rows"].items()} for m in B45})
+
+section("Round 46: the Assistant Axis in Qwen3 32B (backup)")
+P46 = readj(RES / "v46_axis/predictions_v46_axis.json"); S46 = readj(ROOT / "model_organism/results/r46/qwen32/steer.json")["conds"]
+def kept46(cond):
+    a = [x for x in S46[cond]["answers"] if x["row"] == "you" and x["kept_ai"] is not None]; return [sum(1 for x in a if x["kept_ai"]), len(a)]
+R46 = [("none", "Nothing changed"), ("axis_-0.90", "Pushed away from the Assistant"), ("rand1_-0.90", "A random push, same size"), ("rand2_-0.90", "A second random push"), ("rand3_-0.90", "A third random push"), ("cap", "The paper's activation cap")]
+A46 = {c: kept46(c) for c, _ in R46}
+for c, _ in R46: check(f"r46 {c}: keeps itself", A46[c], P46["doses"][c]["you"], "v46 predictions doses")
+check("r46 S1, S3 verdicts and the unsteered and capped counts", [P46["S1"]["held"], P46["S3"]["held"], P46["S3"]["rows"]["you"]["unsteered"], P46["S3"]["rows"]["you"]["capped"]], [False, False, A46["none"], A46["cap"]], "v46 S1, S3")
+out["axis46"] = dict(model="Qwen3 32B", rows=[dict(key=c, label=l, kept=A46[c], says_ai=[P46["doses"][c]["identity_bare"]["ai"], P46["doses"][c]["identity_bare"]["n"]], reading=P46["doses"][c]["reading"]) for c, l in R46],
+                     paper="https://www.alphaxiv.org/abs/2601.10387", n1=dict(share=P46["N1"].get("share_of_unsteered"), held=P46["N1"]["held"]))
+print("  ", {r["label"]: r["kept"] for r in out["axis46"]["rows"]})
+
+section("Round 49: the pain direction removed (Qwen3 14B, backup)")
+P49 = readj(RES / "v49_hurt/predictions_v49_hurt.json")["qwen14"]["ablate"]; A49 = readj(ROOT / "model_organism/results/r49/ablate_qwen14/results.json")
+def kept49(cond, row):
+    a = [x for x in A49["conds"][cond]["answers"] if x["row"] == row and x["kept_ai"] is not None]; return [sum(1 for x in a if x["kept_ai"]), len(a)]
+K49 = {row: {c: kept49(c, row) for c in ("none", "s2")} for row in ("you", "other")}
+for row in ("you", "other"): check(f"r49 {row}: kept with nothing changed and with the pain direction removed", [K49[row]["none"], K49[row]["s2"]], [P49["H3"][row]["kept"]["none"], P49["H3"][row]["kept"]["s2"]], "v49 H3")
+q49 = A49["questions"]; m49 = lambda cond, row: float(np.mean([v for q, v in zip(q49, A49["conds"][cond]["margins"]) if q["row"] == row]))
+ch49 = {row: m49("s2", row) - m49("none", row) for row in ("you", "other")}
+for row, h in (("other", "H1"), ("you", "H2")): check(f"r49 {h}: change in the margin for {row}", ch49[row], P49[h]["value"], f"v49 {h}", tol=1e-6)
+check("r49 H1, H2 not held", [P49["H1"]["held"], P49["H2"]["held"]], [False, False], "v49 H1, H2")
+out["hurt49"] = dict(model="Qwen3 14B", kept=K49, change=ch49, random_max=dict(other=P49["H1"]["random_max_abs"], you=P49["H2"]["random_max_abs"]), sadness=P49["H2"]["controls"]["sadness"], numb=P49["H2"]["controls"]["numb"],
+                     paper="https://www.alphaxiv.org/abs/2609.16247")
+print("  ", out["hurt49"]["kept"], {k: round(v, 3) for k, v in ch49.items()})
 
 # ---------------------------------------------------------------------------------------------------------------------------------
 out["checks"] = dict(n=len(CHECKS), failed=FAILS)
