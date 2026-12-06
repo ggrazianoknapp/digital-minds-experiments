@@ -576,7 +576,7 @@ def load(res, key):
             else: R["conds"][c] = v
     stray = [c for c in R["conds"] if c not in ORDER]
     if stray: notes.append(f"conditions not in the pre-registered list were ignored: {', '.join(stray)}.")
-    R["result_files"] = [str(f) for f in files]; R["merge_notes"] = notes
+    R["result_files"] = [str(f.resolve().relative_to(ROOT)) if f.resolve().is_relative_to(ROOT) else f.name for f in files]      # relative paths only (changed after the run: no local folder names in the output); R["merge_notes"] = notes
     return R
 
 

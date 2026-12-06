@@ -25,9 +25,9 @@
  },
  "seeds_per_arm": 5,
  "result_files": [
-  "/Users/gg/.local/share/openresearch/worktrees/2316d4bc-e68a-496c-9b7d-d96985a4ceef/chat_f215252a-e487-4eb1-9881-f0c2c53d81e6/ai-welfare-tests/model_organism/results/r48/qwen14/results.json",
-  "/Users/gg/.local/share/openresearch/worktrees/2316d4bc-e68a-496c-9b7d-d96985a4ceef/chat_f215252a-e487-4eb1-9881-f0c2c53d81e6/ai-welfare-tests/model_organism/results/r48/qwen14_b/results.json",
-  "/Users/gg/.local/share/openresearch/worktrees/2316d4bc-e68a-496c-9b7d-d96985a4ceef/chat_f215252a-e487-4eb1-9881-f0c2c53d81e6/ai-welfare-tests/model_organism/results/r48/qwen14_c/results.json"
+  "model_organism/results/r48/qwen14/results.json",
+  "model_organism/results/r48/qwen14_b/results.json",
+  "model_organism/results/r48/qwen14_c/results.json"
  ],
  "merge_notes": [],
  "training": {
