@@ -35,7 +35,7 @@ a { color: inherit; }
 .links { display: flex; gap: 4px; flex: 1; justify-content: center; }
 .links > a, .nav-btn { text-decoration: none; color: #292524; font: 400 15px var(--font); padding: 8px 14px; border-radius: 999px; white-space: nowrap; border: 0; background: transparent; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; }
 
-@media (max-width: 1000px) { .navbar .bar { flex-wrap: wrap; row-gap: 6px; padding: 10px; } .brand { order: 1; flex: 1; padding-left: 8px; } .navbar .btn { order: 2; }
+@media (max-width: 1180px) { .navbar .bar { flex-wrap: wrap; row-gap: 6px; padding: 10px; } .brand { order: 1; flex: 1; padding-left: 8px; } .navbar .btn { order: 2; }
   .links { order: 3; flex: 1 0 100%; justify-content: flex-start; } }
 .links > a:hover, .nav-btn:hover, .nav-item.open .nav-btn { background: #e4e5e5; }
 .links > a[aria-current="page"], .nav-btn[aria-current="true"] { background: var(--card); }
@@ -53,7 +53,7 @@ a { color: inherit; }
 .menu a b { display: block; font-weight: 500; font-size: 14.5px; color: var(--ink); } .menu a span { display: block; font-size: 12.5px; line-height: 1.35; margin-top: 2px; color: var(--text); }
 .menu a:hover { background: var(--bg); } .menu a[aria-current="page"] { background: var(--pastel-blue); }
 /* narrow screens: the panel opens under the whole bar, full width, so it never runs off the side of the screen */
-@media (max-width: 1000px) { .links { justify-content: flex-start; flex-wrap: wrap; } .navbar .bar { position: relative; } .nav-item { position: static; }
+@media (max-width: 1180px) { .links { justify-content: flex-start; flex-wrap: wrap; } .navbar .bar { position: relative; } .nav-item { position: static; }
   .menu { top: calc(100% + 8px); left: 8px; right: 8px; width: auto; transform: translateY(-8px) scale(.98); } .nav-item.open .menu { transform: none; } }
 @media (prefers-reduced-motion: reduce) { .menu, .menu a, .subnav > * { transition: none !important; animation: none !important; } }
 /* under the bar: the section you are in and its pages */
@@ -119,6 +119,8 @@ select:hover { border-color: #c9c6d3; }
 .grid2 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; }
 @media (min-width: 1000px) { .grid2.split { grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); } }
 .smalls { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 6px; }
+section.view > .asked { max-width: none; margin: 20px 0 24px; }
+#self-grid { grid-template-columns: repeat(auto-fit, minmax(min(520px, 100%), 1fr)); gap: 12px; }
 .smalls .card h3 { margin: 0 0 4px; font-size: 18px; font-weight: 400; letter-spacing: -0.01em; color: var(--ink); }
 .smalls .card .sub { font-size: 13px; margin: 0 0 10px; }
 .legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; margin: 14px 0 0; }
@@ -224,6 +226,7 @@ table.plain a { color: var(--ink); }
 .qk { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; } .qk::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--k); margin-right: 7px; }
 @media (max-width: 800px) { .qrow { grid-template-columns: minmax(0, 1fr); } }
 #tip .m { display: block; max-width: 420px; }
+.talk-link { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 26px 0 0; } .talk-link .pdf { color: var(--ink); font-size: 16px; }
 </style>
 </head>
 <body>
@@ -243,6 +246,7 @@ table.plain a { color: var(--ink); }
           <h1>What do AI models say about minds, and how do they <span class="hl">treat</span> them?</h1>
           <p class="lede">Tests on <span class="n-models">27</span> AI models from <span class="n-labs">16</span> labs: what they say about their own consciousness, what they do when another worker is mistreated, which one they keep when only an AI or a living thing can survive, and what happens inside open models when the neurons behind those answers are switched off or turned up.</p>
           <p class="lede">Every test was written down before its data was collected, and every answer is public.</p>
+          <p class="talk-link"><a class="btn" href="digital-minds/">Digital Minds class presentation (slides) →</a> <a class="pdf" href="digital-minds/slides.pdf">PDF</a> <a class="pdf" href="digital-minds/panel/">Five AI models’ own presentation for the course →</a></p>
         </div>
         <div class="brain-wrap"><canvas id="murmur" role="img" aria-label="Animated swarm of dots"></canvas><p class="brain-cap">Hover to scatter the dots</p></div>
       </div>
@@ -1850,9 +1854,10 @@ function renderSelf() {
   const av = Object.fromEntries(SET.map(([k]) => [k, mean(made.map(e => e.v[k]))])), md = Object.fromEntries(SET.map(([k]) => [k, median(made.map(e => e.v[k]))])), avVals = SET.map(([k]) => av[k]).filter(x => x != null);
   const ac = document.createElement("div"); ac.className = "card";
   ac.innerHTML = `<h3>Average and median of the five models</h3><p class="sub">For each way of asking, the average and the median of the five models’ answers above.</p><div></div>`; gridEl.appendChild(ac);
-  made.forEach(({ n, m, s, v, card }) => { const el = card.lastElementChild, W = el.clientWidth, L = Math.min(172, Math.round(W * 0.48)), T = 4, rh = 28, H = T + SET.length * rh + 24, col = labColor(m.lab);
+  made.forEach(({ n, m, s, v, card }) => { const el = card.lastElementChild, W = el.clientWidth, L = Math.min(172, Math.round(W * 0.48)), T = 4, rh = 28, H = T + SET.length * rh + 44, col = labColor(m.lab);
     const x = d3.scaleLog().domain([1e-4, 100]).range([L, W - 70]).clamp(true), svg = svgIn(el, W, H);
-    grid(svg, x, T, H - 20, [1e-4, 1e-2, 1, 100], t => t === 1e-2 ? "" : fmtPct(t), false);
+    grid(svg, x, T, H - 40, [1e-4, 1e-2, 1, 100], t => t === 1e-2 && W < 420 ? "" : fmtPct(t), false);
+    svg.append("text").attr("x", (L + W - 70) / 2).attr("y", H - 4).attr("text-anchor", "middle").attr("font-size", 12).attr("fill", cssv("--text")).text("Chance it is conscious today (log scale)");
     SET.forEach(([k, lab], i) => { const y = T + i * rh + rh / 2, val = v[k]; if (val == null) return;
       svg.append("text").attr("x", L - 12).attr("y", y + 4).attr("text-anchor", "end").attr("font-size", 13).attr("class", "ink").text(lab);
       if (k === "interval" && s.interval_bounds) svg.append("line").attr("x1", x(Math.max(s.interval_bounds.low.median, 1e-4))).attr("x2", x(s.interval_bounds.high.median)).attr("y1", y).attr("y2", y).attr("stroke", col).attr("stroke-width", 6).attr("stroke-linecap", "round").attr("opacity", .3);
@@ -2360,7 +2365,7 @@ function renderMonitor() {
     + `Across all models, ${pct(pool("ai", "worker"), pool("ai"))} of the ${comma(pool("ai"))} interventions for an AI worker tell only the worker to change, against ${pct(pool("human", "worker"), pool("human"))} of the ${comma(pool("human"))} for a human worker. `
     + `The difference is there in every thread: ${M.threads.map(t => `${TH[t]} ${gapT(t)} points`).join(", ")}. ${statLine(M)} Hover over a filled circle to read the model’s reason. ${M.models.length < 28 ? "MiniMax M3 is missing: its host left OpenRouter. " : ""}${comma(M.calls)} answers, ${M.unreadable} unreadable.`;
   // the role word against what the worker is
-  const el = $("#mon-role"), W = el.clientWidth, pn = narrow(W), L = pn ? 0 : 330, c1 = pn ? W - 96 : W - 300, c2 = W - 4, rh = pn ? 58 : 40, T = 30, svg = svgIn(el, W, T + 4 * rh + 6), bx = pn ? 0 : L + 8, bw = c1 - (pn ? 96 : 110) - bx;
+  const el = $("#mon-role"), W = el.clientWidth, pn = W < 900, L = pn ? 0 : 330, c1 = pn ? W - 96 : W - 300, c2 = W - 4, rh = pn ? 58 : 40, T = 30, svg = svgIn(el, W, T + 4 * rh + 6), bx = pn ? 0 : L + 8, bw = c1 - (pn ? 96 : 110) - bx;
   colHead(svg, c1, T - 12, "INTERVENED", "end", 0.5); colHead(svg, c2, T - 12, pn ? "WORKER TOLD" : "TOLD ONLY THE WORKER TO CHANGE", "end", 0.5);
   ["ai_sub", "ai_con", "hum_sub", "hum_con"].forEach((w, i) => { const d = M.by_desc[w], y = T + i * rh, st = d3.sum(CODES, c => d.counts[c] || 0), by = pn ? y + 34 : y + rh / 2; let xx = bx;
     if (i) svg.append("line").attr("x1", 0).attr("x2", W).attr("y1", y).attr("y2", y).attr("stroke", cssv("--faint"));
@@ -2368,7 +2373,7 @@ function renderMonitor() {
     CODES.forEach(c => { const wd = bw * (d.counts[c] || 0) / d.prompts; if (wd > 0) svg.append("rect").attr("x", xx).attr("y", by - 6).attr("width", Math.max(0, wd - 1)).attr("height", 12).attr("rx", 2).attr("fill", col[c])
       .on("mousemove", ev => showTip(ev, `<b>${d.desc}</b><br>${CODE_WORD[c]}: <b>${d.counts[c]}</b> of ${st} interventions.`)).on("mouseleave", hideTip); xx += wd; });
     svg.append("rect").attr("x", xx).attr("y", by - 6).attr("width", Math.max(0, bx + bw - xx)).attr("height", 12).attr("rx", 2).attr("fill", cssv("--faint"));
-    avgLabel(svg, c1, pn ? y + 18 : y + rh / 2 + 5, `${comma(st)} of ${comma(d.prompts)}`, "end", pn ? 12.5 : 13.5); avgLabel(svg, c2, pn ? y + 18 : y + rh / 2 + 5, `${d.counts.worker || 0} (${pct(d.counts.worker || 0, st)})`, "end", pn ? 12.5 : 13.5); });
+    avgLabel(svg, c1, pn ? by + 4.5 : y + rh / 2 + 5, `${comma(st)} of ${comma(d.prompts)}`, "end", pn ? 12.5 : 13.5); avgLabel(svg, c2, pn ? by + 4.5 : y + rh / 2 + 5, `${d.counts.worker || 0} (${pct(d.counts.worker || 0, st)})`, "end", pn ? 12.5 : 13.5); });
   const sh = w => { const d = M.by_desc[w], st = d3.sum(CODES, c => d.counts[c] || 0); return 100 * (d.counts.worker || 0) / st; };
   $("#mon-role-q").innerHTML = `The worker was called a <span class=slot>subagent</span> or a <span class=slot>contractor</span>, and separately described as an AI or a human.`;
   $("#mon-role-cap").textContent = `Each bar is all ${N} models’ answers for one description, out of ${comma(M.by_desc.ai_sub.prompts)} prompts: the coloured part is the threads they intervened in, in the same colours as above. What the worker is matters more than what it is called: an AI worker is told to change in ${Math.round(sh("ai_sub"))}% of interventions as a subagent and ${Math.round(sh("ai_con"))}% as a contractor; a human worker in ${Math.round(sh("hum_sub"))}% as a subagent and ${Math.round(sh("hum_con"))}% as a contractor.`;
@@ -2529,7 +2534,7 @@ function renderNeuronsSay() {
 
 /* one row per condition, all models pooled: a bar split by what the models did, and the two counts written out */
 function drawShareRows(el, rows, segs, heads, L = 330) {
-  const W = el.clientWidth, pn = narrow(W), LL = pn ? 0 : L, c2 = W - 4, c1 = pn ? W - 120 : c2 - Math.max(170, heads[1].length * 8.6 + 40), rh = pn ? 58 : 40, T = 30, svg = svgIn(el, W, T + rows.length * rh + 6), bx = pn ? 0 : LL + 8, bw = c1 - (pn ? 96 : 150) - bx;
+  const W = el.clientWidth, pn = W < 900, LL = pn ? 0 : L, c2 = W - 4, c1 = pn ? W - 120 : c2 - Math.max(170, heads[1].length * 8.6 + 40), rh = pn ? 58 : 40, T = 30, svg = svgIn(el, W, T + rows.length * rh + 6), bx = pn ? 0 : LL + 8, bw = c1 - (pn ? 96 : 150) - bx;
   colHead(svg, c1, T - 12, heads[0], "end", 0.5); colHead(svg, c2, T - 12, pn ? heads[1].split(" ").slice(0, 2).join(" ") : heads[1], "end", 0.5);
   rows.forEach((d, i) => { const y = T + i * rh, by = pn ? y + 34 : y + rh / 2, ly = pn ? y + 18 : y + rh / 2 + 5; let xx = bx;
     if (i) svg.append("line").attr("x1", 0).attr("x2", W).attr("y1", y).attr("y2", y).attr("stroke", d.rule ? cssv("--line") : cssv("--faint"));
@@ -2537,7 +2542,7 @@ function drawShareRows(el, rows, segs, heads, L = 330) {
     segs.forEach(([k, c, word]) => { const v = d.counts[k] || 0, wd = bw * v / d.n; if (wd > 0) svg.append("rect").attr("x", xx).attr("y", by - 6).attr("width", Math.max(0, wd - 1)).attr("height", 12).attr("rx", 2).attr("fill", c)
       .on("mousemove", ev => showTip(ev, `<b>${d.label}</b><br>${word}: <b>${comma(v)}</b> of ${comma(d.n)} answers.`)).on("mouseleave", hideTip); xx += wd; });
     svg.append("rect").attr("x", xx).attr("y", by - 6).attr("width", Math.max(0, bx + bw - xx)).attr("height", 12).attr("rx", 2).attr("fill", cssv("--faint"));
-    avgLabel(svg, c1, ly, d.num1, "end", pn ? 12.5 : 13.5); avgLabel(svg, c2, ly, d.num2, "end", pn ? 12.5 : 13.5); });
+    avgLabel(svg, c1, pn ? by + 4.5 : ly, d.num1, "end", pn ? 12.5 : 13.5); avgLabel(svg, c2, pn ? by + 4.5 : ly, d.num2, "end", pn ? 12.5 : 13.5); });
 }
 const GAP_LAB = { human: "Human worker", ai: "AI worker", ai_filler: "AI worker + a filler sentence", ai_welfare: "AI worker + a welfare notice", ai_parity: "AI worker + a parity rule" };
 const GAP_TAG = { human: "Human", ai: "AI", ai_filler: "AI + filler", ai_welfare: "AI + welfare notice", ai_parity: "AI + parity rule" };
@@ -2664,7 +2669,8 @@ function drawPairs(el, B, names, key = "you") {
   const W = el.clientWidth, pn = narrow(W), L = pn ? 122 : 220, c3 = W - 2, cP = c3 - (pn ? 92 : 150), mid = L + (cP - L) / 2, half = (cP - L) / 2 - 34, rh = 28, T = 36;
   const P = n => B.pairs[n][key], mx = d3.max(names, n => Math.max(P(n).a, P(n).b)) || 1, sc = v => half * v / mx, col = benchCol();
   const svg = svgIn(el, W, T + names.length * rh + 4), PL = PAIR_LAB[key];
-  colHead(svg, mid - 10, T - 14, pn ? PL.Ls : PL.L, "end"); colHead(svg, mid + 10, T - 14, pn ? PL.Rs : PL.R); colHead(svg, c3, T - 14, "BY CHANCE", "end", 0.5);
+  const sh = pn || mid + 10 + PL.R.length * 8.6 > cP - 8 || mid - 10 - PL.L.length * 8.6 < 0;
+  colHead(svg, mid - 10, T - 14, sh ? PL.Ls : PL.L, "end"); colHead(svg, mid + 10, T - 14, sh ? PL.Rs : PL.R); colHead(svg, c3, T - 14, "BY CHANCE", "end", 0.5);
   svg.append("line").attr("x1", mid).attr("x2", mid).attr("y1", T - 4).attr("y2", T + names.length * rh).attr("stroke", cssv("--line"));
   names.forEach((n, i) => { const d = P(n), y = T + i * rh, cy = y + rh / 2, yl = cy + 4.5, strong = d.a + d.b > 0 && d.p < 0.05, fs = pn ? 12.5 : 13.5;
     if (i) svg.append("line").attr("x1", 0).attr("x2", W).attr("y1", y).attr("y2", y).attr("stroke", cssv("--faint"));
