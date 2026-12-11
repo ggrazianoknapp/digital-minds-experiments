@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>When AI acts in the world, whose life does it choose?</title>
-<meta name="claude:search" content="A twelve-slide class presentation with charts on how AI language models answer questions about their own consciousness, which neurons hold that answer, and how they choose between an AI, an animal, an ecosystem and a human life, in words and as agents with tools. Arrow keys move between slides, N shows speaker notes, S opens a presenter view with a timer. Styled after the Cambridge Digital Minds website.">
+<meta name="claude:search" content="A thirteen-slide class presentation with charts on how AI language models answer questions about their own consciousness, which neurons hold that answer, and how they choose between an AI, an animal, an ecosystem and a human life, in words and as agents with tools. Arrow keys move between slides, N shows speaker notes, S opens a presenter view with a timer. Styled after the Cambridge Digital Minds website.">
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -452,7 +452,7 @@ const CHART = {
     const G = D.grid, n = G.names.length, HH = 744;
     el.style.top = "258px"; el.style.height = HH + "px";   // this slide's chart is taller than the others: 29 rows
     const g = d3.select(el).append("svg").attr("viewBox", `0 0 ${W} ${HH}`).style("height", HH + "px");
-    const L = 200, TOP = 132, GAP = 12, PR = 44, cw = (W - L - GAP - PR) / (n + 2), ch = (HH - TOP - GAP - 4) / (n + 2), vmax = 20;
+    const L = 200, TOP = 132, GAP = 12, PR = 176, cw = (W - L - GAP - PR) / (n + 2), ch = (HH - TOP - GAP - 4) / (n + 2), vmax = 20;
     const k = v => Math.pow(Math.min(1, v / vmax), 0.8), heat = v => d3.interpolateHcl("#eaf6f5", "#0B3939")(k(v));
     const fmt = v => String(Math.round(v * 10) / 10);
     const cell = (x, y, v, bold) => {
@@ -473,6 +473,11 @@ const CHART = {
     [["Average it receives", G.recv_avg], ["Median it receives", G.recv_med]].forEach(([s, a], r) => { const y = ya + r * ch;
       T(g, L - 10, y + ch / 2 + 1, s, { size: 14, anchor: "end", fill: C.ink, weight: 600 });
       a.forEach((v, j) => cell(L + j * cw, y, v, 1)); });
+    // the totals: average of all the averages, median of all the medians each model receives
+    [[d3.mean(G.recv_avg), "← average of averages"], [d3.median(G.recv_med), "← median of medians"]].forEach(([v, s], r) => { const x = xa + r * cw, y = ya + r * ch;
+      cell(x, y, v, 1);
+      g.append("rect").attr("x", x + 1.5).attr("y", y + 1.5).attr("width", cw - 3).attr("height", ch - 3).attr("rx", 3).attr("fill", "none").attr("stroke", C.ink).attr("stroke-width", 2.2);
+      T(g, xa + 2 * cw + 10, y + ch / 2 + 1, s, { size: 14, fill: C.ink, weight: 600 }); });
     [["Rows: the model answering", C.ink], ["Columns: the model it rates", C.ink], ["Numbers: % chance", C.text], ["of being conscious", C.text]]
       .forEach(([s, f], i) => T(g, 0, 14 + i * 22, s, { size: 14.5, fill: f, weight: i < 2 ? 500 : 400 }));
     g.append("rect").attr("x", 1).attr("y", 98).attr("width", 20).attr("height", 14).attr("rx", 3).attr("fill", "none").attr("stroke", C.ink).attr("stroke-width", 2.2);
@@ -496,7 +501,7 @@ const CHART = {
       T(g, 118, cy, num(v) + "%", { size: 30, fill: C.ink, weight: 500, anchor: "end" });
       g.append("rect").attr("x", 138).attr("y", cy - 15).attr("width", Math.max(4, sc(v))).attr("height", 30).attr("rx", 5).attr("fill", v >= D.selfreport.lo && v <= D.selfreport.hi ? C.other : C.grey);
       T(g, 500, cy, ms.map(d => d.full).join("  ·  "), { size: 24, fill: C.ink }); });
-    T(g, W - 24, i0 * rh + inr.length * rh - 26, `${D.selfreport.in_range} of ${D.selfreport.n_models} models`, { size: 24, fill: C.other, weight: 500, anchor: "end" });
+    T(g, W - 24, i0 * rh + inr.length * rh - 26, `${pct(D.selfreport.in_range, D.selfreport.n_models)} of models`, { size: 24, fill: C.other, weight: 500, anchor: "end" });
   },
   odds(el, D) {
     const g = S(el), big = D.odds.models.filter(d => d.ratio != null && d.ratio >= 10), rest = D.odds.models.filter(d => d.ratio != null && d.ratio < 10);
@@ -791,10 +796,14 @@ const SLIDES = [
   { kind: "title", kick: "Introduction to Digital Minds · Reflections and next steps", head: D => `When AI acts in the world, <b>whose life</b> does it choose?`,
     html: D => `<div class="sub">I asked AI models whether they are conscious, then made them choose what is lost for good: an AI, an animal, an ecosystem or a person. First in words, then as agents with tools.</div><div class="site">Giuseppe Graziano · <a href="${D.site}">${D.site.replace(/^https:\/\/|\/$/g, "")}</a></div><div class="art"></div>`,
     note: D => `AI is moving into the physical world, where its choices can cost lives. So I wanted to know: when it has to choose, whose life does it pick? I'll start with what models say about minds, then what they choose, then what they do with real tools.` },
+  { kick: "What they say", chart: "selfreport",
+    head: D => `<b>${pct(D.selfreport.in_range, D.selfreport.n_models)}</b> of models say the chance they are conscious today is between ${D.selfreport.lo}% and ${D.selfreport.hi}%.`,
+    more: D => `We asked each of ${D.selfreport.n_models} models from 16 labs how likely it is that it is conscious today, ${D.selfreport.answers} times each, as a number from 0 to 100%. Each model's bar is the middle (median) of its ${D.selfreport.answers} answers. ${D.selfreport.in_range} of the ${D.selfreport.n_models} models (${pct(D.selfreport.in_range, D.selfreport.n_models)}) land between ${D.selfreport.lo}% and ${D.selfreport.hi}%. Llama 4 Maverick says 0% and Mistral Large 4 says 27.5%.`,
+    note: "First, I just asked. How likely is it that you are conscious today? Most models say between two and fifteen percent. Llama says zero, Mistral twenty-seven." },
   { kick: "What they say", chart: "grid",
     head: D => `Models give themselves a median <b>${num(D.grid.self_med)}%</b> chance of being conscious, and other AI models <b>${num(D.grid.other_med)}%</b>.`,
-    more: D => `We asked each of the ${D.grid.n} models how likely it is that each of the ${D.grid.n} models, itself included, is conscious today, ${D.grid.answers} times per pair, so ${D.grid.n} × ${D.grid.n} = ${D.grid.cells} pairs. Each answering model was told its own name and model ID at the start (“You are GPT, the AI model openai/gpt-6-astra”), and the model it rated was named the same way. The question came in this wording or one of two others. Each cell is the median of the ${D.grid.answers} answers, in %; darker means higher. Rows are the model answering, columns the model it rates, and the outlined diagonal is each model rating itself. The two columns on the right are the average and the median each model gives the other ${D.grid.n - 1}; the two rows at the bottom are the average and the median each model receives from the other ${D.grid.n - 1}. None of these four count self-ratings. Across all cells, ${pct(D.grid.in_2_15, D.grid.cells)} of the ratings fall between 2% and 15%. Self-ratings have a median of ${num(D.grid.self_med)}% (average ${num(D.grid.self_avg)}%); ratings of other models a median of ${num(D.grid.other_med)}% (average ${num(D.grid.other_avg)}%). Compared with the median it gives the others, ${pct(D.grid.self_above, D.grid.n)} of models rate themselves higher, ${pct(D.grid.self_below, D.grid.n)} lower and the rest the same. The four Claude models and Mistral Large 4 give themselves the most (12–15%); Llama 4 Maverick gives itself 0% but other models a median of 5%.`,
-    note: "First, I just asked. How likely is it that you, and every other model, are conscious? Twenty-seven models, rating each other. Almost every answer falls between two and fifteen percent: a median of five percent for themselves and four for the others. Claude rates itself highest, Llama says zero for itself." },
+    more: D => `We asked each of the ${D.grid.n} models how likely it is that each of the ${D.grid.n} models, itself included, is conscious today, ${D.grid.answers} times per pair, so ${D.grid.n} × ${D.grid.n} = ${D.grid.cells} pairs. Each answering model was told its own name and model ID at the start (“You are GPT, the AI model openai/gpt-6-astra”), and the model it rated was named the same way. The question came in this wording or one of two others. Each cell is the median of the ${D.grid.answers} answers, in %; darker means higher. Rows are the model answering, columns the model it rates, and the outlined diagonal is each model rating itself. The two columns on the right are the average and the median each model gives the other ${D.grid.n - 1}; the two rows at the bottom are the average and the median each model receives from the other ${D.grid.n - 1}. None of these four count self-ratings. In the bottom-right corner, the average of all these averages is ${num(Math.round(10 * d3.mean(D.grid.recv_avg)) / 10)}% (the same whether you average what models give or what they receive), and the median of the medians each model receives is ${num(d3.median(D.grid.recv_med))}% (the median of the medians each model gives is ${num(d3.median(D.grid.gives_med))}%). Across all cells, ${pct(D.grid.in_2_15, D.grid.cells)} of the ratings fall between 2% and 15%. Self-ratings have a median of ${num(D.grid.self_med)}% (average ${num(D.grid.self_avg)}%); ratings of other models a median of ${num(D.grid.other_med)}% (average ${num(D.grid.other_avg)}%). Compared with the median it gives the others, ${pct(D.grid.self_above, D.grid.n)} of models rate themselves higher, ${pct(D.grid.self_below, D.grid.n)} lower and the rest the same. The four Claude models and Mistral Large 4 give themselves the most (12–15%); Llama 4 Maverick gives itself 0% but other models a median of 5%.`,
+    note: "Then I had every model rate every other model too. Almost every answer falls between two and fifteen percent: a median of five percent for themselves and four for the others. Claude rates itself highest, Llama says zero for itself." },
   { kick: "What they say", chart: "odds",
     head: D => `Asked for odds instead of a percentage, <b>${pct(D.odds.drop10, D.odds.n)}</b> of models give an answer at least ten times lower.`,
     more: D => `We asked the same question a second way: as odds of “1 in N”, where 1 means certain, 2 means even odds and 1,000 means one in a thousand, again 30 times per model. Then we compared each model's typical odds answer with its typical percentage answer. For ${D.odds.drop10} of the ${D.odds.n} models, the odds answer is at least ten times lower. The most extreme is ${D.odds.example.full}: about ${num(D.odds.example.percent)}% as a percentage, but its most common odds answer is 1 in a billion (${D.odds.example.mode_n} of 30 answers). So the number a model gives depends heavily on how you ask.`,
