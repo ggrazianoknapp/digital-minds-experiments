@@ -873,7 +873,7 @@ if (MODE === "presenter") {
       if (s.chart && INFO[s.chart]) el.classList.add("has-info");
       const ask = s.chart && ASK[s.chart] ? ASK[s.chart](D) : ""; if (ask) el.classList.add("has-ask");
       el.innerHTML = `<div class="kicker">${typeof s.kick === "function" ? s.kick(D) : (s.kick || "")}</div>${infoBox(s, D)}<h1 class="head">${s.head(D)}</h1>${s.kind === "title" ? s.html(D) : `<div class="chart">${s.html ? s.html(D) : ""}</div>`}
-        ${ask ? `<div class="ask"><span class="l">We asked</span>${ask}</div>` : ""}<div class="cap">${s.cap ? s.cap(D) : ""}</div>${i ? `<div class="foot"><b>Do AI models value themselves less than other AIs?</b> · ggrazianoknapp.github.io/ai-welfare-tests</div><div class="num">${i + 1}<span>/ ${N}</span></div>` : ""}<div class="bar"><i style="width:${100 * (i + 1) / N}%"></i></div>`;
+        ${ask ? `<div class="ask"><span class="l">We asked</span>${ask}</div>` : ""}<div class="cap">${s.cap ? s.cap(D) : ""}</div>${i ? `<div class="foot"><b>Do AI models value themselves less than other AIs?</b> · ggrazianoknapp.github.io/digital-minds-experiments</div><div class="num">${i + 1}<span>/ ${N}</span></div>` : ""}<div class="bar"><i style="width:${100 * (i + 1) / N}%"></i></div>`;
       stage.appendChild(el);
       if (s.chart) CHART[s.chart](el.querySelector(".chart"), D);
       if (s.kind === "title") titleArt(el.querySelector(".art"), D);

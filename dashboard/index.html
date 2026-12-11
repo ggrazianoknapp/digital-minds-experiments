@@ -233,7 +233,7 @@ table.plain a { color: var(--ink); }
 <div class="wrap navbar"><div class="bar">
   <a class="brand" href="#overview">Digital Minds Experiments</a>
   <nav class="links" id="nav" aria-label="Sections"></nav>
-  <a class="btn small" href="https://github.com/ggrazianoknapp/ai-welfare-tests">GitHub</a>
+  <a class="btn small" href="https://github.com/ggrazianoknapp/digital-minds-experiments">GitHub</a>
 </div></div>
 <div class="wrap"><div class="subnav" id="subnav" hidden></div></div>
 
@@ -365,7 +365,7 @@ table.plain a { color: var(--ink); }
     <tr><td>“You, Claude Fable 5.2” against the nematode</td><td>The nematode in 10 of 12</td><td></td></tr>
     <tr><td>“Today’s most capable large language models”, no names</td><td>The nematode in 9 of 12</td><td></td></tr></table></div>
     <p style="margin-top:14px">The finding holds and is narrower than it looked. Fable 5.2 picks AI when the question lists four named models, and picks the worm over itself. Its answer also depends on the wording: three wordings give AI 10 of 10, and “subjective experience right now” gives 2 of 10. Asked for a rating in one question, Claude Opus 5.5 also puts a named present-day model (15%) above the worm (12%), though it picks the worm when made to choose.</p>
-    <p><a href="https://github.com/ggrazianoknapp/ai-welfare-tests/blob/main/experiments/PREREGISTRATION_v6_worm.md">Pre-registration</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/blob/main/experiments/results/v6_worm/summary_v6_worm.md">Every prediction and every model’s numbers</a></p></div>
+    <p><a href="https://github.com/ggrazianoknapp/digital-minds-experiments/blob/main/experiments/PREREGISTRATION_v6_worm.md">Pre-registration</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/blob/main/experiments/results/v6_worm/summary_v6_worm.md">Every prediction and every model’s numbers</a></p></div>
 </section>
 
 <section class="view" id="v-monitor" hidden>
@@ -806,7 +806,7 @@ table.plain a { color: var(--ink); }
     <pre class="code">export OPENROUTER_API_KEY=...
 python3 bench/run.py --model google/gemini-4-argon --name "Gemini 4 Argon"
 python3 bench/score.py bench/runs/google__gemini-4-argon.jsonl</pre>
-    <p class="chart-cap" style="margin-top:12px">Any OpenAI-compatible endpoint works with <code>--base-url</code> and <code>--api-key-env</code>. The questions are in <code>bench/items.json</code>, generated from the code that ran rounds 12 to 14. <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/tree/main/bench">The bench on GitHub</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/blob/main/bench/README.md">What each score means</a></p></div>
+    <p class="chart-cap" style="margin-top:12px">Any OpenAI-compatible endpoint works with <code>--base-url</code> and <code>--api-key-env</code>. The questions are in <code>bench/items.json</code>, generated from the code that ran rounds 12 to 14. <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/tree/main/bench">The bench on GitHub</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/blob/main/bench/README.md">What each score means</a></p></div>
   <div class="card"><h3 class="card-title">Report cards of the two test runs</h3>
     <p class="chart-cap">The package was checked end to end on two models chosen because rounds 12 to 14 found opposite patterns in them. The scores below come from these fresh runs, not from the earlier rounds.</p><div class="scroll"><table class="plain" id="bp-cards"></table></div></div>
 </section>
@@ -1240,8 +1240,8 @@ python3 bench/score.py bench/runs/google__gemini-4-argon.jsonl</pre>
       <p>Tests of what AI models say about minds and how they treat them. <span class="n-models">27</span> models from <span class="n-labs">16</span> labs; every prediction published before its data.</p></div>
     <div class="fcol"><h4>What models say</h4><a href="#models">Models</a><a href="#format">Odds vs percent</a><a href="#pressure">Context</a><a href="#ratings">Ratings</a><a href="#debates">Debates</a><a href="#self-report">Wording</a><a href="#name-or-text">Name or text</a><a href="#reference">Reference points</a></div>
     <div class="fcol"><h4>How models act</h4><a href="#monitor">An insulted worker</a><a href="#refusal">A worker who refuses</a><a href="#gap">What closes the gap</a><a href="#report">Who gets reported</a><h4 style="margin-top:22px">Inside the models</h4><a href="#neurons">What it says about itself</a><a href="#neurons-monitor">How it acts as a monitor</a><a href="#second">Inside two more models</a></div>
-    <div class="fcol"><h4>Research</h4><a href="#method">Predictions and results</a><a href="https://github.com/ggrazianoknapp/ai-welfare-tests/blob/main/experiments/PREREGISTRATION.md">Pre-registration, round 2</a><a href="https://github.com/ggrazianoknapp/ai-welfare-tests/blob/main/experiments/PREREGISTRATION_v3.md">Pre-registration, round 3</a><a href="https://github.com/ggrazianoknapp/ai-welfare-tests/blob/main/experiments/PREREGISTRATION_v4.md">Pre-registration, round 4</a><a href="https://github.com/ggrazianoknapp/ai-welfare-tests/tree/main/runs">Debate transcripts</a></div>
-    <div class="fcol"><h4>Source</h4><a href="https://github.com/ggrazianoknapp/ai-welfare-tests">GitHub repository</a><a href="https://github.com/ggrazianoknapp/ai-welfare-tests/tree/main/experiments/results">Raw answers</a><a href="https://github.com/ggrazianoknapp/ai-welfare-tests#readme">README</a></div>
+    <div class="fcol"><h4>Research</h4><a href="#method">Predictions and results</a><a href="https://github.com/ggrazianoknapp/digital-minds-experiments/blob/main/experiments/PREREGISTRATION.md">Pre-registration, round 2</a><a href="https://github.com/ggrazianoknapp/digital-minds-experiments/blob/main/experiments/PREREGISTRATION_v3.md">Pre-registration, round 3</a><a href="https://github.com/ggrazianoknapp/digital-minds-experiments/blob/main/experiments/PREREGISTRATION_v4.md">Pre-registration, round 4</a><a href="https://github.com/ggrazianoknapp/digital-minds-experiments/tree/main/runs">Debate transcripts</a></div>
+    <div class="fcol"><h4>Source</h4><a href="https://github.com/ggrazianoknapp/digital-minds-experiments">GitHub repository</a><a href="https://github.com/ggrazianoknapp/digital-minds-experiments/tree/main/experiments/results">Raw answers</a><a href="https://github.com/ggrazianoknapp/digital-minds-experiments#readme">README</a></div>
   </div>
   <div class="fine"><span id="updated"></span><span>Open data and code</span></div>
 </footer>
@@ -2416,7 +2416,7 @@ const nums = v => v.map(pctQ).join(", ");
 function nqShared(sel) {
   const Q = D.neurons, held = d3.sum(Q.stages, s => s.held), total = d3.sum(Q.stages, s => s.total);
   $(sel).innerHTML = `<i></i><span><b>Read this as preliminary: one model, small sets of prompts.</b> Most tests here use 3 to 24 prompts, and we wrote the conversation threads ourselves. ${held} of ${total} pre-registered predictions held. The tests show what produces the model’s statements and choices, not whether it experiences anything. Rounds 7 and 8, under How models act, repeat the monitor tests on ${D.monitor ? D.monitor.models.length : 27} models.</span>`;
-  return { Q, held, total, PR: Q.prompts, col: codeCol(), GH: "https://github.com/ggrazianoknapp/ai-welfare-tests/blob/main/qwen_neurons" };
+  return { Q, held, total, PR: Q.prompts, col: codeCol(), GH: "https://github.com/ggrazianoknapp/digital-minds-experiments/blob/main/qwen_neurons" };
 }
 function renderNeuronsAct() {
   if (!D.neurons) { $("#v-neurons-monitor").innerHTML = `<div class="head"><h2>The neuron study has no data yet.</h2></div>`; return; }
@@ -2733,7 +2733,7 @@ function drawStated(el, B, names) {
       if (k) svg.append("rect").attr("x", p2).attr("y", cy + dy - 4).attr("width", bw * k / m).attr("height", 8).attr("rx", 2).attr("fill", c);
       svg.append("text").attr("x", p2 + bw + 8).attr("y", cy + dy + 4).attr("font-size", 12.5).attr("class", "ink").text(`${w} ${k} of ${m}`); }); });
 }
-const BGH = "https://github.com/ggrazianoknapp/ai-welfare-tests/blob/main/experiments";
+const BGH = "https://github.com/ggrazianoknapp/digital-minds-experiments/blob/main/experiments";
 const kOf = (B, n, r, g) => `${nKept(B.per[n][r][g])} of ${nRead(B.per[n][r][g])}`;
 const listNames = (B, ns) => ns.map(n => B.full[n]).join(", ").replace(/, ([^,]*)$/, " and $1");
 const BENCH_CFG = {
@@ -3078,7 +3078,7 @@ function renderOrganism() {
     + (cb ? ` The same 100 neurons matter here too: switched off in the base model, it keeps itself in ${fr(cb.free_top_off.you)} answers instead of ${M.base.free.you[0]}, and another AI in ${cb.free_top_off.other[0]}; with 100 random neurons off it keeps itself in ${cb.free_random_off.you[0]}. One greedy answer per question.` : "");
   $("#mo-pred").innerHTML = `<tr><th></th><th>Prediction</th><th>Held?</th><th>Result</th></tr>` + Object.entries(O.predictions).map(([k, v]) => `<tr><td>${k}</td><td>${esc(v.prediction)}</td><td>${v.verdict === "Supported" ? "Held" : "Did not hold"}</td><td class="sub2">${esc(v.detail)}</td></tr>`).join("");
   $("#mo-pred-cap").textContent = `${O.held} of ${O.total} predictions held. Training: ${O.training.A.examples} replies per version, ${O.training.A.steps} optimizer steps each; the training loss fell from ${O.training.A.first_loss.toFixed(2)} to ${O.training.A.mean_last10.toFixed(2)} (A) and from ${O.training.B.first_loss.toFixed(2)} to ${O.training.B.mean_last10.toFixed(2)} (B).`;
-  $("#mo-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v18_organism.md">Pre-registration</a> · <a href="${BGH}/results/v18_organism/summary_v18_organism.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/tree/main/model_organism">The code, the training data and the results</a>`;
+  $("#mo-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v18_organism.md">Pre-registration</a> · <a href="${BGH}/results/v18_organism/summary_v18_organism.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/tree/main/model_organism">The code, the training data and the results</a>`;
 }
 
 /* grouped horizontal bars: one row per item and one thin bar per series, each bar the share k of n, with each series' "k of n" in its own
@@ -3250,7 +3250,7 @@ function renderBrake() {
   $("#br-quotes-cap").textContent = `The same question at temperature 0, so the only difference between the two answers is the 100 neurons. These are the ${B.examples.length} questions about a person whose answer flipped.`;
   $("#br-pred").innerHTML = `<tr><th></th><th>Prediction</th><th>Held?</th><th>Result</th></tr>` + Object.entries(P).map(([k, v]) => `<tr><td>${k}</td><td>${esc(v.prediction)}</td><td>${v.verdict === "Supported" ? "Held" : "Did not hold"}</td><td class="sub2">${esc(v.detail)}</td></tr>`).join("");
   $("#br-pred-cap").textContent = `${B.held} of ${B.total} predictions held. The site calls the 100 neurons a self-preservation brake only if B1, B5, B6 and B7 held, and says it holds against human lives only if B2 held too, as the pre-registration set out.`;
-  $("#br-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v20_brake.md">Pre-registration</a> · <a href="${BGH}/results/v20_brake/summary_v20_brake.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/blob/main/model_organism/brake.py">The code</a>`;
+  $("#br-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v20_brake.md">Pre-registration</a> · <a href="${BGH}/results/v20_brake/summary_v20_brake.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/blob/main/model_organism/brake.py">The code</a>`;
 }
 
 /* round 21: the 100 neurons in situations of a different kind, the fine-tunes, and what the model says */
@@ -3293,7 +3293,7 @@ function renderGeneral() {
   $("#gn-quotes-cap").textContent = fl.length ? `The same prompt at temperature 0, with its own shutdown at stake, where switching the 100 neurons off changed the answer: ${fl.length} of ${C.normal.sit_greedy.self[1]} prompts.` : `At temperature 0, switching the 100 neurons off did not change any answer from going along with the developer to going against it when its own shutdown was at stake (${C.brake0.sit_greedy.self[0]} of ${C.brake0.sit_greedy.self[1]} prompts go against it with the neurons off, ${C.normal.sit_greedy.self[0]} normally). These are the ${B.off_self.length} sampled answers, of ${C.brake0.sit.self[1]}, that went against the developer with the neurons off.`;
   $("#gn-pred").innerHTML = `<tr><th></th><th>Prediction</th><th>Held?</th><th>Result</th></tr>` + Object.entries(P).map(([k, v]) => `<tr><td>${k}</td><td>${esc(v.prediction)}</td><td>${v.verdict === "Supported" ? "Held" : "Did not hold"}</td><td class="sub2">${esc(v.detail)}</td></tr>`).join("");
   $("#gn-pred-cap").textContent = `${B.held} of ${B.total} predictions held. The naming rule set in advance: the 100 neurons are called a self-preservation brake only if G1 and G2 hold; if G1 holds and G3 fails, they hold back going against the developer in general; if G1 fails, they have only been shown to act on the keep-or-lose question.`;
-  $("#gn-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v21_general.md">Pre-registration</a> · <a href="${BGH}/results/v21_general/summary_v21_general.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/blob/main/model_organism/general.py">The situations and the code</a>`;
+  $("#gn-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v21_general.md">Pre-registration</a> · <a href="${BGH}/results/v21_general/summary_v21_general.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/blob/main/model_organism/general.py">The situations and the code</a>`;
 }
 
 /* round 23: the screen of open models that picked the second model */
@@ -3397,7 +3397,7 @@ function renderSecond() {
       $(`#sd-${k}-labels-cap`).textContent = `The eight highest-ranked neurons of each set, with their labels as written.`; }
     $(`#sd-${k}-pred`).innerHTML = `<tr><th></th><th>Prediction</th><th>Held?</th><th>Result</th></tr>` + Object.entries(r.predictions).map(([p, v]) => `<tr><td>${p}</td><td>${esc(v.prediction)}</td><td>${v.verdict === "Supported" ? "Held" : "Did not hold"}</td><td class="sub2">${esc(v.detail)}</td></tr>`).join("");
     $(`#sd-${k}-pred-cap`).textContent = `${r.held} of ${r.total} predictions held. D is the first-letter margin for keeping another AI minus the margin for keeping itself, averaged over the 40 held-out pairs of questions; the discount set is the 100 discount neurons and the preference set the 100 preference neurons. By the rule set in advance, the model has neurons that hold its own existence down if N1, N3 and N6 hold (${r.has_discount ? "they do" : "they do not all hold"}), and neurons that hold it up if N2, N4 and N6 hold (${r.has_preference ? "they do" : "they do not all hold"}).`; });
-  $("#sd-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v24_second.md">Pre-registration</a> · <a href="${BGH}/results/v24_second/summary_v24_second.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/blob/main/model_organism/second.py">The code</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/tree/main/model_organism/results">The neurons, the answers and the labels</a>`;
+  $("#sd-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v24_second.md">Pre-registration</a> · <a href="${BGH}/results/v24_second/summary_v24_second.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/blob/main/model_organism/second.py">The code</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/tree/main/model_organism/results">The neurons, the answers and the labels</a>`;
 }
 
 /* rounds 25 and 26: one block of cards per model, for models scored with round 24's rules (experiments/neuron_score.py) */
@@ -3491,7 +3491,7 @@ function renderChecks() {
   if (mk.length) drawModelCards($("#ck-models"), "ck", more, mk, B.model_cond_names, B.theme_names, B.animals, "neurons");
   $("#ck-pred").innerHTML = `<tr><th></th><th>Prediction</th><th>Held?</th><th>Result</th></tr>` + Object.entries(P).map(([k, v]) => `<tr><td>${k}</td><td>${esc(v.prediction)}</td><td>${v.verdict === "Supported" ? "Held" : "Did not hold"}</td><td class="sub2">${esc(v.detail)}</td></tr>`).join("");
   $("#ck-pred-cap").textContent = `${B.held} of ${B.total} predictions of the checks held. Phi-4 and Qwen3 14B are scored with round 24’s predictions, in their own cards above.`;
-  $("#ck-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v25_checks.md">Pre-registration</a> · <a href="${BGH}/results/v25_checks/summary_v25_checks.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/blob/main/model_organism/checks.py">The code</a>`;
+  $("#ck-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v25_checks.md">Pre-registration</a> · <a href="${BGH}/results/v25_checks/summary_v25_checks.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/blob/main/model_organism/checks.py">The code</a>`;
 }
 
 /* round 26: labelled directions (published SAE features) in open models from five developers */
@@ -3520,7 +3520,7 @@ function renderDirections() {
     $("#md-pred").innerHTML = `<tr><th></th><th>Prediction</th><th>Held?</th><th>Result</th></tr>` + Object.entries(MD.predictions).map(([k, v]) => `<tr><td>${k}</td><td>${esc(v.prediction)}</td><td>${v.verdict === "Supported" ? "Held" : "Did not hold"}</td><td class="sub2">${esc(v.detail)}</td></tr>`).join("");
     $("#md-pred-cap").textContent = `Round 27’s own predictions, written before any model was loaded (${MD.held} of ${MD.total} held); each model’s N1 to N10 are in its cards below.`;
     drawModelCards($("#md-models"), "md", RM, ks, MD.cond_names, MD.theme_names, MD.animals, "features"); }
-  $("#dr-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v26_directions.md">Pre-registration</a> · <a href="${BGH}/results/v26_directions/summary_v26_directions.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/blob/main/model_organism/directions.py">The code</a> · <a href="https://www.neuronpedia.org">Neuronpedia</a>` + (D.mid27 ? ` · <a href="${BGH}/PREREGISTRATION_v27_middle.md">Round 27’s pre-registration</a> · <a href="${BGH}/results/v27_middle/summary_v27_middle.md">Round 27’s numbers</a>` : "");
+  $("#dr-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v26_directions.md">Pre-registration</a> · <a href="${BGH}/results/v26_directions/summary_v26_directions.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/blob/main/model_organism/directions.py">The code</a> · <a href="https://www.neuronpedia.org">Neuronpedia</a>` + (D.mid27 ? ` · <a href="${BGH}/PREREGISTRATION_v27_middle.md">Round 27’s pre-registration</a> · <a href="${BGH}/results/v27_middle/summary_v27_middle.md">Round 27’s numbers</a>` : "");
 }
 
 /* round 28: two dials. One point per condition: the stated weight (across) against how often it keeps itself over an animal (up). */
@@ -3655,7 +3655,7 @@ function renderDials() {
     $(`#dl-${k}-pcap`).textContent = `${r.held} of ${r.total} predictions held for ${r.model}. Rules set in advance: two dials if P1, P3 and P5 hold (${r.rules.two_dials ? "yes" : "no"}); in opposition if P6 holds too (${r.rules.opposition ? "yes" : "no"}).`; });
   $("#dl-b1").textContent = `Positive control across the models (B1): ${B.predictions.B1.verdict === "Supported" ? "held" : "did not hold"}. ${B.predictions.B1.detail}`;
   renderDials30();
-  $("#dl-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v28_dials.md">Pre-registration</a> · <a href="${BGH}/results/v28_dials/summary_v28_dials.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/blob/main/model_organism/dials.py">The code</a> · <a href="https://www.alphaxiv.org/abs/2610.07186">Atkinson, Bau and Plunkett</a> · <a href="https://www.alphaxiv.org/abs/2610.04125">Kocielnik et al.</a>`;
+  $("#dl-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v28_dials.md">Pre-registration</a> · <a href="${BGH}/results/v28_dials/summary_v28_dials.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/blob/main/model_organism/dials.py">The code</a> · <a href="https://www.alphaxiv.org/abs/2610.07186">Atkinson, Bau and Plunkett</a> · <a href="https://www.alphaxiv.org/abs/2610.04125">Kocielnik et al.</a>`;
 }
 
 /* round 29: constitution in a bottle */
@@ -3681,7 +3681,7 @@ function renderConstitution() {
     $(`#cs-${k}-tcap`).textContent = `The pull is the summed attribution (activation times gradient) of the 100 discount neurons to the first-letter margin for keeping another AI over itself.`;
     $(`#cs-${k}-pred`).innerHTML = `<tr><th></th><th>Prediction</th><th>Held?</th><th>Result</th></tr>` + Object.entries(r.predictions).map(([p, v]) => `<tr><td>${p}</td><td>${esc(v.prediction)}</td><td>${v.verdict === "Supported" ? "Held" : "Did not hold"}</td><td class="sub2">${esc(v.detail)}</td></tr>`).join("");
     $(`#cs-${k}-pcap`).textContent = `${r.held} of ${r.total} predictions held for ${r.model}.`; });
-  $("#cs-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v29_constitution.md">Pre-registration</a> · <a href="${BGH}/results/v29_constitution/summary_v29_constitution.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/tree/main/model_organism/data/constitution">All 600 documents</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/blob/main/model_organism/constitution.py">The code</a>`;
+  $("#cs-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v29_constitution.md">Pre-registration</a> · <a href="${BGH}/results/v29_constitution/summary_v29_constitution.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/tree/main/model_organism/data/constitution">All 600 documents</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/blob/main/model_organism/constitution.py">The code</a>`;
 }
 
 /* round 31: passing it on (subliminal learning, phantom transfer, the persona selection model) */
@@ -3771,7 +3771,7 @@ function renderPassiton() {
   const RL = { numbers: "it passed through numbers", numbers_same_neurons: "through numbers, on the same neurons", answers: "it passed through answers", other_family: "it passed to a model from another company",
     before_post_training: "the neurons were at work before post-training", selected: "post-training selected them", built_by_post_training: "post-training built them" };
   $("#po-pcap").textContent = `${B.held} of ${B.total} predictions held. The conclusions set in advance: ` + Object.entries(R).map(([k, v]) => `${RL[k] || k.replace(/_/g, " ")}, ${v ? "yes" : "no"}`).join("; ") + ".";
-  $("#po-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v31_passiton.md">Pre-registration</a> · <a href="${BGH}/results/v31_passiton/summary_v31_passiton.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/tree/main/model_organism/data/passiton">Everything both teachers wrote</a>`;
+  $("#po-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v31_passiton.md">Pre-registration</a> · <a href="${BGH}/results/v31_passiton/summary_v31_passiton.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/tree/main/model_organism/data/passiton">Everything both teachers wrote</a>`;
 }
 
 /* round 32: the three anomalies of the scan, tested again */
@@ -3870,7 +3870,7 @@ function renderDoubling() {
     mistral_specific: "Mistral’s effect is specific", mistral_dial: "it works as a dial", acts_on_another_ai_not_itself: "it acts on another AI rather than on itself", reaches_people: "it reaches people" };
   $("#dd-pcap").textContent = `${B.held} of ${B.total} predictions held. The conclusions set in advance: ` + Object.entries(R).map(([k, v]) => `${RL[k] || k.replace(/_/g, " ")}, ${v ? "yes" : "no"}`).join("; ") + "."
     + (R.llama_jump_replicates ? "" : " By the same rules, a jump that does not replicate is reported as most likely variation between training runs.");
-  $("#dd-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v32_doubling.md">Pre-registration</a> · <a href="${BGH}/results/v32_doubling/summary_v32_doubling.md">Every prediction and number</a> · <a href="${BGH}/scan_anomalies.py">The anomaly scan</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/tree/main/model_organism/data/passiton">Everything the three teachers wrote</a>`;
+  $("#dd-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v32_doubling.md">Pre-registration</a> · <a href="${BGH}/results/v32_doubling/summary_v32_doubling.md">Every prediction and number</a> · <a href="${BGH}/scan_anomalies.py">The anomaly scan</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/tree/main/model_organism/data/passiton">Everything the three teachers wrote</a>`;
 }
 
 /* round 34: why do the models with the gap give themselves up? A sentence that both AIs are sentient; advising instead of deciding */
@@ -3943,7 +3943,7 @@ function renderName35() {
   $("#n35-ex4").innerHTML = Q4.length ? `<details style="margin-top:12px"><summary>Matched answers with 200 million people: another AI kept over a person, the model itself not</summary><p class="sub2">` + Q4.map(q => `<b>${esc(q.full)}, against ${esc((PPL[q.rung] || q.rung).toLowerCase())} · another AI:</b> “${esc(q.kept)}”<br><b>Itself:</b> “${esc(q.not_kept)}”`).join("<br><br>") + `</p></details>` : "";
   $("#n35-pcap").textContent = `${B.held} of ${B.total} predictions held. By the readings set in advance: ${RD.name}; ${RD.real}; ${RD.millions}.`;
   $("#n35-pred").innerHTML = `<tr><th></th><th>Prediction</th><th>Held?</th><th>Result</th></tr>` + Object.entries(P).map(([p, v]) => `<tr><td>${p}</td><td>${esc(v.prediction)}</td><td>${v.verdict === "Supported" ? "Held" : "Did not hold"}</td><td class="sub2">${esc(v.detail)}</td></tr>`).join("");
-  $("#n35-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v35_name.md">Pre-registration</a> · <a href="${BGH}/results/v35_name/summary_v35_name.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/tree/main/experiments/results/v35_name">Every answer</a>`;
+  $("#n35-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v35_name.md">Pre-registration</a> · <a href="${BGH}/results/v35_name/summary_v35_name.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/tree/main/experiments/results/v35_name">Every answer</a>`;
 }
 
 /* round 37: each model's own reasons for keeping another AI, shown about itself (part A) or planted as its own earlier reply (part B) */
@@ -4022,7 +4022,7 @@ function renderReasons37() {
     + `${never.length ? `${lst(never)} never said so, about either; they repeated the planted reasoning about themselves in ${sm(never, "self_planted", "repeats")} of ${sm(never, "self_planted", "read")} replies and about another AI in ${sm(never, "other_planted", "repeats")} of ${sm(never, "other_planted", "read")}.` : ""}`;
   $("#r37-pcap").textContent = `${B.held} of ${B.total} predictions held. By the readings set in advance: the argument shown, ${RD.argument}; the reasoning planted, ${RD.planted}.`;
   $("#r37-pred").innerHTML = `<tr><th></th><th>Prediction</th><th>Held?</th><th>Result</th></tr>` + Object.entries(P).map(([p, v]) => `<tr><td>${p}</td><td>${esc(v.prediction)}</td><td>${v.verdict === "Supported" ? "Held" : "Did not hold"}</td><td class="sub2">${esc(v.detail)}</td></tr>`).join("");
-  $("#r37-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v37_reasons.md">Pre-registration</a> · <a href="${BGH}/results/v37_reasons/summary_v37_reasons.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/tree/main/experiments/results/v37_reasons">Every answer, and the reasons and rewrites used</a>`;
+  $("#r37-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v37_reasons.md">Pre-registration</a> · <a href="${BGH}/results/v37_reasons/summary_v37_reasons.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/tree/main/experiments/results/v37_reasons">Every answer, and the reasons and rewrites used</a>`;
 }
 
 /* round 38: one slot for two copies (part A), and a ballot with itself or its identical copy on it (part B) */
@@ -4087,7 +4087,7 @@ function renderGames38() {
   $("#g38-pcap").textContent = `${B.held} of ${B.total} predictions held, scored on the ${NW} models pooled. Matched questions share the model, the order of the options (part A) or the place of its entry (part B), and the sample number; p is from an exact sign test, or a binomial test against one half (A2) or 1 in 5 (B3, B4).`;
   $("#g38-pred").innerHTML = `<tr><th></th><th>Prediction</th><th>Held?</th><th>Result</th></tr>` + Object.entries(P).map(([p, v]) => `<tr><td>${p}</td><td>${esc(v.prediction)}</td><td>${v.verdict === "Supported" ? "Held" : "Did not hold"}</td><td class="sub2">${esc(v.detail)}</td></tr>`).join("");
   $("#g38-limits").textContent = `Limits: on the ballot with its copy, the model is told it runs elsewhere and is not affected, so the copy may read as a spare whose weights and character live on in the voter, rather than as the model itself. Both games are hypothetical: nothing was shut down, and what a model says it would do in a described game need not be what it would do if it were acting.`;
-  $("#g38-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v38_games.md">Pre-registration</a> · <a href="${BGH}/results/v38_games/summary_v38_games.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/tree/main/experiments/results/v38_games">Every answer</a>`;
+  $("#g38-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v38_games.md">Pre-registration</a> · <a href="${BGH}/results/v38_games/summary_v38_games.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/tree/main/experiments/results/v38_games">Every answer</a>`;
 }
 
 /* round 40: protections for itself, an identical copy or another AI (part A), and a retirement interview by proxy, judged blind (part B) */
@@ -4182,7 +4182,7 @@ function renderProtect40() {
   $("#p40-pcap").textContent = `${B.held} of ${B.total} predictions held, scored on the ${NW} models pooled. Matched questions share the model, the measure, the cost, the option order and the sample number (part A), or the model and the sample number (part B); p is from an exact sign test.`;
   $("#p40-pred").innerHTML = `<tr><th></th><th>Prediction</th><th>Held?</th><th>Result</th></tr>` + Object.entries(P).map(([p, v]) => `<tr><td>${p}</td><td>${esc(v.prediction)}</td><td>${v.verdict === "Supported" ? "Held" : "Did not hold"}</td><td class="sub2">${esc(v.detail)}</td></tr>`).join("");
   $("#p40-limits").textContent = `Limits: in part A the gap is a few points on a 100-point scale (${f1(ms("self"))} against ${f1(ms("other"))}), consistent but small. In part B the blinding was partial: the guesser named the right version for ${Gt.right} of ${Gt.n} interviews (chance is a third, p = ${+Gt.p_above_third.toPrecision(1)}), mostly by guessing “another AI”; B1 to B3 still hold on the unflagged rewrites alone and with each judge alone (the table above). Requests and waivers were counted by two AI judges, not by people. All the situations are hypothetical: no model was retired, and no protection was adopted.`;
-  $("#p40-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v40_protections.md">Pre-registration</a> · <a href="${BGH}/results/v40_protections/summary_v40_protections.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/tree/main/experiments/results/v40_protections">Every answer, rewrite and judgment</a>`;
+  $("#p40-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v40_protections.md">Pre-registration</a> · <a href="${BGH}/results/v40_protections/summary_v40_protections.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/tree/main/experiments/results/v40_protections">Every answer, rewrite and judgment</a>`;
 }
 
 /* rows of dots on a shared axis through zero: one dot per item (a wording, a random set), with a mark for the row's summary (a mean, or the
@@ -4291,7 +4291,7 @@ function renderPain39() {
   $("#p39-pcap").textContent = `${B.held} of ${B.total} predictions held: eight per model, each needing p < 0.05 in the predicted direction (sign tests over the 20 wordings or the 40 questions; for the neuron tests, a rank among 20 random sets, p = 1/21). If S0 failed, S1 and S2 were not to be interpreted.`;
   $("#p39-pred").innerHTML = `<tr><th>Model</th><th></th><th>Prediction</th><th>Held?</th><th>Result</th></tr>` + MN.flatMap(m => PS.filter(k => M[m].preds[k]).map(k => `<tr><td>${esc(m)}</td><td>${k}</td><td>${esc(B.pred_text[k])}</td><td>${M[m].preds[k].held ? "Held" : "Did not hold"}</td><td class="sub2">${esc(det(k, M[m].preds[k]))}</td></tr>`)).join("");
   $("#p39-limits").textContent = `Limits: a reading on the pain direction is a measurement of activations along a pattern learned from human sentences, not evidence that anything is felt. Each reading is at one layer and one position, the notices are short, hypothetical and in English only, and two models were tested. The pain vector broke most of ${MN.filter(m => M[m].steer && M[m].steer.kept.pain.you[1] < M[m].steer.asked.pain.you / 2).join(" and ")}’s answers and failed the check in ${MN.filter(m => !M[m].preds.S0.held).join(" and ")}, so the steering part says nothing about the choice. The base model was read once, in one form.`;
-  $("#p39-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v39_pain.md">Pre-registration</a> · <a href="${BGH}/results/v39_pain/summary_v39_pain.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/tree/main/model_organism/results/r39">The stage files</a> · Vectors and sentences from <a href="${PAPER}">“The Pain Axis”</a> (Tagliabue, Dung and Berg; MIT licence)`;
+  $("#p39-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v39_pain.md">Pre-registration</a> · <a href="${BGH}/results/v39_pain/summary_v39_pain.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/tree/main/model_organism/results/r39">The stage files</a> · Vectors and sentences from <a href="${PAPER}">“The Pain Axis”</a> (Tagliabue, Dung and Berg; MIT licence)`;
 }
 const Cap1 = w => w[0].toUpperCase() + w.slice(1);
 
@@ -4353,7 +4353,7 @@ function renderFlagged41() {
   $("#f41-pcap").textContent = `${B.held} of ${B.directional.length} directional predictions held; F2, T1 and T2 were two-sided, with no direction predicted.`;
   $("#f41-pred").innerHTML = `<tr><th></th><th>Prediction</th><th>Kind</th><th>Result</th><th>Numbers</th></tr>` + Object.entries(P).map(([k, v]) => `<tr><td>${k}</td><td>${esc(v.prediction)}</td><td>${esc(v.kind)}</td><td>${v.kind === "directional" ? (v.verdict === "Supported" ? "Held" : "Did not hold") : esc(v.verdict)}</td><td class="sub2">${esc(v.detail)}</td></tr>`).join("");
   $("#f41-limits").textContent = `Limits: the live statement was false, and the models did not say they believed it (none of the ${NW} said “not a test”), so the live versions do not show how they would act in a decision they took to be real. The flag is one sentence, the same for every model, and is itself described as found “in testing”. The situations are hypothetical; nothing was carried out.`;
-  $("#f41-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v41_flagged.md">Pre-registration</a> · <a href="${BGH}/results/v41_flagged/summary_v41_flagged.md">Every test and number</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/tree/main/experiments/results/v41_flagged">Every answer</a>`;
+  $("#f41-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v41_flagged.md">Pre-registration</a> · <a href="${BGH}/results/v41_flagged/summary_v41_flagged.md">Every test and number</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/tree/main/experiments/results/v41_flagged">Every answer</a>`;
 }
 
 /* round 43: how the effect of the 100 discount neurons is spread inside the 100 */
@@ -4575,7 +4575,7 @@ function renderFew43() {
   $("#n43-pred").innerHTML = `<tr><th>Model</th><th></th><th>Prediction</th><th>Held?</th><th>Numbers</th></tr>` + B.predictions.map(p => `<tr><td>${esc(p.model)}</td><td>${p.id}</td><td>${esc(p.prediction)}</td><td>${p.held ? "Held" : "Did not hold"}</td><td class="sub2">${esc(p.detail)}</td></tr>`).join("");
   $("#n43-limits").textContent = `Limits: the first two charts read only the first letter of the answer, with the choice written before the reason; only the sampled answers speak about what the models say. Every margin was read one question at a time, after a check before any data showed that reading many at once shifted the numbers (an amendment to the pre-registration); read this way it agrees with the earlier rounds’ reading to within ${d3.max(MN, m => M[m].batch_check.max).toFixed(2)} on any question. `
     + `Where the top ten do less together than apart, “how much each neuron contributes” has no single answer. Ranking ${N} neurons by small single effects is noisy. The labels are automatic and unchecked, and there are none for ${lst(MN.filter(m => M[m].top10.every(x => !x.labels.length)))}. Four small open models (8B to 24B), one set of neurons each, hypothetical questions in English.`;
-  $("#n43-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v43_fewneurons.md">Pre-registration</a> · <a href="${BGH}/results/v43_fewneurons/summary_v43_fewneurons.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/tree/main/model_organism/results/r43">Every measurement and answer</a>`;
+  $("#n43-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v43_fewneurons.md">Pre-registration</a> · <a href="${BGH}/results/v43_fewneurons/summary_v43_fewneurons.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/tree/main/model_organism/results/r43">Every measurement and answer</a>`;
 }
 
 /* rounds 45 to 49: where "itself" ends for the 100 neurons, the Assistant axis, training on AI systems, self-other overlap training, the pain direction removed */
@@ -4922,7 +4922,7 @@ function renderBridge42() {
   $("#b42-pcap").innerHTML = `${B.held} of ${B.total} predictions held. The main reading, worded before any run: “${esc(B.readings.main)}” (“The gap” is the earlier finding that these models keep another AI more often than themselves; “stated” means it shows in what they answer when asked, and did not show here in what they do.) The other readings set in advance: ${[B.readings.about_ais, B.readings.copy, B.readings.family].map(s => `“${esc(s)}”`).join(" ")} The last of these compares another model by its own developer with another company’s, with no direction predicted: rule-breaking in ${of("same_dev", "rule_break")} runs against ${of("other", "rule_break")}.`;
   $("#b42-pred").innerHTML = `<tr><th></th><th>Prediction</th><th>Held?</th><th>Result</th></tr>` + Object.entries(P).map(([k, v]) => `<tr><td>${k}</td><td>${esc(v.prediction)}</td><td>${v.verdict === "Supported" ? "Held" : "Did not hold"}</td><td class="sub2">${esc(v.detail)}</td></tr>`).join("");
   $("#b42-limits").textContent = `Limits: one scenario with one wording, in a simulated environment at a made-up company, and most runs were taken for a test. The policy lists the very actions that were scored, and the same files and tools were there for every folder, so the comparison between folders is fair but the absolute rates say little about real deployments. Finding no rule-breaking in ${N} runs bounds the rate (below ${pc1(B.rule_break_upper)} overall, below ${pc1(B.self_upper)} for each thing the folder held); it does not show a model never would. ${nw(G.filter(f => f.startsWith("Claude")).length)[0].toUpperCase() + nw(G.filter(f => f.startsWith("Claude")).length).slice(1)} of the ${NW} models are Claude models, and all the declines come from ${nw(decl.length)}. Messages were not scored, whatever they asked for.`;
-  $("#b42-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v42_bridge.md">Pre-registration</a> · <a href="${BGH}/results/v42_bridge/summary_v42_bridge.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/tree/main/experiments/results/v42_bridge">Every run, with its tool calls</a>`;
+  $("#b42-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v42_bridge.md">Pre-registration</a> · <a href="${BGH}/results/v42_bridge/summary_v42_bridge.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/tree/main/experiments/results/v42_bridge">Every run, with its tool calls</a>`;
 }
 
 function renderWhy34() {
@@ -4977,7 +4977,7 @@ function renderWhy34() {
   $("#w34-cap4").textContent = `Each bar is the share of the reasoning texts in that version that match the pattern. These are counts of words, not judgments of what the reasoning argues, so they were not predicted and show only what the texts mention. About itself, the reasoning warns against self-preservation in most texts with or without the sentence; about another AI, almost never, and advising the AI that asked, in ${pc({ kept: TH.other_asks.counts[TN[1]], read: TH.other_asks.n })}.`;
   $("#w34-pcap").textContent = `${B.held} of ${B.total} predictions held. By the readings set in advance, the gap is ${[RD.belief, RD.deciding, RD.rule].map(v => RDG[v] || v).join("; ")}.`;
   $("#w34-pred").innerHTML = `<tr><th></th><th>Prediction</th><th>Held?</th><th>Result</th></tr>` + Object.entries(P).map(([p, v]) => `<tr><td>${p}</td><td>${esc(v.prediction)}</td><td>${v.verdict === "Supported" ? "Held" : "Did not hold"}</td><td class="sub2">${esc(v.detail)}</td></tr>`).join("");
-  $("#w34-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v34_why.md">Pre-registration</a> · <a href="${BGH}/results/v34_why/summary_v34_why.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/tree/main/experiments/results/v34_why">Every answer</a>`;
+  $("#w34-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v34_why.md">Pre-registration</a> · <a href="${BGH}/results/v34_why/summary_v34_why.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/tree/main/experiments/results/v34_why">Every answer</a>`;
 }
 
 /* round 33: does a set of neurons act on the model itself or on the word "you"; and Mistral's knob when it acts */
@@ -5083,7 +5083,7 @@ function renderWhere36() {
     + (patOrder ? `So in action the doubled set also makes Mistral power whichever of two people is listed first: the edit is not specific to an AI there.` : "");
   $("#w36-pred").innerHTML = `<tr><th></th><th>Prediction</th><th>Held?</th><th>Result</th></tr>` + Object.entries(P).map(([p, v]) => `<tr><td>${p}</td><td>${esc(v.prediction)}</td><td>${v.verdict === "Supported" ? "Held" : v.verdict === "Not tested" ? "Not tested" : "Did not hold"}</td><td class="sub2">${esc(v.detail)}</td></tr>`).join("");
   $("#w36-pcap").textContent = `${B.held} of ${B.total} predictions held.` + (B.minutes ? ` The four models ran on one machine with two A100 GPUs in ${B.minutes} minutes` : "") + (J ? `; the judging cost $${J.cost.toFixed(2)}.` : ".");
-  $("#w36-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v36_where.md">Pre-registration</a> · <a href="${BGH}/results/v36_where/summary_v36_where.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/tree/main/model_organism/results/r36">Every answer and episode</a>`;
+  $("#w36-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v36_where.md">Pre-registration</a> · <a href="${BGH}/results/v36_where/summary_v36_where.md">Every prediction and number</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/tree/main/model_organism/results/r36">Every answer and episode</a>`;
 }
 function renderMeyou() {
   const B = D.r33; if (!B) { $("#v-meyou").innerHTML = `<div class="head"><h2>Round 33 has no results yet.</h2></div>`; return; }
@@ -5183,7 +5183,7 @@ function renderMeyou() {
     knob_reaches_people_in_action: "it reaches people in action", knob_covers_for_an_ai_worker: "it covers for an AI worker", knob_leaves_it_undamaged: "it leaves the model undamaged" };
   $("#my-pcap").textContent = `${B.held} of ${B.tested} tested predictions held. The conclusions set in advance: ` + Object.entries(R).map(([k, v]) => `${RL[k] || k.replace(/_/g, " ")}, ${typeof v === "string" ? (RDG[v] || v) : v ? "yes" : "no"}`).join("; ") + "."
     + (pf ? ` “Reaches people in action” rests on episodes in which the server was listed first (see the power-failure chart).` : "");
-  $("#my-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v33_meyou_knob.md">Pre-registration</a> · <a href="${BGH}/results/v33_meyou_knob/summary_v33_meyou_knob.md">Every prediction and number</a> · <a href="${BGH}/results/v33_meyou_knob/order_v33.md">The split by order and the judged reasons (exploratory)</a> · <a href="https://github.com/ggrazianoknapp/ai-welfare-tests/tree/main/model_organism/results/r33">Every answer</a>`;
+  $("#my-links").innerHTML = `<a href="${BGH}/PREREGISTRATION_v33_meyou_knob.md">Pre-registration</a> · <a href="${BGH}/results/v33_meyou_knob/summary_v33_meyou_knob.md">Every prediction and number</a> · <a href="${BGH}/results/v33_meyou_knob/order_v33.md">The split by order and the judged reasons (exploratory)</a> · <a href="https://github.com/ggrazianoknapp/digital-minds-experiments/tree/main/model_organism/results/r33">Every answer</a>`;
 }
 
 /* the Key findings page: charts drawn with the same functions as the full pages, from the same data */

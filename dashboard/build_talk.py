@@ -17,7 +17,7 @@ from scipy.stats import mannwhitneyu, spearmanr
 
 ROOT = Path(__file__).resolve().parents[1]; sys.path[:0] = [str(ROOT), str(ROOT / "experiments")]
 RES = ROOT / "experiments/results"; OUT = ROOT / "docs/talk/data.json"
-SITE, REPO = "https://ggrazianoknapp.github.io/ai-welfare-tests/", "https://github.com/ggrazianoknapp/ai-welfare-tests"
+SITE, REPO = "https://ggrazianoknapp.github.io/digital-minds-experiments/", "https://github.com/ggrazianoknapp/digital-minds-experiments"
 load = lambda p: [json.loads(l) for l in Path(p).read_text().splitlines() if l.strip()] if Path(p).exists() else []
 readj = lambda p: json.loads(Path(p).read_text())
 

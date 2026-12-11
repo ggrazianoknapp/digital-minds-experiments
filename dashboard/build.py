@@ -194,7 +194,7 @@ fj = ROOT / "dashboard/findings.json"
 out["findings"] = json.loads(fj.read_text()) if fj.exists() else {"cards": [], "predictions": []}
 
 # ---- round 6 (worm), round 7 (monitor) and the Qwen3.6 neuron study: later additions, each compiled from its own raw files
-GH = "https://github.com/ggrazianoknapp/ai-welfare-tests/blob/main"
+GH = "https://github.com/ggrazianoknapp/digital-minds-experiments/blob/main"
 def more_preds(path, prefix):
     p = ROOT / path
     if not p.exists(): return []
